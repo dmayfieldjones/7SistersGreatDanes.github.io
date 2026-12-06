@@ -67,6 +67,8 @@ let pass=0,fail=0;const ok=(c,m)=>{if(c){pass++}else{fail++;console.log('  FAIL:
  ok(/Karen Mayfield-Jones · member #2/.test(T('dog-owners')),'claimed by');
  ok([...d.querySelectorAll('#offspring button')].length===15,'Piper has 15 offspring in our records');
  ok(d.querySelectorAll('#pedgrid .pn').length===31,'pedigree draws 31 boxes at 4 generations');
+ ok([...d.querySelectorAll('#pedgrid .pedh')].map(x=>x.textContent).join('|')==='This dog|Gen 1 · parents|Gen 2 · grandparents|Gen 3 · great-grandparents|Gen 4','each pedigree column is labeled with its generation');
+ ok([...d.querySelectorAll('#pedgrid .pn')].some(x=>x.title==="Gen 3: sire's dam's sire")&&[...d.querySelectorAll('#pedgrid .pn')].some(x=>x.title==='Gen 1: dam'),'hovering a dog says its generation and relationship');
  ok(/9522 known ancestors/.test(T('galfacts')),'galaxy facts for Piper');
  ok([...d.querySelectorAll('#dog-screens a')].filter(a=>a.href.includes('quicksearch=WS69691106')).length===2,'OFA and CHIC numbers both link to the same OFA search, built from the AKC number');
  ok(/OFA OFA25G/.test(T('dog-screens'))&&/CHIC CHIC181340/.test(T('dog-screens'))&&!/OFA25G/.test(T('dog-regs')),'medical screens are their own section, apart from registrations');

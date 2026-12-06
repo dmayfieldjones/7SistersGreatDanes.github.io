@@ -72,10 +72,15 @@ ul.plain{padding-left:1.1rem;margin:0 0 12px}
 #dog-hero .extphoto:hover .extcap,#dog-hero .extphoto:focus .extcap{background:rgba(0,0,0,.85);text-decoration:underline}
 .onsite{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--surface);color:var(--info);font-size:.8rem;text-decoration:none;font-weight:600}
 .pedgrid.d6 .pn,.pedgrid.d7 .pn,.pedgrid.d8 .pn{padding:1px 6px;white-space:nowrap;overflow:hidden;flex-direction:row;align-items:center;gap:6px}
-.pedgrid.d6 .pn a.nm,.pedgrid.d7 .pn a.nm,.pedgrid.d8 .pn a.nm{overflow:hidden;text-overflow:ellipsis;font-size:.66rem;font-weight:500}
+.pedgrid.d6 .pn a.nm,.pedgrid.d7 .pn a.nm,.pedgrid.d8 .pn a.nm{overflow:hidden;text-overflow:ellipsis;font-size:.72rem;font-weight:500}
 .pedgrid.d6 .pn .m,.pedgrid.d7 .pn .m,.pedgrid.d8 .pn .m{display:none}
-.pedgrid.d7 .pn a.nm,.pedgrid.d8 .pn a.nm{font-size:.58rem}
+.pedgrid.d7 .pn a.nm,.pedgrid.d8 .pn a.nm{font-size:.62rem}
+.pedgrid.d7,.pedgrid.d8{gap:3px}
 .pedgrid{display:grid;gap:4px;overflow-x:auto;padding-bottom:6px}
+/* On a computer the page column is narrow (52rem) and leaves wide empty margins, so a deep chart may use most of the screen width.
+   Margin percentages are measured against the column, so this centers a chart that is wider than it. Phones use the outline view instead. */
+@media (min-width:900px){.pedgrid.wide{width:min(96vw,90rem);margin-left:calc(50% - min(48vw,45rem));overflow:visible}}
+.pedh{position:sticky;top:0;z-index:3;background:var(--page);font:600 .72rem/1.2 system-ui,sans-serif;letter-spacing:.03em;color:var(--muted);padding:5px 4px 4px;border-bottom:2px solid var(--grid);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pn{background:var(--card);border:1px solid var(--grid);border-left:4px solid var(--info);border-radius:6px;padding:4px 8px;font-size:.78rem;line-height:1.25;display:flex;flex-direction:column;justify-content:center;min-width:0}
 .pn.dam{border-left-color:var(--accent)}.pn.root{border-left-color:var(--ink)}
 .pedlist .pn{margin:4px 0 0;border-left-width:4px}
@@ -84,8 +89,8 @@ ul.plain{padding-left:1.1rem;margin:0 0 12px}
 .pedlist .pn a.nm{font-size:.92rem}
 .pedlist .pn .m{font-size:.76rem}
 .pn span.nm{font-weight:600;overflow-wrap:anywhere}
-.pedgrid.d6 .pn span.nm,.pedgrid.d7 .pn span.nm,.pedgrid.d8 .pn span.nm{overflow:hidden;text-overflow:ellipsis;font-size:.66rem;font-weight:500}
-.pedgrid.d7 .pn span.nm,.pedgrid.d8 .pn span.nm{font-size:.58rem}
+.pedgrid.d6 .pn span.nm,.pedgrid.d7 .pn span.nm,.pedgrid.d8 .pn span.nm{overflow:hidden;text-overflow:ellipsis;font-size:.72rem;font-weight:500}
+.pedgrid.d7 .pn span.nm,.pedgrid.d8 .pn span.nm{font-size:.62rem}
 .pedlist .pn span.nm{font-size:.92rem}
 .pn a.nm{font-weight:600;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
 .pn a.nm:hover{text-decoration:underline}
@@ -817,8 +822,14 @@ function noimg(el){var sp=document.createElement('span');sp.className='noimg';sp
   }
   if(window.matchMedia)matchMedia('(max-width:640px)').addEventListener('change',function(){if(S&&PED&&PED.nodes)renderPed()});
   // A name opens that dog's page only for signed-in members (ancestor pages are members only); a visitor sees plain text.
+  // "Gen 3: sire's dam's sire" for ancestor position k (1 = the dog; bit after the leading 1 is 0 for the sire and 1 for the dam, root first)
+  function genText(k){
+    var d=31-Math.clz32(k);if(d===0)return 'This dog';
+    var w=[];for(var i=d-1;i>=0;i--)w.push((k>>i)&1?'dam':'sire');
+    return 'Gen '+d+': '+(d===1?w[0]:w.join('\'s '));
+  }
   function nameEl(k,name,openable){
-    var t=esc(name)+(openable?' – open this dog\'s page':'');
+    var t=esc(name)+' · '+genText(k)+(openable?' – open this dog\'s page':'');
     return '<a class="nm" data-anc="'+k+'" title="'+t+'" href="#">'+esc(name)+'</a>';
   }
   var fillTried={};
@@ -838,7 +849,7 @@ function noimg(el){var sp=document.createElement('span');sp.className='noimg';sp
       var cam='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
       var node=function(k,d){
         var e=P[k],cls='pn'+(k===1?' root':(k%2?' dam':'')),role=k===1?'':(k%2?'Dam':'Sire');
-        var h='<div class="'+cls+'">'+(role?'<div class="rl">'+role+'</div>':'');
+        var h='<div class="'+cls+'" title="'+genText(k)+'">'+(role?'<div class="rl">'+role+' · Gen '+d+'</div>':'');
         if(!e)return h+'<span class="m">Unknown</span></div>';
         if(e.locked)return h+'<a class="m lock" href="#" data-signin="1">Sign in to reveal</a></div>';
         var parts=e[1].split(' · '),born=(parts[3]||'').slice(0,4),color=parts[1]||'';
@@ -851,17 +862,22 @@ function noimg(el){var sp=document.createElement('span');sp.className='noimg';sp
       };
       grid.innerHTML=node(1,0);return;
     }
-    grid.style.gridTemplateColumns='repeat('+(D+1)+',minmax(9.5rem,1fr))';
-    grid.className='pedgrid d'+D;
-    grid.style.gridTemplateRows='repeat('+rows+',minmax('+(D<=5?30:D===6?17:D===7?12:9)+'px,auto))';
-    var h='';
+    // Deeper charts need more columns than the 52rem page column holds, so from 5 generations up the chart is allowed to be wider than the
+    // column (see .pedgrid.wide) and each column's minimum width shrinks with the depth, so every generation fits instead of scrolling sideways.
+    var colMin=D<=4?9.5:D===5?8:D===6?7:D===7?6.2:5.6;
+    grid.style.gridTemplateColumns='repeat('+(D+1)+',minmax('+colMin+'rem,1fr))';
+    grid.className='pedgrid d'+D+(D>=5?' wide':'');
+    grid.style.gridTemplateRows='auto repeat('+rows+',minmax('+(D<=5?30:D===6?20:D===7?15:12)+'px,auto))';
+    var h='',GN=['parents','grandparents','great-grandparents'];
+    // a header row that names each column; it stays at the top of the screen while a tall chart scrolls past
+    for(var c=0;c<=D;c++)h+='<div class="pedh" style="grid-column:'+(c+1)+';grid-row:1" title="'+(c===0?'The dog this page is about':'Generation '+c+(c<=3?': '+GN[c-1]:''))+'">'+(c===0?'This dog':'Gen '+c+(c<=3?' · '+GN[c-1]:''))+'</div>';
     for(var d=0;d<=D;d++){for(var off=0;off<(1<<d);off++){
       var k=(1<<d)+off,e=P[k],span=1<<(D-d),start=off*span+1;
-      var cls='pn'+(d===0?' root':(k%2?' dam':'')),st='grid-column:'+(d+1)+';grid-row:'+start+' / span '+span;
-      if(!e){h+='<div class="'+cls+'" style="'+st+'"><span class="m">Unknown</span></div>';continue}
-      if(e.locked){h+='<div class="'+cls+' locked" style="'+st+'"><a class="lock" href="#" data-signin="1" title="We have this ancestor. Sign in to see it.">Sign in to reveal</a></div>';continue}
+      var cls='pn'+(d===0?' root':(k%2?' dam':'')),st='grid-column:'+(d+1)+';grid-row:'+(start+1)+' / span '+span,tt=' title="'+genText(k)+'"';
+      if(!e){h+='<div class="'+cls+'" style="'+st+'"'+tt+'><span class="m">Unknown</span></div>';continue}
+      if(e.locked){h+='<div class="'+cls+' locked" style="'+st+'"'+tt+'><a class="lock" href="#" data-signin="1" title="We have this ancestor. Sign in to see it.">Sign in to reveal</a></div>';continue}
       var parts=e[1].split(' · '),reg=parts[0],born=(parts[3]||'').slice(0,4),color=parts[1]||'';
-      h+='<div class="'+cls+'" style="'+st+'">'+nameEl(k,e[0],k!==1)+'<span class="m">'+esc(reg)+(born?' · '+born:'')+(color?' · '+esc(color):'')+'</span>';
+      h+='<div class="'+cls+'" style="'+st+'"'+tt+'>'+nameEl(k,e[0],k!==1)+'<span class="m">'+esc(reg)+(born?' · '+born:'')+(color?' · '+esc(color):'')+'</span>';
       if(e[3]&&e[3].length)h+=camBtn(k,e[3]);
       h+=dataIcons(k,e[4]);
       h+='</div>';
