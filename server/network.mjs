@@ -71,6 +71,19 @@ export function makeNetwork(texts) {
       walk(id, 1, 1);
       return out;
     },
+    // The dog's ancestors back `gens` generations (1 = parents, so 8 gives positions 2 to 511), read when a page is opened and never saved.
+    // (pedigree() above counts the dog itself as a level, so its default of 5 saves only 4 generations; this one is meant for display.)
+    ancestors(id, gens = 8) {
+      const out = {}, end = 2 ** (Math.min(Math.max(gens, 1), 10) + 1);
+      const walk = (did, k) => {
+        const d = dogs.get(did);
+        if (!d || k >= end) return;
+        if (k > 1) { const r = pickReg(d.reg); out[k] = { name: d.name, color: d.color, registry: r.registry, number: r.number, born: d.dob }; }
+        walk(d.sire, k * 2); walk(d.dam, k * 2 + 1);
+      };
+      walk(id, 1);
+      return out;
+    },
   };
 }
 

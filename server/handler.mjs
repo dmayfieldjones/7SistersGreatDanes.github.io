@@ -126,6 +126,23 @@ export function makeHandler({ store, verify, dataDir = join(HERE, '..', 'public'
         try { rows = await external(q); } catch { return error('unavailable', 'DANES World could not be reached just now. Open the searches below yourself.', 503); }
         return reply(200, { ok: true, result: { choices: await transact((a) => a.stashCandidates(rows)) } });
       }
+      if (req.method === 'getPedigree' && who && network && typeof network.ancestors === 'function') {
+        // A page filled from the network saved only its first four generations (a whole pedigree per dog would fill the saved state). When a
+        // signed-in member opens the page, the empty positions are read from the network instead, as deep as the page asks, and not saved.
+        const res = await transact((a) => a.getPedigree.apply(a, args));
+        const nodes = res && res.nodes, root = nodes && nodes[1];
+        const reg = root && String(root[1] || '').split(' \u00b7 ')[0];
+        const hit = reg && /\d{5,}/.test(reg) ? network.search(reg) : [];
+        if (hit.length === 1 && hit[0].number && hit[0].number.toUpperCase().replace(/[^A-Z0-9]/g, '') === reg.toUpperCase().replace(/[^A-Z0-9]/g, '')) {
+          const gens = Math.min(Math.max(Number(args[1]) || 8, 1), 10), more = network.ancestors(hit[0].netId, gens);
+          for (const k of Object.keys(more)) {
+            if (nodes[k]) continue;
+            const v = more[k];
+            nodes[k] = [String(v.name).slice(0, 120), String(v.number || '').slice(0, 30) + ' \u00b7 ' + String(v.color || '').slice(0, 20) + ' \u00b7 ' + (Number(k) % 2 ? 'F' : 'M') + ' \u00b7 ' + String(v.born || '').slice(0, 10), '', [], { health: 0, dna: 0 }];
+          }
+        }
+        return reply(200, { ok: true, result: res });
+      }
       if (req.method === 'fillPedigree') {
         // A page with no pedigree is filled in from our private network when the network has exactly one dog it could be: the same name, a
         // compatible sex, and the same birth year when both know it. Nothing is guessed; an unclear match is left for the member to confirm.

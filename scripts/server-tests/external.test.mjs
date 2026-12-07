@@ -379,3 +379,31 @@ test('an exact name still wins over a partial one, and a very short query finds 
   assert.equal(tiny.ok, true); assert.deepEqual(tiny.result.choices, []);
   assert.equal((await call(h, 'findExternal', [{ q: 'Kennelname' }])).status, 401);   // never for a visitor
 });
+
+// a made-up straight line of eight generations (not real dogs): Chain 1 out of Chain 2 out of Chain 3 and so on
+const CHAIN = makeNetwork([Array.from({ length: 9 }, (_, i) => `${i + 1}|Chain Dog ${i + 1} |2020-01-01|${i + 2 <= 9 ? i + 2 : ''}||||WS2000000${i + 1}|Fawn|M`).join('\n')]);
+
+test('a page filled from the network shows every generation it asks for, read when the page is opened and never saved', async () => {
+  const store = memoryStore(), t = alice();
+  const h = fresh(store, { network: CHAIN, external: asked, externalPedigree });
+  const c = await call(h, 'findExternal', [{ q: 'Chain Dog 1' }], t);
+  const id = (await call(h, 'importExternal', [c.result.choices[0].token], t)).result.dogId;
+  const keys = (r) => Object.keys(r.result.nodes).map(Number);
+  const deep = await call(h, 'getPedigree', [id, 8], t);
+  assert.equal(deep.ok, true);
+  assert.ok(keys(deep).includes(256), 'the eighth generation (position 256) is filled in');
+  assert.equal(deep.result.nodes[256][0], 'Chain Dog 9');
+  assert.match(deep.result.nodes[4][1], /^WS20000003 · fawn · M · /);
+  assert.equal((await call(h, 'getPedigree', [id, 5], t)).result.nodes[64] !== undefined && keys(await call(h, 'getPedigree', [id, 5], t)).includes(128), false, 'it stops where the page asks');
+  const plain = fresh(store, { network: null, external: asked, externalPedigree });   // the same saved state, no network
+  const shallow = await call(plain, 'getPedigree', [id, 8], t);
+  assert.ok(Math.max(...keys(shallow)) <= 31, 'only four generations were ever saved');
+});
+test('opening a page\'s pedigree is unchanged for a visitor and for a network that cannot list ancestors', async () => {
+  const t = alice(), store = memoryStore();
+  const h = fresh(store, { network: CHAIN, external: asked, externalPedigree });
+  assert.equal((await call(h, 'getPedigree', [412, 8])).ok, true);   // a visitor still gets our public dog as before
+  const old = { size: CHAIN.size, search: (q) => CHAIN.search(q), searchPartial: (q, n) => CHAIN.searchPartial(q, n), pedigree: (id) => CHAIN.pedigree(id) };
+  const h2 = fresh(store, { network: old, external: asked, externalPedigree });
+  assert.equal((await call(h2, 'getPedigree', [412, 8], t)).ok, true);
+});
