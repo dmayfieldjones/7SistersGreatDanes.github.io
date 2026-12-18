@@ -1039,9 +1039,15 @@ body:has(.homepage-container) {
   gap: 0.75rem;
 }
 
-@media (min-width: 640px) {
+@media (min-width: 480px) {
   .home-trust-list {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .home-trust-list {
+    grid-template-columns: repeat(6, 1fr);
   }
 }
 
