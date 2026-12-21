@@ -1,0 +1,9 @@
+group	biosample	position	se	ci95_low	ci95_high
+Great Dane		0.5425	0.1158	0.3156	0.7695
+Great Dane 1	SAMN10741017	0.6447	0.1482	0.3542	0.9351
+Great Dane 2	SAMN14820584	0.483	0.1634	0.1628	0.8033
+Great Dane 3	SAMN14820585	0.4983	0.1513	0.2017	0.7948
+European sighthounds		1.0	0.0	1.0	1.0
+non-European sighthounds		0.84	0.086	0.6715	1.0085
+molossers		0.0	0.0	0.0	0.0
+mountain and livestock mastiffs		0.3956	0.0761	0.2464	0.5448
