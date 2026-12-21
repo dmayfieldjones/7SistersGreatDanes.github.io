@@ -164,6 +164,7 @@ Great Dane	Harrier	breed	0.114857	0.00112442	1339516
 Great Dane	Havanese	breed	0.114312	0.00111693	1339766
 Great Dane	Hellenic Hound	breed	0.113717	0.00110889	1339618
 Great Dane	Hokkaido	breed	0.0957885	0.0011398	1338934
+Great Dane	Horst1	ancient	0.117186	0.00116283	1324047
 Great Dane	Hortaya Borzaya	breed	0.11194	0.00111258	1339435
 Great Dane	Hovawart	breed	0.116135	0.00114383	1339579
 Great Dane	Ibizan Hound	breed	0.114227	0.00114217	1339630
@@ -284,6 +285,7 @@ Great Dane	Slovensky Kopov	breed	0.115013	0.00111515	1339282
 Great Dane	Small Munsterlander	breed	0.114761	0.00111985	1339642
 Great Dane	Small Swiss Hound	breed	0.11541	0.00112811	1338914
 Great Dane	Smooth Fox Terrier	breed	0.116314	0.00113272	1339173
+Great Dane	Soe1	ancient	0.117594	0.0011952	1313560
 Great Dane	South Russian Ovcharka	breed	0.111632	0.00113143	1339554
 Great Dane	Spanish Mastiff	mastiff	0.114095	0.00111726	1339825
 Great Dane	Spanish Water Dog	breed	0.11454	0.00109748	1339668
@@ -325,661 +327,659 @@ Great Dane	Wolf (other)	wolf	0.0601152	0.000875109	1339936
 Great Dane	Xoloitzcuintli	breed	0.113887	0.00111302	1339767
 Great Dane	Yorkshire Terrier	breed	0.115166	0.00112386	1339579
 Great Dane	Zagar	breed	0.113175	0.00112881	1339701
-Great Dane	Horst1	ancient	0.117212	0.00116577	1322896
-Great Dane	Soe1	ancient	0.117906	0.00119572	1286578
-Horst1	Affenpinscher	breed	0.115793	0.00116086	1322832
-Horst1	Afghan Hound	sighthound	0.106745	0.00116015	1321950
-Horst1	Airedale Terrier	breed	0.116221	0.00118029	1321877
-Horst1	Akbash	breed	0.109951	0.00109178	1322992
-Horst1	Alaskan Malamute	breed	0.102192	0.00112542	1322932
-Horst1	Alpine Dachsbracke	breed	0.114816	0.00113712	1322861
-Horst1	American Akita	breed	0.0968678	0.00115086	1322939
-Horst1	American Bulldog	breed	0.116857	0.00115585	1322923
-Horst1	American Eskimo Dog	breed	0.115237	0.00111397	1322895
-Horst1	American Foxhound	breed	0.116058	0.00110983	1322972
-Horst1	American Hairless Terrier	breed	0.115671	0.00111989	1322872
-Horst1	American Staffordshire Terrier	breed	0.117189	0.00114969	1322911
-Horst1	American Water Spaniel	breed	0.115913	0.00113855	1322936
-Horst1	Anatolian Shepherd Dog	breed	0.109349	0.00110821	1322972
-Horst1	Appenzeller Sennenhund	breed	0.116027	0.00119687	1322704
-Horst1	Ariege Pointer	breed	0.115154	0.00115405	1322863
-Horst1	Ariegeois	breed	0.115402	0.00119623	1322281
-Horst1	Artois Hound	breed	0.115337	0.00121021	1322694
-Horst1	Australian Cattle Dog	breed	0.115873	0.00112414	1322896
-Horst1	Australian Kelpie	breed	0.115884	0.00107819	1322950
-Horst1	Australian Shepherd	breed	0.11535	0.00112174	1322908
-Horst1	Australian Terrier	breed	0.11566	0.00113182	1322912
-Horst1	Auvergne Pointer	breed	0.114695	0.00119596	1322917
-Horst1	Azawakh	sighthound	0.110091	0.00113311	1304685
-Horst1	Barbet	breed	0.1153	0.00115807	1322936
-Horst1	Basset Artesien Normand	breed	0.115485	0.00118528	1322826
-Horst1	Basset Fauve de Bretagne	breed	0.114998	0.00113395	1322976
-Horst1	Basset Hound	breed	0.115008	0.00122159	1322878
-Horst1	Bavarian Mountain Scent Hound	breed	0.115941	0.0011318	1322878
-Horst1	Beauceron	breed	0.116476	0.001149	1322940
-Horst1	Bedlington Terrier	breed	0.116353	0.00118583	1322668
-Horst1	Belgian Laekenois	breed	0.116298	0.00113977	1322864
-Horst1	Belgian Malinois	breed	0.116312	0.00111405	1322962
-Horst1	Belgian Sheepdog	breed	0.116773	0.00115815	1322884
-Horst1	Belgian Tervuren	breed	0.116417	0.00114503	1322953
-Horst1	Bergamasco Sheepdog	breed	0.115524	0.00116603	1322958
-Horst1	Bernese Mountain Dog	breed	0.116405	0.00115093	1322872
-Horst1	Bichon Frise	breed	0.115246	0.00114608	1322938
-Horst1	Biewer Terrier	breed	0.115726	0.00115267	1322885
-Horst1	Billy	breed	0.115538	0.00115084	1322841
-Horst1	Black Russian Terrier	breed	0.115866	0.00117397	1322946
-Horst1	Black and Tan Coonhound	breed	0.117326	0.00116371	1321789
-Horst1	Bloodhound	breed	0.116468	0.00114599	1322774
-Horst1	Blue Gascony Griffon	breed	0.1157	0.00112163	1323010
-Horst1	Blue Picardy Spaniel	breed	0.115949	0.00116065	1322984
-Horst1	Bluetick Coonhound	breed	0.116226	0.001129	1322615
-Horst1	Boerboel	breed	0.116433	0.00114878	1322971
-Horst1	Bohemian Shepherd	breed	0.116753	0.0011878	1322802
-Horst1	Bolognese	breed	0.115259	0.00113072	1322905
-Horst1	Boston Terrier	breed	0.116929	0.00112184	1322918
-Horst1	Bourbonnais Pointing Dog	breed	0.115522	0.00118972	1322936
-Horst1	Bouvier des Ardennes	breed	0.116373	0.00119939	1322320
-Horst1	Bouvier des Flandres	breed	0.11666	0.00116848	1322911
-Horst1	Boxer	mastiff	0.1169	0.00115827	1322762
-Horst1	Boykin Spaniel	breed	0.115665	0.00115326	1322931
-Horst1	Bracco Italiano	breed	0.115473	0.00115025	1322908
-Horst1	Braques Francais	breed	0.115582	0.00114636	1322942
-Horst1	Brazilian Terrier	breed	0.116415	0.00117571	1322722
-Horst1	Briard	breed	0.116417	0.00115889	1322893
-Horst1	Briquet Griffon Vendeen	breed	0.11485	0.00112961	1322805
-Horst1	Brittany	breed	0.115673	0.00115116	1322940
-Horst1	Broholmer	breed	0.116048	0.00116099	1322886
-Horst1	Bruno Jura Hound	breed	0.11534	0.00113238	1322952
-Horst1	Brussels Griffon	breed	0.115233	0.00114112	1322914
-Horst1	Brussels Griffon (smooth)	breed	0.115518	0.00115358	1322845
-Horst1	Bull Terrier	breed	0.117364	0.00116134	1322699
-Horst1	Bullmastiff	mastiff	0.116988	0.00114161	1322973
-Horst1	Cairn Terrier	breed	0.115951	0.00113511	1322862
-Horst1	Canaan Dog	breed	0.107784	0.0010962	1322899
-Horst1	Cane Corso	mastiff	0.116252	0.00115914	1322997
-Horst1	Cardigan Welsh Corgi	breed	0.116481	0.0011234	1322888
-Horst1	Catahoula Leopard Dog	breed	0.115936	0.00114589	1323007
-Horst1	Catalan Sheepdog	breed	0.11639	0.00113464	1322938
-Horst1	Catalburun	breed	0.114507	0.00114116	1322968
-Horst1	Caucasian Ovcharka	breed	0.110361	0.00108838	1322998
-Horst1	Cavalier King Charles Spaniel	breed	0.115974	0.00116121	1322848
-Horst1	Central Asian Shepherd Dog	breed	0.107247	0.00110825	1322985
-Horst1	Cesky Fousek	breed	0.116224	0.001145	1322932
-Horst1	Cesky Terrier	breed	0.116623	0.00116667	1322684
-Horst1	Chesapeake Bay Retriever	breed	0.116456	0.00112519	1322953
-Horst1	Chihuahua	breed	0.114063	0.0011432	1322825
-Horst1	Chinese Crested	breed	0.114868	0.0011399	1322826
-Horst1	Chinese Shar-Pei	breed	0.0972173	0.00112431	1322948
-Horst1	Chinook	breed	0.11321	0.00119369	1322888
-Horst1	Chow Chow	breed	0.0944661	0.00111561	1322851
-Horst1	Cirneco dell'Etna	breed	0.115497	0.00114208	1322966
-Horst1	Clumber Spaniel	breed	0.116604	0.00115386	1322702
-Horst1	Cocker Spaniel	breed	0.116211	0.00113915	1322868
-Horst1	Collie	breed	0.116228	0.00113812	1322763
-Horst1	Continental Bulldog	breed	0.117205	0.00115266	1322921
-Horst1	Continental Toy Spaniel (Papillon)	breed	0.115544	0.00113095	1322963
-Horst1	Continental Toy Spaniel (Phalene)	breed	0.115325	0.00112875	1322900
-Horst1	Coton de Tulear	breed	0.114435	0.00112919	1322924
-Horst1	Cretan Tracer	breed	0.113127	0.00112787	1322925
-Horst1	Croatian Sheepdog	breed	0.114967	0.00114039	1322932
-Horst1	Curly-Coated Retriever	breed	0.115929	0.0011619	1322796
-Horst1	Czechoslovakian Wolfdog	breed	0.101464	0.00128778	1322941
-Horst1	Dachshund	breed	0.116043	0.00114525	1322959
-Horst1	Dalmatian	breed	0.115963	0.00115778	1322776
-Horst1	Dandie Dinmont Terrier	breed	0.116121	0.0012002	1322777
-Horst1	Danish-Swedish Farmdog	breed	0.115856	0.00114352	1322980
-Horst1	Doberman Pinscher	breed	0.11618	0.00118767	1322767
-Horst1	Dogo Argentino	breed	0.117157	0.00114833	1322891
-Horst1	Dogo Canario	breed	0.116739	0.00113709	1322974
-Horst1	Dogue de Bordeaux	mastiff	0.116431	0.00115661	1322873
-Horst1	Drever	breed	0.115318	0.00113796	1322891
-Horst1	Dutch Partridge Dog	breed	0.115373	0.00119213	1322115
-Horst1	Dutch Shepherd	breed	0.116607	0.00115464	1322980
-Horst1	East-European shepherd	breed	0.116647	0.00115352	1322999
-Horst1	Elo	breed	0.108187	0.00108134	1322926
-Horst1	English Bulldog	mastiff	0.117607	0.00113798	1322689
-Horst1	English Cocker Spaniel	breed	0.11592	0.00115152	1322877
-Horst1	English Foxhound	breed	0.115672	0.00116417	1322714
-Horst1	English Pointer	breed	0.115171	0.00116236	1322965
-Horst1	English Setter	breed	0.115134	0.0011512	1322886
-Horst1	English Shepherd	breed	0.115759	0.00113362	1322909
-Horst1	English Springer Spaniel	breed	0.116159	0.00114786	1322915
-Horst1	English Toy Spaniel	breed	0.116117	0.00115074	1322772
-Horst1	English Toy Terrier	breed	0.115991	0.00113348	1322911
-Horst1	Entlebucher Mountain Dog	breed	0.115627	0.00120204	1322775
-Horst1	Estonian Hound	breed	0.116194	0.00115155	1322900
-Horst1	Estrela Mountain Dog	breed	0.114707	0.00111246	1322998
-Horst1	Eurasier	breed	0.104386	0.00109069	1322941
-Horst1	Field Spaniel	breed	0.115793	0.00115261	1322784
-Horst1	Finnish Hound	breed	0.115588	0.00112478	1322915
-Horst1	Finnish Spitz	breed	0.112123	0.00112643	1322821
-Horst1	Flat-Coated Retriever	breed	0.116495	0.00116906	1322883
-Horst1	Formosan Mountain Dog	breed	0.103177	0.0011184	1322884
-Horst1	French Bulldog	breed	0.117194	0.00113371	1322848
-Horst1	French Spaniel	breed	0.115747	0.0011571	1322893
-Horst1	Galgo Espanol	sighthound	0.117525	0.00113534	1323036
-Horst1	German Giant Spitz	breed	0.114839	0.00114811	1322637
-Horst1	German Hound	breed	0.115714	0.00113785	1322685
-Horst1	German Hunting Terrier	breed	0.116429	0.00112765	1322922
-Horst1	German Pinscher	breed	0.115344	0.00114522	1322948
-Horst1	German Shepherd Dog	breed	0.116995	0.00118066	1322920
-Horst1	German Shorthaired Pointer	breed	0.115503	0.00115893	1322936
-Horst1	German Spaniel	breed	0.115998	0.00113983	1322793
-Horst1	German Spitz	breed	0.113735	0.00110795	1322996
-Horst1	German Spitz Klein	breed	0.115415	0.00112322	1322967
-Horst1	German Spitz Mittel	breed	0.115082	0.00112268	1322972
-Horst1	German Wirehaired Pointer	breed	0.115933	0.00114529	1322930
-Horst1	Giant Schnauzer	breed	0.115598	0.00113121	1322957
-Horst1	Glen of Imaal Terrier	breed	0.116525	0.00116853	1322812
-Horst1	Golden Retriever	breed	0.11613	0.00114358	1322873
-Horst1	Gordon Setter	breed	0.115733	0.00123195	1321961
-Horst1	Gotland Hound	breed	0.115122	0.0011692	1322147
-Horst1	Grand Basset Griffon Vendeen	breed	0.115814	0.00116637	1322938
-Horst1	Grand Bleu de Gascogne	breed	0.116248	0.00114194	1322209
-Horst1	Grand Griffon Vendeen	breed	0.115689	0.00115953	1322812
-Horst1	Great Anglo-French Tricolour Hound	breed	0.11344	0.0011365	1322953
-Horst1	Great Anglo-French White and Orange Hound	breed	0.116191	0.00115209	1322956
-Horst1	Great Dane	Great Dane	0.117212	0.00116577	1322896
-Horst1	Great Pyrenees	breed	0.115376	0.00114513	1322965
-Horst1	Greater Swiss Mountain Dog	breed	0.115985	0.00119328	1322719
-Horst1	Greenland Dog	breed	0.0992831	0.00113693	1322814
-Horst1	Griffon Fauve de Bretagne	breed	0.11516	0.00121863	1322166
-Horst1	Griffon Nivernais	breed	0.115512	0.00112384	1322968
-Horst1	Groenendael	breed	0.116832	0.00116453	1322899
-Horst1	Hallefors Elkhound	breed	0.111691	0.00115971	1322235
-Horst1	Hamiltonstovare	breed	0.114776	0.00117827	1322903
-Horst1	Hanoverian Scenthound	breed	0.115787	0.00118354	1321895
-Horst1	Harrier	breed	0.11527	0.00117747	1322886
-Horst1	Havanese	breed	0.115357	0.00113362	1323000
-Horst1	Hellenic Hound	breed	0.114159	0.00113551	1322942
-Horst1	Hokkaido	breed	0.096399	0.00114419	1322567
-Horst1	Hortaya Borzaya	breed	0.114785	0.00114982	1322844
-Horst1	Hovawart	breed	0.116399	0.00112943	1322919
-Horst1	Ibizan Hound	breed	0.114957	0.00116857	1322921
-Horst1	Icelandic Sheepdog	breed	0.114778	0.00112953	1322906
-Horst1	Irish Red and White Setter	breed	0.116238	0.00120528	1320631
-Horst1	Irish Setter	breed	0.115671	0.00119634	1322951
-Horst1	Irish Terrier	breed	0.115995	0.00115057	1322591
-Horst1	Irish Water Spaniel	breed	0.116134	0.00116661	1322823
-Horst1	Japanese Akita	breed	0.0955494	0.00112106	1322750
-Horst1	Japanese Chin	breed	0.109155	0.00118976	1322872
-Horst1	Japanese Spitz	breed	0.114001	0.00110724	1322900
-Horst1	Kai Ken	breed	0.101311	0.00116166	1322869
-Horst1	Kangal	breed	0.108764	0.00113368	1322928
-Horst1	Kars	breed	0.109251	0.00110632	1322990
-Horst1	Keeshond	breed	0.115128	0.00113561	1322990
-Horst1	Kerry Blue Terrier	breed	0.116197	0.00114525	1322696
-Horst1	Kintamani	breed	0.0916696	0.00115054	1321691
-Horst1	Kishu	breed	0.0960179	0.00113584	1322806
-Horst1	Kromfohrlander	breed	0.116037	0.0011616	1322733
-Horst1	Kuvasz	breed	0.114285	0.00113254	1322965
-Horst1	Labrador Retriever	breed	0.1166	0.00115726	1322754
-Horst1	Lagotto Romagnolo	breed	0.115547	0.00112777	1322951
-Horst1	Lakeland Terrier	breed	0.116105	0.00114873	1322849
-Horst1	Lancashire Heeler	breed	0.115814	0.00112953	1322922
-Horst1	Landseer	breed	0.116292	0.00113415	1322851
-Horst1	Large Munsterlander	breed	0.116134	0.00116622	1322089
-Horst1	Leonberger	breed	0.116838	0.00116006	1322890
-Horst1	Lhasa Apso	breed	0.108274	0.00112654	1322933
-Horst1	Lowchen	breed	0.115685	0.00117041	1322901
-Horst1	Magyar Agar	sighthound	0.118338	0.00113737	1323007
-Horst1	Majorca Mastiff	breed	0.117093	0.00114226	1322892
-Horst1	Maltese	breed	0.11589	0.00114509	1322889
-Horst1	Manchester Terrier (Standard)	breed	0.115683	0.00117741	1322772
-Horst1	Maremma Sheepdog	breed	0.115245	0.00112644	1322980
-Horst1	Mastiff	mastiff	0.1165	0.00111417	1323001
-Horst1	Miniature Bull Terrier	breed	0.117249	0.00116966	1322667
-Horst1	Miniature Pinscher	breed	0.116162	0.00112644	1322960
-Horst1	Miniature Poodle	breed	0.116064	0.00118405	1321713
-Horst1	Miniature Schnauzer	breed	0.115656	0.00118352	1322843
-Horst1	Mountain Cur	breed	0.116138	0.00112433	1322936
-Horst1	Mudi	breed	0.11526	0.00112355	1322910
-Horst1	Neapolitan Mastiff	mastiff	0.116532	0.00114771	1322988
-Horst1	Newfoundland	mastiff	0.115909	0.00114926	1323009
-Horst1	Norfolk Terrier	breed	0.114831	0.00120087	1322713
-Horst1	Norrbottenspitz	breed	0.11264	0.0011141	1322931
-Horst1	Norwegian Buhund	breed	0.114665	0.00112418	1322927
-Horst1	Norwegian Elkhound	breed	0.114188	0.0011233	1322948
-Horst1	Norwegian Lundehund	breed	0.115	0.00119936	1322224
-Horst1	Norwich Terrier	breed	0.11513	0.00113695	1322764
-Horst1	Nova Scotia Duck Tolling Retriever	breed	0.11605	0.00117749	1322960
-Horst1	Old English Sheepdog	breed	0.117056	0.00116176	1322927
-Horst1	Old German Shepherd	breed	0.116633	0.00115203	1322891
-Horst1	Olde English Bulldogge	breed	0.116934	0.00116809	1322881
-Horst1	Otterhound	breed	0.115662	0.00114229	1322863
-Horst1	Parson Russell Terrier	breed	0.116288	0.00113211	1322952
-Horst1	Patterdale Terrier	breed	0.116338	0.00113802	1322963
-Horst1	Pekingese	breed	0.109517	0.0011334	1322878
-Horst1	Pembroke Welsh Corgi	breed	0.115763	0.00114694	1322043
-Horst1	Peruvian Hairless	breed	0.11552	0.00117998	1322918
-Horst1	Petit Basset Griffon Vendeen	breed	0.115401	0.00115432	1322908
-Horst1	Petit Bleu de Gascogne	breed	0.115813	0.00115128	1322953
-Horst1	Pharaoh Hound	breed	0.116036	0.00116563	1322823
-Horst1	Picardy Shepherd	breed	0.116864	0.00118246	1322576
-Horst1	Picardy Spaniel	breed	0.115815	0.001167	1322938
-Horst1	Plott Hound	breed	0.116204	0.00116056	1322211
-Horst1	Polish Greyhound	sighthound	0.116349	0.00112206	1323032
-Horst1	Polish Lowland Sheepdog	breed	0.115385	0.00111437	1322731
-Horst1	Polish Tatra Sheepdog	breed	0.114877	0.00114697	1322897
-Horst1	Pomeranian	breed	0.115406	0.00111205	1322963
-Horst1	Pont-Audemer spaniel	breed	0.115875	0.00117671	1322916
-Horst1	Poodle	breed	0.116262	0.00117553	1321754
-Horst1	Porcelaine	breed	0.115491	0.00118715	1322046
-Horst1	Portuguese Podengo	breed	0.115513	0.00110196	1322842
-Horst1	Portuguese Podengo Pequeno	breed	0.115732	0.00113415	1322973
-Horst1	Portuguese Pointer	breed	0.115051	0.00119495	1321866
-Horst1	Portuguese Sheepdog	breed	0.11559	0.00117849	1322873
-Horst1	Portuguese Water Dog	breed	0.115847	0.0011382	1322939
-Horst1	Posavac Hound	breed	0.114052	0.00118339	1322148
-Horst1	Prague Ratter	breed	0.115733	0.00113661	1322919
-Horst1	Pudelpointer	breed	0.115828	0.00114601	1322921
-Horst1	Pug	breed	0.115396	0.00116774	1321909
-Horst1	Puli	breed	0.115175	0.00111575	1322941
-Horst1	Pumi	breed	0.115069	0.00112222	1322961
-Horst1	Pyrenean Mastiff	mastiff	0.115489	0.00113323	1323008
-Horst1	Pyrenean Shepherd	breed	0.115848	0.00116685	1322851
-Horst1	Rat Terrier	breed	0.115091	0.0011698	1322833
-Horst1	Ratonero Bodeguero Andaluz	breed	0.11532	0.00123679	1322331
-Horst1	Redbone Coonhound	breed	0.116148	0.0011466	1322956
-Horst1	Rhodesian Ridgeback	breed	0.116038	0.00117129	1322934
-Horst1	Russian Hound	breed	0.11416	0.00113617	1322925
-Horst1	Russian Toy	breed	0.115582	0.00111227	1322961
-Horst1	Russian Tsvetnaya Bolonka	breed	0.114367	0.00111905	1322949
-Horst1	Saarloos Wolfdog	breed	0.0977004	0.00127498	1322901
-Horst1	Saint Bernard	mastiff	0.11642	0.00112914	1323031
-Horst1	Saint Miguel Cattle Dog	breed	0.116071	0.00116217	1322794
-Horst1	Saint-Usuge Spaniel	breed	0.115762	0.00117034	1321780
-Horst1	Saluki	sighthound	0.108646	0.00112623	1322941
-Horst1	Samoyed	breed	0.109172	0.00114356	1322871
-Horst1	Sarabi	breed	0.108941	0.00114445	1322882
-Horst1	Sarplaninac	breed	0.111713	0.00112041	1322982
-Horst1	Schapendoes	breed	0.115678	0.00115848	1322854
-Horst1	Schipperke	breed	0.115302	0.00114922	1322889
-Horst1	Scottish Deerhound	sighthound	0.12008	0.00120382	1322781
-Horst1	Sealyham Terrier	breed	0.116781	0.00114176	1322632
-Horst1	Segugio Italiano	breed	0.115153	0.0011144	1322987
-Horst1	Shetland Sheepdog	breed	0.116774	0.00113313	1322865
-Horst1	Shiba Inu	breed	0.0975623	0.00113412	1322889
-Horst1	Shih Tzu	breed	0.10982	0.00114347	1322849
-Horst1	Shikoku	breed	0.093642	0.00117451	1321780
-Horst1	Shiloh Shepherd	breed	0.114467	0.00120205	1322225
-Horst1	Silken Windhound	breed	0.117553	0.0011566	1322714
-Horst1	Silky Terrier	breed	0.115579	0.00114391	1322928
-Horst1	Skye Terrier	breed	0.116223	0.00116201	1322788
-Horst1	Sloughi	sighthound	0.113512	0.00114569	1322926
-Horst1	Slovak Cuvac	breed	0.114668	0.00112662	1322867
-Horst1	Slovakian Wirehaired Pointer	breed	0.115821	0.00117958	1322871
-Horst1	Slovensky Kopov	breed	0.116028	0.00115778	1322847
-Horst1	Small Munsterlander	breed	0.115326	0.00116163	1322955
-Horst1	Small Swiss Hound	breed	0.11582	0.00116471	1322390
-Horst1	Smooth Fox Terrier	breed	0.117013	0.00115301	1322813
-Horst1	South Russian Ovcharka	breed	0.112894	0.00113145	1322900
-Horst1	Spanish Mastiff	mastiff	0.115006	0.00113655	1323031
-Horst1	Spanish Water Dog	breed	0.115448	0.00112008	1322962
-Horst1	Spinone Italiano	breed	0.115807	0.00113869	1322956
-Horst1	Stabyhoun	breed	0.115651	0.00113724	1322794
-Horst1	Staffordshire Bull Terrier	breed	0.117609	0.00114891	1322899
-Horst1	Standard Schnauzer	breed	0.115367	0.00117147	1322248
-Horst1	Sussex Spaniel	breed	0.115852	0.00120627	1322625
-Horst1	Swedish Elkhound	breed	0.11418	0.00111358	1322921
-Horst1	Swedish Lapphund	breed	0.113856	0.00113143	1322928
-Horst1	Swedish Vallhund	breed	0.115021	0.00116251	1322871
-Horst1	Swedish White Elkhound	breed	0.114219	0.00113161	1322876
-Horst1	Swiss Hound	breed	0.115335	0.00117105	1322900
-Horst1	Tamaskan	breed	0.107631	0.001243	1320897
-Horst1	Tazi	breed	0.108434	0.00116629	1322856
-Horst1	Teddy Roosevelt Terrier	breed	0.115503	0.00113545	1322912
-Horst1	Thai Ridgeback	breed	0.095496	0.0011208	1322960
-Horst1	Tibetan Spaniel	breed	0.106555	0.00114097	1322952
-Horst1	Tibetan Terrier	breed	0.111329	0.00112697	1322903
-Horst1	Tosa Inu	breed	0.111548	0.00114861	1322907
-Horst1	Toy Fox Terrier	breed	0.116326	0.00111246	1322767
-Horst1	Toy Poodle	breed	0.115529	0.00113536	1322823
-Horst1	Treeing Walker Coonhound	breed	0.116123	0.00122951	1322196
-Horst1	Turkish Mastiff	breed	0.108764	0.00111039	1322989
-Horst1	Turkish Zerdava	breed	0.110987	0.00114603	1322963
-Horst1	Village (Europe)	village	0.114757	0.00112849	1322821
-Horst1	Village (other)	village	0.108346	0.00109014	1323067
-Horst1	Vizsla	breed	0.115756	0.00119705	1322928
-Horst1	Volpino Italiano	breed	0.115474	0.00113047	1322886
-Horst1	Weimaraner	breed	0.115689	0.00119149	1322969
-Horst1	Welsh Springer Spaniel	breed	0.115795	0.00115802	1322876
-Horst1	Welsh Terrier	breed	0.116357	0.00113327	1322884
-Horst1	Whippet	sighthound	0.119451	0.00115752	1323015
-Horst1	White Swiss Shepherd Dog	breed	0.116127	0.00115838	1322987
-Horst1	Wire Fox Terrier	breed	0.116057	0.0011388	1322888
-Horst1	Wirehaired Pointing Griffon	breed	0.115374	0.00115	1322927
-Horst1	Wolf (Europe)	wolf	0.061296	0.000966424	1323047
-Horst1	Wolf (other)	wolf	0.0608394	0.00089519	1323067
-Horst1	Xoloitzcuintli	breed	0.114851	0.00112336	1323003
-Horst1	Yorkshire Terrier	breed	0.115971	0.00114278	1322924
-Horst1	Zagar	breed	0.114069	0.00113264	1322998
-Horst1	Soe1	ancient	0.119272	0.00120926	1285683
-Soe1	Affenpinscher	breed	0.116599	0.00116408	1286536
-Soe1	Afghan Hound	sighthound	0.106913	0.00119152	1285749
-Soe1	Airedale Terrier	breed	0.117736	0.0012262	1285768
-Soe1	Akbash	breed	0.109886	0.00111776	1286645
-Soe1	Alaskan Malamute	breed	0.102468	0.00114615	1286580
-Soe1	Alpine Dachsbracke	breed	0.116016	0.00116641	1286540
-Soe1	American Akita	breed	0.0972828	0.00116185	1286597
-Soe1	American Bulldog	breed	0.119611	0.00120457	1286569
-Soe1	American Eskimo Dog	breed	0.11567	0.00113369	1286556
-Soe1	American Foxhound	breed	0.116722	0.00115227	1286610
-Soe1	American Hairless Terrier	breed	0.117171	0.0011579	1286554
-Soe1	American Staffordshire Terrier	breed	0.11965	0.00120638	1286572
-Soe1	American Water Spaniel	breed	0.116755	0.00114518	1286596
-Soe1	Anatolian Shepherd Dog	breed	0.109366	0.00111815	1286626
-Soe1	Appenzeller Sennenhund	breed	0.117128	0.00114496	1286393
-Soe1	Ariege Pointer	breed	0.115754	0.0011709	1286526
-Soe1	Ariegeois	breed	0.116131	0.00123012	1286096
-Soe1	Artois Hound	breed	0.115804	0.0011856	1286407
-Soe1	Australian Cattle Dog	breed	0.117037	0.00116738	1286565
-Soe1	Australian Kelpie	breed	0.116366	0.0011251	1286611
-Soe1	Australian Shepherd	breed	0.116768	0.00113517	1286559
-Soe1	Australian Terrier	breed	0.116673	0.00116803	1286576
-Soe1	Auvergne Pointer	breed	0.115435	0.0011955	1286581
-Soe1	Azawakh	sighthound	0.110168	0.00115607	1270161
-Soe1	Barbet	breed	0.116332	0.00117298	1286577
-Soe1	Basset Artesien Normand	breed	0.116092	0.00118358	1286489
-Soe1	Basset Fauve de Bretagne	breed	0.115756	0.00111941	1286626
-Soe1	Basset Hound	breed	0.115866	0.00121999	1286553
-Soe1	Bavarian Mountain Scent Hound	breed	0.116061	0.0011266	1286586
-Soe1	Beauceron	breed	0.11729	0.00114915	1286591
-Soe1	Bedlington Terrier	breed	0.118027	0.00120435	1286432
-Soe1	Belgian Laekenois	breed	0.117219	0.00115519	1286571
-Soe1	Belgian Malinois	breed	0.116976	0.00112325	1286627
-Soe1	Belgian Sheepdog	breed	0.117404	0.00115707	1286551
-Soe1	Belgian Tervuren	breed	0.117245	0.0011282	1286610
-Soe1	Bergamasco Sheepdog	breed	0.116499	0.00116387	1286611
-Soe1	Bernese Mountain Dog	breed	0.117624	0.00115258	1286545
-Soe1	Bichon Frise	breed	0.115916	0.00113518	1286602
-Soe1	Biewer Terrier	breed	0.116519	0.00113474	1286551
-Soe1	Billy	breed	0.116088	0.00115877	1286515
-Soe1	Black Russian Terrier	breed	0.116131	0.00116877	1286587
-Soe1	Black and Tan Coonhound	breed	0.117484	0.00116408	1285595
-Soe1	Bloodhound	breed	0.116934	0.00117297	1286486
-Soe1	Blue Gascony Griffon	breed	0.116191	0.00113724	1286651
-Soe1	Blue Picardy Spaniel	breed	0.117134	0.00115452	1286625
-Soe1	Bluetick Coonhound	breed	0.116873	0.00114779	1286288
-Soe1	Boerboel	breed	0.118706	0.00120692	1286620
-Soe1	Bohemian Shepherd	breed	0.11721	0.00117389	1286495
-Soe1	Bolognese	breed	0.116076	0.00114935	1286601
-Soe1	Boston Terrier	breed	0.120016	0.00120175	1286567
-Soe1	Bourbonnais Pointing Dog	breed	0.116133	0.00120368	1286598
-Soe1	Bouvier des Ardennes	breed	0.117042	0.00118892	1286040
-Soe1	Bouvier des Flandres	breed	0.117771	0.00117756	1286566
-Soe1	Boxer	mastiff	0.120066	0.0012036	1286504
-Soe1	Boykin Spaniel	breed	0.116762	0.00117428	1286600
-Soe1	Bracco Italiano	breed	0.115925	0.001157	1286551
-Soe1	Braques Francais	breed	0.11623	0.00115202	1286603
-Soe1	Brazilian Terrier	breed	0.117446	0.00117762	1286485
-Soe1	Briard	breed	0.116952	0.00115172	1286559
-Soe1	Briquet Griffon Vendeen	breed	0.11545	0.00116489	1286479
-Soe1	Brittany	breed	0.116537	0.00117175	1286591
-Soe1	Broholmer	breed	0.116907	0.00117591	1286522
-Soe1	Bruno Jura Hound	breed	0.116206	0.00113986	1286636
-Soe1	Brussels Griffon	breed	0.116124	0.0011397	1286574
-Soe1	Brussels Griffon (smooth)	breed	0.116321	0.00115848	1286518
-Soe1	Bull Terrier	breed	0.119697	0.00120955	1286423
-Soe1	Bullmastiff	mastiff	0.119287	0.00119319	1286622
-Soe1	Cairn Terrier	breed	0.116891	0.00117734	1286554
-Soe1	Canaan Dog	breed	0.108133	0.00111876	1286578
-Soe1	Cane Corso	mastiff	0.118193	0.00116615	1286657
-Soe1	Cardigan Welsh Corgi	breed	0.117808	0.00115808	1286573
-Soe1	Catahoula Leopard Dog	breed	0.11654	0.00117007	1286645
-Soe1	Catalan Sheepdog	breed	0.116499	0.0011397	1286587
-Soe1	Catalburun	breed	0.114855	0.00114234	1286630
-Soe1	Caucasian Ovcharka	breed	0.110439	0.00111347	1286644
-Soe1	Cavalier King Charles Spaniel	breed	0.116618	0.00119201	1286519
-Soe1	Central Asian Shepherd Dog	breed	0.107439	0.00111542	1286628
-Soe1	Cesky Fousek	breed	0.11647	0.0011587	1286589
-Soe1	Cesky Terrier	breed	0.117022	0.00119838	1286419
-Soe1	Chesapeake Bay Retriever	breed	0.118007	0.00112119	1286614
-Soe1	Chihuahua	breed	0.114469	0.00116539	1286486
-Soe1	Chinese Crested	breed	0.11572	0.00116925	1286510
-Soe1	Chinese Shar-Pei	breed	0.0977139	0.00113674	1286605
-Soe1	Chinook	breed	0.114598	0.0011862	1286538
-Soe1	Chow Chow	breed	0.0945148	0.0011178	1286517
-Soe1	Cirneco dell'Etna	breed	0.115742	0.00112729	1286608
-Soe1	Clumber Spaniel	breed	0.11681	0.00117573	1286432
-Soe1	Cocker Spaniel	breed	0.116957	0.00117024	1286540
-Soe1	Collie	breed	0.116791	0.00115595	1286448
-Soe1	Continental Bulldog	breed	0.120306	0.00120929	1286586
-Soe1	Continental Toy Spaniel (Papillon)	breed	0.116805	0.00115082	1286618
-Soe1	Continental Toy Spaniel (Phalene)	breed	0.116394	0.00112089	1286543
-Soe1	Coton de Tulear	breed	0.115403	0.00113772	1286587
-Soe1	Cretan Tracer	breed	0.113671	0.00114972	1286569
-Soe1	Croatian Sheepdog	breed	0.115535	0.0011396	1286602
-Soe1	Curly-Coated Retriever	breed	0.117513	0.00115083	1286473
-Soe1	Czechoslovakian Wolfdog	breed	0.102361	0.00128856	1286589
-Soe1	Dachshund	breed	0.116317	0.00116508	1286607
-Soe1	Dalmatian	breed	0.116837	0.00117868	1286515
-Soe1	Dandie Dinmont Terrier	breed	0.117227	0.0012146	1286459
-Soe1	Danish-Swedish Farmdog	breed	0.116993	0.0011432	1286628
-Soe1	Doberman Pinscher	breed	0.116503	0.00119857	1286473
-Soe1	Dogo Argentino	breed	0.119669	0.00117931	1286554
-Soe1	Dogo Canario	breed	0.119052	0.00116706	1286622
-Soe1	Dogue de Bordeaux	mastiff	0.118707	0.00118039	1286555
-Soe1	Drever	breed	0.116419	0.00114922	1286573
-Soe1	Dutch Partridge Dog	breed	0.115977	0.00117957	1285929
-Soe1	Dutch Shepherd	breed	0.116988	0.00115062	1286629
-Soe1	East-European shepherd	breed	0.11736	0.0011445	1286631
-Soe1	Elo	breed	0.108308	0.0011177	1286580
-Soe1	English Bulldog	mastiff	0.120488	0.00122768	1286379
-Soe1	English Cocker Spaniel	breed	0.116406	0.00114872	1286552
-Soe1	English Foxhound	breed	0.116374	0.00117727	1286387
-Soe1	English Pointer	breed	0.116125	0.00116183	1286611
-Soe1	English Setter	breed	0.11594	0.00115986	1286554
-Soe1	English Shepherd	breed	0.116805	0.00114277	1286560
-Soe1	English Springer Spaniel	breed	0.116621	0.0011387	1286550
-Soe1	English Toy Spaniel	breed	0.116845	0.00114951	1286434
-Soe1	English Toy Terrier	breed	0.117097	0.0011591	1286596
-Soe1	Entlebucher Mountain Dog	breed	0.116321	0.00117551	1286460
-Soe1	Estonian Hound	breed	0.116206	0.0011362	1286568
-Soe1	Estrela Mountain Dog	breed	0.115227	0.00114687	1286644
-Soe1	Eurasier	breed	0.104521	0.00112173	1286605
-Soe1	Field Spaniel	breed	0.116472	0.0011517	1286470
-Soe1	Finnish Hound	breed	0.11612	0.00113039	1286580
-Soe1	Finnish Spitz	breed	0.112128	0.00114643	1286505
-Soe1	Flat-Coated Retriever	breed	0.11761	0.00118837	1286552
-Soe1	Formosan Mountain Dog	breed	0.103801	0.00112205	1286550
-Soe1	French Bulldog	breed	0.119427	0.00120531	1286539
-Soe1	French Spaniel	breed	0.116509	0.00117077	1286585
-Soe1	Galgo Espanol	sighthound	0.117085	0.00112552	1286663
-Soe1	German Giant Spitz	breed	0.115069	0.00114542	1286312
-Soe1	German Hound	breed	0.116426	0.00116354	1286363
-Soe1	German Hunting Terrier	breed	0.117873	0.00116486	1286582
-Soe1	German Pinscher	breed	0.116579	0.00114182	1286604
-Soe1	German Shepherd Dog	breed	0.117279	0.00117662	1286568
-Soe1	German Shorthaired Pointer	breed	0.116007	0.00119165	1286594
-Soe1	German Spaniel	breed	0.116749	0.00118008	1286492
-Soe1	German Spitz	breed	0.114165	0.00111956	1286633
-Soe1	German Spitz Klein	breed	0.11618	0.00113405	1286618
-Soe1	German Spitz Mittel	breed	0.115644	0.0011274	1286618
-Soe1	German Wirehaired Pointer	breed	0.116069	0.00115502	1286587
-Soe1	Giant Schnauzer	breed	0.116314	0.00114793	1286614
-Soe1	Glen of Imaal Terrier	breed	0.118268	0.00118625	1286522
-Soe1	Golden Retriever	breed	0.117349	0.00118709	1286545
-Soe1	Gordon Setter	breed	0.116157	0.00123191	1285823
-Soe1	Gotland Hound	breed	0.115992	0.00117339	1285962
-Soe1	Grand Basset Griffon Vendeen	breed	0.116323	0.00116377	1286605
-Soe1	Grand Bleu de Gascogne	breed	0.116828	0.00115471	1285956
-Soe1	Grand Griffon Vendeen	breed	0.116026	0.00114774	1286494
-Soe1	Great Anglo-French Tricolour Hound	breed	0.11398	0.00114915	1286589
-Soe1	Great Anglo-French White and Orange Hound	breed	0.116415	0.00114933	1286605
-Soe1	Great Dane	Great Dane	0.117906	0.00119572	1286578
-Soe1	Great Pyrenees	breed	0.11614	0.00112861	1286625
-Soe1	Greater Swiss Mountain Dog	breed	0.116652	0.00115434	1286412
-Soe1	Greenland Dog	breed	0.0999367	0.00115025	1286488
-Soe1	Griffon Fauve de Bretagne	breed	0.115801	0.00120404	1285967
-Soe1	Griffon Nivernais	breed	0.116161	0.00116134	1286624
-Soe1	Groenendael	breed	0.117275	0.00116748	1286573
-Soe1	Hallefors Elkhound	breed	0.11179	0.00119446	1285998
-Soe1	Hamiltonstovare	breed	0.115771	0.00118726	1286562
-Soe1	Hanoverian Scenthound	breed	0.11615	0.00117106	1285640
-Soe1	Harrier	breed	0.115996	0.00115977	1286557
-Soe1	Havanese	breed	0.11594	0.00112476	1286639
-Soe1	Hellenic Hound	breed	0.114962	0.00115518	1286588
-Soe1	Hokkaido	breed	0.0969251	0.00116533	1286292
-Soe1	Hortaya Borzaya	breed	0.113571	0.0011427	1286521
-Soe1	Hovawart	breed	0.116903	0.00115189	1286587
-Soe1	Ibizan Hound	breed	0.11563	0.00116667	1286583
-Soe1	Icelandic Sheepdog	breed	0.114978	0.00113846	1286544
-Soe1	Irish Red and White Setter	breed	0.116644	0.00121995	1284575
-Soe1	Irish Setter	breed	0.116094	0.00120468	1286604
-Soe1	Irish Terrier	breed	0.117529	0.0011545	1286358
-Soe1	Irish Water Spaniel	breed	0.117446	0.00115489	1286528
-Soe1	Japanese Akita	breed	0.0960513	0.00113098	1286433
-Soe1	Japanese Chin	breed	0.109723	0.00117895	1286541
-Soe1	Japanese Spitz	breed	0.114318	0.00113908	1286567
-Soe1	Kai Ken	breed	0.102418	0.00120336	1286534
-Soe1	Kangal	breed	0.10936	0.00112189	1286576
-Soe1	Kars	breed	0.10951	0.00111982	1286636
-Soe1	Keeshond	breed	0.11535	0.00115137	1286618
-Soe1	Kerry Blue Terrier	breed	0.117783	0.00113845	1286395
-Soe1	Kintamani	breed	0.0923122	0.0011483	1285542
-Soe1	Kishu	breed	0.0966858	0.00114945	1286481
-Soe1	Kromfohrlander	breed	0.116795	0.00118567	1286412
-Soe1	Kuvasz	breed	0.114889	0.00112649	1286624
-Soe1	Labrador Retriever	breed	0.117856	0.00115919	1286417
-Soe1	Lagotto Romagnolo	breed	0.116144	0.00113441	1286600
-Soe1	Lakeland Terrier	breed	0.117685	0.001192	1286557
-Soe1	Lancashire Heeler	breed	0.116776	0.00114712	1286579
-Soe1	Landseer	breed	0.117638	0.00116232	1286560
-Soe1	Large Munsterlander	breed	0.116504	0.00118782	1285868
-Soe1	Leonberger	breed	0.117493	0.00117522	1286559
-Soe1	Lhasa Apso	breed	0.108688	0.00115838	1286599
-Soe1	Lowchen	breed	0.116393	0.00117056	1286570
-Soe1	Magyar Agar	sighthound	0.117986	0.00114813	1286642
-Soe1	Majorca Mastiff	breed	0.118864	0.00117958	1286565
-Soe1	Maltese	breed	0.115924	0.00113856	1286569
-Soe1	Manchester Terrier (Standard)	breed	0.11771	0.0012262	1286486
-Soe1	Maremma Sheepdog	breed	0.115473	0.0011216	1286631
-Soe1	Mastiff	mastiff	0.118687	0.00116188	1286642
-Soe1	Miniature Bull Terrier	breed	0.119466	0.00120842	1286399
-Soe1	Miniature Pinscher	breed	0.116216	0.00114414	1286616
-Soe1	Miniature Poodle	breed	0.116367	0.00118766	1285595
-Soe1	Miniature Schnauzer	breed	0.11605	0.00114349	1286521
-Soe1	Mountain Cur	breed	0.117048	0.00113912	1286584
-Soe1	Mudi	breed	0.116029	0.00113048	1286612
-Soe1	Neapolitan Mastiff	mastiff	0.117998	0.00117455	1286641
-Soe1	Newfoundland	mastiff	0.117609	0.00117379	1286646
-Soe1	Norfolk Terrier	breed	0.116356	0.00122274	1286423
-Soe1	Norrbottenspitz	breed	0.112662	0.00112984	1286600
-Soe1	Norwegian Buhund	breed	0.114755	0.00113562	1286583
-Soe1	Norwegian Elkhound	breed	0.114252	0.00114109	1286606
-Soe1	Norwegian Lundehund	breed	0.114845	0.00119838	1286008
-Soe1	Norwich Terrier	breed	0.116411	0.00117885	1286494
-Soe1	Nova Scotia Duck Tolling Retriever	breed	0.116527	0.00118398	1286618
-Soe1	Old English Sheepdog	breed	0.117454	0.00116276	1286577
-Soe1	Old German Shepherd	breed	0.117005	0.00114519	1286557
-Soe1	Olde English Bulldogge	breed	0.119177	0.00120333	1286560
-Soe1	Otterhound	breed	0.115813	0.00114745	1286518
-Soe1	Parson Russell Terrier	breed	0.117661	0.0011523	1286634
-Soe1	Patterdale Terrier	breed	0.117741	0.00116205	1286606
-Soe1	Pekingese	breed	0.110518	0.0011675	1286549
-Soe1	Pembroke Welsh Corgi	breed	0.11602	0.00116671	1285859
-Soe1	Peruvian Hairless	breed	0.115742	0.00116471	1286568
-Soe1	Petit Basset Griffon Vendeen	breed	0.116163	0.00116488	1286548
-Soe1	Petit Bleu de Gascogne	breed	0.116439	0.0011514	1286608
-Soe1	Pharaoh Hound	breed	0.116173	0.00116113	1286515
-Soe1	Picardy Shepherd	breed	0.117816	0.00118263	1286356
-Soe1	Picardy Spaniel	breed	0.116839	0.00116595	1286586
-Soe1	Plott Hound	breed	0.117631	0.00117888	1285956
-Soe1	Polish Greyhound	sighthound	0.115429	0.00113004	1286667
-Soe1	Polish Lowland Sheepdog	breed	0.116401	0.0011277	1286466
-Soe1	Polish Tatra Sheepdog	breed	0.115035	0.00113805	1286557
-Soe1	Pomeranian	breed	0.116113	0.0011182	1286624
-Soe1	Pont-Audemer spaniel	breed	0.116682	0.00117213	1286561
-Soe1	Poodle	breed	0.116933	0.00117561	1285560
-Soe1	Porcelaine	breed	0.116776	0.00121474	1285807
-Soe1	Portuguese Podengo	breed	0.116251	0.00114292	1286525
-Soe1	Portuguese Podengo Pequeno	breed	0.116329	0.00112691	1286621
-Soe1	Portuguese Pointer	breed	0.116169	0.00120608	1285753
-Soe1	Portuguese Sheepdog	breed	0.116608	0.00114922	1286522
-Soe1	Portuguese Water Dog	breed	0.116392	0.0011634	1286594
-Soe1	Posavac Hound	breed	0.114232	0.00118052	1285932
-Soe1	Prague Ratter	breed	0.116238	0.0011545	1286583
-Soe1	Pudelpointer	breed	0.116335	0.00115949	1286583
-Soe1	Pug	breed	0.11581	0.00117009	1285774
-Soe1	Puli	breed	0.115897	0.00115011	1286608
-Soe1	Pumi	breed	0.11531	0.00115498	1286626
-Soe1	Pyrenean Mastiff	mastiff	0.116054	0.00114367	1286640
-Soe1	Pyrenean Shepherd	breed	0.1166	0.00114955	1286561
-Soe1	Rat Terrier	breed	0.115903	0.00117665	1286517
-Soe1	Ratonero Bodeguero Andaluz	breed	0.116042	0.00125069	1286092
-Soe1	Redbone Coonhound	breed	0.117314	0.00115373	1286597
-Soe1	Rhodesian Ridgeback	breed	0.116877	0.00117496	1286595
-Soe1	Russian Hound	breed	0.11463	0.00115227	1286591
-Soe1	Russian Toy	breed	0.115871	0.0011284	1286630
-Soe1	Russian Tsvetnaya Bolonka	breed	0.11467	0.00111659	1286605
-Soe1	Saarloos Wolfdog	breed	0.0982915	0.00128789	1286573
-Soe1	Saint Bernard	mastiff	0.117733	0.00113065	1286674
-Soe1	Saint Miguel Cattle Dog	breed	0.117259	0.0011582	1286488
-Soe1	Saint-Usuge Spaniel	breed	0.116603	0.00116045	1285523
-Soe1	Saluki	sighthound	0.108396	0.0011132	1286605
-Soe1	Samoyed	breed	0.109403	0.00115071	1286538
-Soe1	Sarabi	breed	0.109493	0.00115395	1286539
-Soe1	Sarplaninac	breed	0.11219	0.00112375	1286621
-Soe1	Schapendoes	breed	0.116754	0.00116461	1286524
-Soe1	Schipperke	breed	0.116286	0.00114398	1286565
-Soe1	Scottish Deerhound	sighthound	0.119118	0.00118496	1286499
-Soe1	Sealyham Terrier	breed	0.117645	0.00117302	1286398
-Soe1	Segugio Italiano	breed	0.115744	0.00112794	1286632
-Soe1	Shetland Sheepdog	breed	0.117064	0.0011409	1286533
-Soe1	Shiba Inu	breed	0.0979252	0.00113948	1286543
-Soe1	Shih Tzu	breed	0.110344	0.00114149	1286553
-Soe1	Shikoku	breed	0.0936976	0.00119508	1285668
-Soe1	Shiloh Shepherd	breed	0.115066	0.00120994	1285987
-Soe1	Silken Windhound	breed	0.117986	0.00116833	1286369
-Soe1	Silky Terrier	breed	0.116876	0.00113984	1286581
-Soe1	Skye Terrier	breed	0.116926	0.00121646	1286463
-Soe1	Sloughi	sighthound	0.11332	0.00116099	1286581
-Soe1	Slovak Cuvac	breed	0.115393	0.00116282	1286550
-Soe1	Slovakian Wirehaired Pointer	breed	0.116307	0.00118508	1286546
-Soe1	Slovensky Kopov	breed	0.115874	0.00115932	1286538
-Soe1	Small Munsterlander	breed	0.115999	0.00114257	1286614
-Soe1	Small Swiss Hound	breed	0.11646	0.00117553	1286059
-Soe1	Smooth Fox Terrier	breed	0.118418	0.00120549	1286518
-Soe1	South Russian Ovcharka	breed	0.113226	0.00111775	1286577
-Soe1	Spanish Mastiff	mastiff	0.115801	0.0011179	1286662
-Soe1	Spanish Water Dog	breed	0.116182	0.00112457	1286616
-Soe1	Spinone Italiano	breed	0.116418	0.00113539	1286626
-Soe1	Stabyhoun	breed	0.117286	0.00112636	1286525
-Soe1	Staffordshire Bull Terrier	breed	0.120083	0.00122631	1286569
-Soe1	Standard Schnauzer	breed	0.11581	0.00114663	1285993
-Soe1	Sussex Spaniel	breed	0.117387	0.00119952	1286347
-Soe1	Swedish Elkhound	breed	0.114749	0.00111963	1286576
-Soe1	Swedish Lapphund	breed	0.114071	0.00114803	1286582
-Soe1	Swedish Vallhund	breed	0.115657	0.00115028	1286531
-Soe1	Swedish White Elkhound	breed	0.113824	0.00113752	1286542
-Soe1	Swiss Hound	breed	0.115996	0.00117561	1286576
-Soe1	Tamaskan	breed	0.108789	0.00124995	1284716
-Soe1	Tazi	breed	0.107775	0.00116259	1286541
-Soe1	Teddy Roosevelt Terrier	breed	0.116552	0.0011554	1286570
-Soe1	Thai Ridgeback	breed	0.0958988	0.0011123	1286624
-Soe1	Tibetan Spaniel	breed	0.106865	0.00112815	1286612
-Soe1	Tibetan Terrier	breed	0.112036	0.00113223	1286584
-Soe1	Tosa Inu	breed	0.112914	0.00114261	1286563
-Soe1	Toy Fox Terrier	breed	0.117372	0.00113667	1286509
-Soe1	Toy Poodle	breed	0.116344	0.00114921	1286520
-Soe1	Treeing Walker Coonhound	breed	0.11639	0.00125752	1286004
-Soe1	Turkish Mastiff	breed	0.109405	0.00111292	1286635
-Soe1	Turkish Zerdava	breed	0.111013	0.0011392	1286618
-Soe1	Village (Europe)	village	0.115359	0.00116807	1286553
-Soe1	Village (other)	village	0.108876	0.00109686	1286694
-Soe1	Vizsla	breed	0.115823	0.00119459	1286582
-Soe1	Volpino Italiano	breed	0.115798	0.00112229	1286539
-Soe1	Weimaraner	breed	0.115753	0.00120057	1286623
-Soe1	Welsh Springer Spaniel	breed	0.116675	0.0011771	1286535
-Soe1	Welsh Terrier	breed	0.117639	0.00116406	1286596
-Soe1	Whippet	sighthound	0.119208	0.00115483	1286649
-Soe1	White Swiss Shepherd Dog	breed	0.11692	0.00115703	1286628
-Soe1	Wire Fox Terrier	breed	0.117376	0.00117197	1286559
-Soe1	Wirehaired Pointing Griffon	breed	0.116025	0.00115643	1286589
-Soe1	Wolf (Europe)	wolf	0.0614419	0.000971174	1286682
-Soe1	Wolf (other)	wolf	0.0607502	0.000912316	1286694
-Soe1	Xoloitzcuintli	breed	0.115581	0.00111883	1286644
-Soe1	Yorkshire Terrier	breed	0.117642	0.00114083	1286584
-Soe1	Zagar	breed	0.114396	0.00113657	1286651
-Soe1	Horst1	ancient	0.119272	0.00120926	1285683
+Horst1	Affenpinscher	breed	0.115765	0.00115814	1323972
+Horst1	Afghan Hound	sighthound	0.106834	0.00115716	1323059
+Horst1	Airedale Terrier	breed	0.116105	0.0011805	1322954
+Horst1	Akbash	breed	0.109919	0.00109241	1324149
+Horst1	Alaskan Malamute	breed	0.102121	0.00112305	1324087
+Horst1	Alpine Dachsbracke	breed	0.114831	0.00113501	1324008
+Horst1	American Akita	breed	0.0968555	0.00115466	1324095
+Horst1	American Bulldog	breed	0.116705	0.00115945	1324078
+Horst1	American Eskimo Dog	breed	0.115132	0.00110829	1324040
+Horst1	American Foxhound	breed	0.116077	0.00110731	1324130
+Horst1	American Hairless Terrier	breed	0.115571	0.00111548	1324024
+Horst1	American Staffordshire Terrier	breed	0.117006	0.00115312	1324060
+Horst1	American Water Spaniel	breed	0.115935	0.001129	1324091
+Horst1	Anatolian Shepherd Dog	breed	0.109288	0.00110548	1324130
+Horst1	Appenzeller Sennenhund	breed	0.116005	0.00119662	1323848
+Horst1	Ariege Pointer	breed	0.115105	0.00115183	1324012
+Horst1	Ariegeois	breed	0.115224	0.00119547	1323412
+Horst1	Artois Hound	breed	0.115296	0.00121665	1323840
+Horst1	Australian Cattle Dog	breed	0.115776	0.00112238	1324044
+Horst1	Australian Kelpie	breed	0.115736	0.00107642	1324105
+Horst1	Australian Shepherd	breed	0.115275	0.00112447	1324064
+Horst1	Australian Terrier	breed	0.115588	0.00113046	1324067
+Horst1	Auvergne Pointer	breed	0.114623	0.00119367	1324065
+Horst1	Azawakh	sighthound	0.109938	0.00113184	1305761
+Horst1	Barbet	breed	0.115153	0.00115631	1324089
+Horst1	Basset Artesien Normand	breed	0.115394	0.0011854	1323970
+Horst1	Basset Fauve de Bretagne	breed	0.114941	0.00113087	1324136
+Horst1	Basset Hound	breed	0.115057	0.00121908	1324026
+Horst1	Bavarian Mountain Scent Hound	breed	0.115883	0.00112611	1324024
+Horst1	Beauceron	breed	0.11643	0.00114172	1324098
+Horst1	Bedlington Terrier	breed	0.116259	0.00118406	1323793
+Horst1	Belgian Laekenois	breed	0.116307	0.00113308	1324013
+Horst1	Belgian Malinois	breed	0.116309	0.00111056	1324117
+Horst1	Belgian Sheepdog	breed	0.116692	0.00115409	1324038
+Horst1	Belgian Tervuren	breed	0.116416	0.00113658	1324109
+Horst1	Bergamasco Sheepdog	breed	0.115491	0.00116129	1324114
+Horst1	Bernese Mountain Dog	breed	0.116277	0.0011531	1324020
+Horst1	Bichon Frise	breed	0.115087	0.00113883	1324087
+Horst1	Biewer Terrier	breed	0.115618	0.00114669	1324037
+Horst1	Billy	breed	0.115465	0.00114977	1323991
+Horst1	Black Russian Terrier	breed	0.115778	0.00117167	1324098
+Horst1	Black and Tan Coonhound	breed	0.117257	0.0011656	1322894
+Horst1	Bloodhound	breed	0.116569	0.00114041	1323917
+Horst1	Blue Gascony Griffon	breed	0.115601	0.00112175	1324172
+Horst1	Blue Picardy Spaniel	breed	0.115925	0.00115256	1324142
+Horst1	Bluetick Coonhound	breed	0.116207	0.00113037	1323754
+Horst1	Boerboel	breed	0.116529	0.00114153	1324130
+Horst1	Bohemian Shepherd	breed	0.116701	0.00118827	1323950
+Horst1	Bolognese	breed	0.115168	0.00112571	1324047
+Horst1	Boston Terrier	breed	0.116827	0.00112132	1324070
+Horst1	Bourbonnais Pointing Dog	breed	0.115429	0.00118295	1324089
+Horst1	Bouvier des Ardennes	breed	0.116231	0.00119263	1323443
+Horst1	Bouvier des Flandres	breed	0.116665	0.00116306	1324064
+Horst1	Boxer	mastiff	0.116737	0.00115689	1323886
+Horst1	Boykin Spaniel	breed	0.115663	0.00114447	1324083
+Horst1	Bracco Italiano	breed	0.115478	0.00114445	1324059
+Horst1	Braques Francais	breed	0.115498	0.00113812	1324094
+Horst1	Brazilian Terrier	breed	0.116391	0.00117482	1323844
+Horst1	Briard	breed	0.11633	0.00114917	1324042
+Horst1	Briquet Griffon Vendeen	breed	0.114744	0.00112478	1323960
+Horst1	Brittany	breed	0.1156	0.00114679	1324089
+Horst1	Broholmer	breed	0.115952	0.00115331	1324032
+Horst1	Bruno Jura Hound	breed	0.115361	0.00112895	1324107
+Horst1	Brussels Griffon	breed	0.115142	0.00113798	1324063
+Horst1	Brussels Griffon (smooth)	breed	0.115388	0.00114876	1323995
+Horst1	Bull Terrier	breed	0.117344	0.00116088	1323836
+Horst1	Bullmastiff	mastiff	0.116999	0.001138	1324134
+Horst1	Cairn Terrier	breed	0.115868	0.00113189	1324012
+Horst1	Canaan Dog	breed	0.107702	0.0010978	1324042
+Horst1	Cane Corso	mastiff	0.116164	0.00115735	1324152
+Horst1	Cardigan Welsh Corgi	breed	0.116395	0.00112273	1324040
+Horst1	Catahoula Leopard Dog	breed	0.11579	0.00114707	1324166
+Horst1	Catalan Sheepdog	breed	0.116349	0.00112498	1324089
+Horst1	Catalburun	breed	0.114396	0.00113476	1324124
+Horst1	Caucasian Ovcharka	breed	0.110278	0.00108723	1324151
+Horst1	Cavalier King Charles Spaniel	breed	0.115755	0.00115152	1323998
+Horst1	Central Asian Shepherd Dog	breed	0.107117	0.00110574	1324142
+Horst1	Cesky Fousek	breed	0.116076	0.0011436	1324083
+Horst1	Cesky Terrier	breed	0.116671	0.0011647	1323824
+Horst1	Chesapeake Bay Retriever	breed	0.116288	0.00111851	1324109
+Horst1	Chihuahua	breed	0.113948	0.00114592	1323958
+Horst1	Chinese Crested	breed	0.114876	0.00113822	1323978
+Horst1	Chinese Shar-Pei	breed	0.0972305	0.00112599	1324105
+Horst1	Chinook	breed	0.113273	0.00119245	1324038
+Horst1	Chow Chow	breed	0.0944454	0.00111904	1324001
+Horst1	Cirneco dell'Etna	breed	0.115406	0.00113582	1324121
+Horst1	Clumber Spaniel	breed	0.116399	0.00114593	1323841
+Horst1	Cocker Spaniel	breed	0.116078	0.00113531	1324023
+Horst1	Collie	breed	0.116112	0.00113873	1323910
+Horst1	Continental Bulldog	breed	0.117046	0.00115235	1324077
+Horst1	Continental Toy Spaniel (Papillon)	breed	0.115342	0.00112765	1324115
+Horst1	Continental Toy Spaniel (Phalene)	breed	0.11517	0.00112516	1324053
+Horst1	Coton de Tulear	breed	0.114351	0.00112704	1324076
+Horst1	Cretan Tracer	breed	0.113062	0.00112801	1324078
+Horst1	Croatian Sheepdog	breed	0.1149	0.00113554	1324085
+Horst1	Curly-Coated Retriever	breed	0.116057	0.00115534	1323937
+Horst1	Czechoslovakian Wolfdog	breed	0.101511	0.00128408	1324091
+Horst1	Dachshund	breed	0.11592	0.00114602	1324117
+Horst1	Dalmatian	breed	0.11589	0.00115869	1323900
+Horst1	Dandie Dinmont Terrier	breed	0.11594	0.00119728	1323924
+Horst1	Danish-Swedish Farmdog	breed	0.115835	0.00114032	1324137
+Horst1	Doberman Pinscher	breed	0.116081	0.00118296	1323909
+Horst1	Dogo Argentino	breed	0.117116	0.0011474	1324041
+Horst1	Dogo Canario	breed	0.116705	0.00113672	1324130
+Horst1	Dogue de Bordeaux	mastiff	0.11633	0.00116168	1324021
+Horst1	Drever	breed	0.115344	0.00113184	1324041
+Horst1	Dutch Partridge Dog	breed	0.115229	0.00119121	1323234
+Horst1	Dutch Shepherd	breed	0.116504	0.0011497	1324139
+Horst1	East-European shepherd	breed	0.116683	0.00115301	1324156
+Horst1	Elo	breed	0.108041	0.0010855	1324080
+Horst1	English Bulldog	mastiff	0.117466	0.00114508	1323831
+Horst1	English Cocker Spaniel	breed	0.115908	0.00114787	1324026
+Horst1	English Foxhound	breed	0.115756	0.00116266	1323862
+Horst1	English Pointer	breed	0.115072	0.00115935	1324121
+Horst1	English Setter	breed	0.115143	0.00114272	1324039
+Horst1	English Shepherd	breed	0.115701	0.00113111	1324066
+Horst1	English Springer Spaniel	breed	0.116035	0.00114454	1324069
+Horst1	English Toy Spaniel	breed	0.115905	0.00114282	1323923
+Horst1	English Toy Terrier	breed	0.115934	0.0011369	1324061
+Horst1	Entlebucher Mountain Dog	breed	0.115621	0.00120554	1323915
+Horst1	Estonian Hound	breed	0.116049	0.0011492	1324044
+Horst1	Estrela Mountain Dog	breed	0.114651	0.00110845	1324156
+Horst1	Eurasier	breed	0.1043	0.00109695	1324089
+Horst1	Field Spaniel	breed	0.115884	0.0011417	1323930
+Horst1	Finnish Hound	breed	0.115553	0.00111584	1324067
+Horst1	Finnish Spitz	breed	0.112072	0.0011175	1323967
+Horst1	Flat-Coated Retriever	breed	0.116347	0.00116526	1324031
+Horst1	Formosan Mountain Dog	breed	0.103203	0.00111424	1324039
+Horst1	French Bulldog	breed	0.117117	0.0011321	1323993
+Horst1	French Spaniel	breed	0.11566	0.00115363	1324043
+Horst1	Galgo Espanol	sighthound	0.117466	0.00113216	1324195
+Horst1	German Giant Spitz	breed	0.114788	0.00114868	1323779
+Horst1	German Hound	breed	0.115562	0.00113746	1323826
+Horst1	German Hunting Terrier	breed	0.116352	0.00112673	1324078
+Horst1	German Pinscher	breed	0.115323	0.00114475	1324102
+Horst1	German Shepherd Dog	breed	0.116962	0.00117908	1324082
+Horst1	German Shorthaired Pointer	breed	0.115368	0.00115302	1324094
+Horst1	German Spaniel	breed	0.115919	0.00113594	1323941
+Horst1	German Spitz	breed	0.113639	0.00110446	1324151
+Horst1	German Spitz Klein	breed	0.115397	0.00112022	1324126
+Horst1	German Spitz Mittel	breed	0.114935	0.00112506	1324127
+Horst1	German Wirehaired Pointer	breed	0.115827	0.0011356	1324089
+Horst1	Giant Schnauzer	breed	0.11553	0.00112385	1324113
+Horst1	Glen of Imaal Terrier	breed	0.116586	0.0011709	1323949
+Horst1	Golden Retriever	breed	0.116104	0.00114461	1324024
+Horst1	Gordon Setter	breed	0.115621	0.00122432	1323050
+Horst1	Gotland Hound	breed	0.115203	0.00116104	1323261
+Horst1	Grand Basset Griffon Vendeen	breed	0.115756	0.00116644	1324092
+Horst1	Grand Bleu de Gascogne	breed	0.116111	0.00113904	1323348
+Horst1	Grand Griffon Vendeen	breed	0.115695	0.00115558	1323968
+Horst1	Great Anglo-French Tricolour Hound	breed	0.113319	0.00113714	1324107
+Horst1	Great Anglo-French White and Orange Hound	breed	0.11611	0.00115333	1324113
+Horst1	Great Dane	Great Dane	0.117186	0.00116283	1324047
+Horst1	Great Pyrenees	breed	0.115229	0.00114006	1324121
+Horst1	Greater Swiss Mountain Dog	breed	0.115877	0.00119113	1323870
+Horst1	Greenland Dog	breed	0.0992095	0.0011327	1323961
+Horst1	Griffon Fauve de Bretagne	breed	0.115227	0.00121494	1323289
+Horst1	Griffon Nivernais	breed	0.115499	0.00111875	1324120
+Horst1	Groenendael	breed	0.116727	0.00115949	1324040
+Horst1	Hallefors Elkhound	breed	0.111618	0.00115657	1323363
+Horst1	Hamiltonstovare	breed	0.114832	0.0011744	1324056
+Horst1	Hanoverian Scenthound	breed	0.115537	0.00117576	1323019
+Horst1	Harrier	breed	0.115298	0.00117958	1324035
+Horst1	Havanese	breed	0.115223	0.00112856	1324159
+Horst1	Hellenic Hound	breed	0.114083	0.001132	1324093
+Horst1	Hokkaido	breed	0.096204	0.0011449	1323713
+Horst1	Hortaya Borzaya	breed	0.114796	0.0011537	1323994
+Horst1	Hovawart	breed	0.116519	0.00112091	1324067
+Horst1	Ibizan Hound	breed	0.114859	0.00117139	1324072
+Horst1	Icelandic Sheepdog	breed	0.114628	0.00112614	1324044
+Horst1	Irish Red and White Setter	breed	0.116197	0.00119848	1321719
+Horst1	Irish Setter	breed	0.115535	0.00119158	1324104
+Horst1	Irish Terrier	breed	0.115945	0.00114031	1323702
+Horst1	Irish Water Spaniel	breed	0.116129	0.00116814	1323965
+Horst1	Japanese Akita	breed	0.0955725	0.00112257	1323889
+Horst1	Japanese Chin	breed	0.1091	0.0011899	1324029
+Horst1	Japanese Spitz	breed	0.113884	0.00110511	1324055
+Horst1	Kai Ken	breed	0.101319	0.00115777	1324018
+Horst1	Kangal	breed	0.108727	0.00113541	1324082
+Horst1	Kars	breed	0.109165	0.00110427	1324146
+Horst1	Keeshond	breed	0.11509	0.00113318	1324147
+Horst1	Kerry Blue Terrier	breed	0.116148	0.00113201	1323839
+Horst1	Kintamani	breed	0.0915808	0.00115539	1322785
+Horst1	Kishu	breed	0.0959916	0.00113188	1323945
+Horst1	Kromfohrlander	breed	0.115895	0.00116102	1323886
+Horst1	Kuvasz	breed	0.114192	0.00112937	1324118
+Horst1	Labrador Retriever	breed	0.116539	0.00115072	1323894
+Horst1	Lagotto Romagnolo	breed	0.11536	0.00112273	1324106
+Horst1	Lakeland Terrier	breed	0.11595	0.00114709	1323993
+Horst1	Lancashire Heeler	breed	0.115879	0.00112249	1324077
+Horst1	Landseer	breed	0.116118	0.00113305	1323996
+Horst1	Large Munsterlander	breed	0.116124	0.00115931	1323203
+Horst1	Leonberger	breed	0.116865	0.00115721	1324046
+Horst1	Lhasa Apso	breed	0.10813	0.00112523	1324085
+Horst1	Lowchen	breed	0.115574	0.00117374	1324050
+Horst1	Magyar Agar	sighthound	0.118263	0.00113564	1324167
+Horst1	Majorca Mastiff	breed	0.117125	0.00114752	1324041
+Horst1	Maltese	breed	0.115774	0.00113696	1324033
+Horst1	Manchester Terrier (Standard)	breed	0.115725	0.00117829	1323910
+Horst1	Maremma Sheepdog	breed	0.115156	0.0011226	1324134
+Horst1	Mastiff	mastiff	0.116566	0.00111239	1324155
+Horst1	Miniature Bull Terrier	breed	0.117252	0.00116943	1323808
+Horst1	Miniature Pinscher	breed	0.116064	0.00112483	1324115
+Horst1	Miniature Poodle	breed	0.115794	0.00118224	1322800
+Horst1	Miniature Schnauzer	breed	0.115702	0.00117633	1323986
+Horst1	Mountain Cur	breed	0.115972	0.00111853	1324087
+Horst1	Mudi	breed	0.115186	0.00112153	1324054
+Horst1	Neapolitan Mastiff	mastiff	0.116424	0.00114729	1324146
+Horst1	Newfoundland	mastiff	0.115716	0.00114425	1324167
+Horst1	Norfolk Terrier	breed	0.114782	0.00120293	1323854
+Horst1	Norrbottenspitz	breed	0.112561	0.00110648	1324085
+Horst1	Norwegian Buhund	breed	0.114539	0.00112429	1324083
+Horst1	Norwegian Elkhound	breed	0.113994	0.00112179	1324107
+Horst1	Norwegian Lundehund	breed	0.114996	0.00119354	1323358
+Horst1	Norwich Terrier	breed	0.11518	0.00114024	1323904
+Horst1	Nova Scotia Duck Tolling Retriever	breed	0.115994	0.00117868	1324112
+Horst1	Old English Sheepdog	breed	0.116896	0.00115992	1324077
+Horst1	Old German Shepherd	breed	0.116439	0.00114988	1324043
+Horst1	Olde English Bulldogge	breed	0.116868	0.00117035	1324031
+Horst1	Otterhound	breed	0.115687	0.00113977	1324018
+Horst1	Parson Russell Terrier	breed	0.116204	0.0011322	1324101
+Horst1	Patterdale Terrier	breed	0.116282	0.00113623	1324120
+Horst1	Pekingese	breed	0.109468	0.00113828	1324030
+Horst1	Pembroke Welsh Corgi	breed	0.11563	0.00114738	1323166
+Horst1	Peruvian Hairless	breed	0.115303	0.00117722	1324063
+Horst1	Petit Basset Griffon Vendeen	breed	0.115388	0.00114948	1324061
+Horst1	Petit Bleu de Gascogne	breed	0.115713	0.00115254	1324109
+Horst1	Pharaoh Hound	breed	0.115963	0.00117256	1323968
+Horst1	Picardy Shepherd	breed	0.116771	0.0011809	1323683
+Horst1	Picardy Spaniel	breed	0.115791	0.00115848	1324095
+Horst1	Plott Hound	breed	0.116162	0.0011555	1323340
+Horst1	Polish Greyhound	sighthound	0.116289	0.00112136	1324190
+Horst1	Polish Lowland Sheepdog	breed	0.115275	0.00110852	1323883
+Horst1	Polish Tatra Sheepdog	breed	0.114802	0.00114397	1324047
+Horst1	Pomeranian	breed	0.11536	0.00110965	1324119
+Horst1	Pont-Audemer spaniel	breed	0.115789	0.00116704	1324068
+Horst1	Poodle	breed	0.116172	0.00117514	1322866
+Horst1	Porcelaine	breed	0.115376	0.0011867	1323174
+Horst1	Portuguese Podengo	breed	0.115376	0.00109473	1323997
+Horst1	Portuguese Podengo Pequeno	breed	0.115555	0.00112701	1324132
+Horst1	Portuguese Pointer	breed	0.115028	0.00117988	1322947
+Horst1	Portuguese Sheepdog	breed	0.11557	0.00117424	1324030
+Horst1	Portuguese Water Dog	breed	0.115761	0.00113055	1324093
+Horst1	Posavac Hound	breed	0.11403	0.00118285	1323267
+Horst1	Prague Ratter	breed	0.115573	0.00113628	1324071
+Horst1	Pudelpointer	breed	0.11577	0.00113682	1324073
+Horst1	Pug	breed	0.115431	0.00116948	1322997
+Horst1	Puli	breed	0.114995	0.00111292	1324084
+Horst1	Pumi	breed	0.114967	0.00112102	1324119
+Horst1	Pyrenean Mastiff	mastiff	0.115385	0.00113195	1324165
+Horst1	Pyrenean Shepherd	breed	0.115765	0.00116191	1324001
+Horst1	Rat Terrier	breed	0.115012	0.0011646	1323983
+Horst1	Ratonero Bodeguero Andaluz	breed	0.115189	0.0012383	1323458
+Horst1	Redbone Coonhound	breed	0.116127	0.00114533	1324113
+Horst1	Rhodesian Ridgeback	breed	0.11592	0.00117408	1324088
+Horst1	Russian Hound	breed	0.114177	0.00113221	1324085
+Horst1	Russian Toy	breed	0.115457	0.00110635	1324114
+Horst1	Russian Tsvetnaya Bolonka	breed	0.114297	0.00111804	1324103
+Horst1	Saarloos Wolfdog	breed	0.0977858	0.00127232	1324054
+Horst1	Saint Bernard	mastiff	0.116452	0.00113093	1324192
+Horst1	Saint Miguel Cattle Dog	breed	0.115987	0.00115772	1323937
+Horst1	Saint-Usuge Spaniel	breed	0.115719	0.00117085	1322892
+Horst1	Saluki	sighthound	0.10857	0.00112826	1324093
+Horst1	Samoyed	breed	0.109111	0.00113868	1324018
+Horst1	Sarabi	breed	0.108851	0.00113975	1324032
+Horst1	Sarplaninac	breed	0.111581	0.0011151	1324142
+Horst1	Schapendoes	breed	0.115622	0.00115466	1323997
+Horst1	Schipperke	breed	0.115273	0.00114268	1324034
+Horst1	Scottish Deerhound	sighthound	0.120173	0.00120083	1323926
+Horst1	Sealyham Terrier	breed	0.116637	0.00114215	1323754
+Horst1	Segugio Italiano	breed	0.115021	0.00111442	1324140
+Horst1	Shetland Sheepdog	breed	0.116578	0.00113263	1324013
+Horst1	Shiba Inu	breed	0.0975968	0.00112781	1324044
+Horst1	Shih Tzu	breed	0.109624	0.00114287	1323988
+Horst1	Shikoku	breed	0.0935736	0.00117226	1322864
+Horst1	Shiloh Shepherd	breed	0.114437	0.00119256	1323361
+Horst1	Silken Windhound	breed	0.117552	0.00115176	1323854
+Horst1	Silky Terrier	breed	0.115462	0.0011407	1324079
+Horst1	Skye Terrier	breed	0.116219	0.00115737	1323939
+Horst1	Sloughi	sighthound	0.113482	0.00114317	1324080
+Horst1	Slovak Cuvac	breed	0.114548	0.00112835	1324012
+Horst1	Slovakian Wirehaired Pointer	breed	0.115744	0.00117305	1324016
+Horst1	Slovensky Kopov	breed	0.115992	0.00115706	1323990
+Horst1	Small Munsterlander	breed	0.11531	0.00114995	1324112
+Horst1	Small Swiss Hound	breed	0.115743	0.00116098	1323530
+Horst1	Smooth Fox Terrier	breed	0.11682	0.00115281	1323950
+Horst1	Soe1	ancient	0.118988	0.00120404	1313040
+Horst1	South Russian Ovcharka	breed	0.112799	0.00112762	1324050
+Horst1	Spanish Mastiff	mastiff	0.11495	0.00113183	1324191
+Horst1	Spanish Water Dog	breed	0.115311	0.00111903	1324118
+Horst1	Spinone Italiano	breed	0.115845	0.00113235	1324109
+Horst1	Stabyhoun	breed	0.115534	0.00113659	1323934
+Horst1	Staffordshire Bull Terrier	breed	0.117506	0.00115209	1324049
+Horst1	Standard Schnauzer	breed	0.115338	0.00116551	1323372
+Horst1	Sussex Spaniel	breed	0.115794	0.00119547	1323752
+Horst1	Swedish Elkhound	breed	0.114086	0.00111258	1324072
+Horst1	Swedish Lapphund	breed	0.113756	0.00112234	1324086
+Horst1	Swedish Vallhund	breed	0.114824	0.00115988	1324025
+Horst1	Swedish White Elkhound	breed	0.113987	0.00112778	1324030
+Horst1	Swiss Hound	breed	0.115289	0.00117152	1324053
+Horst1	Tamaskan	breed	0.107512	0.00124211	1321995
+Horst1	Tazi	breed	0.108418	0.00116451	1324001
+Horst1	Teddy Roosevelt Terrier	breed	0.115352	0.00113214	1324061
+Horst1	Thai Ridgeback	breed	0.0954198	0.001125	1324120
+Horst1	Tibetan Spaniel	breed	0.106607	0.00113733	1324112
+Horst1	Tibetan Terrier	breed	0.111213	0.00112689	1324054
+Horst1	Tosa Inu	breed	0.11126	0.00114773	1324057
+Horst1	Toy Fox Terrier	breed	0.116254	0.00110874	1323892
+Horst1	Toy Poodle	breed	0.115465	0.00113212	1323971
+Horst1	Treeing Walker Coonhound	breed	0.116019	0.00123087	1323306
+Horst1	Turkish Mastiff	breed	0.108659	0.00111025	1324144
+Horst1	Turkish Zerdava	breed	0.110991	0.00114128	1324119
+Horst1	Village (Europe)	village	0.114644	0.00112276	1323960
+Horst1	Village (other)	village	0.108293	0.00108895	1324231
+Horst1	Vizsla	breed	0.115741	0.00118813	1324078
+Horst1	Volpino Italiano	breed	0.115401	0.00112969	1324037
+Horst1	Weimaraner	breed	0.115729	0.00118509	1324125
+Horst1	Welsh Springer Spaniel	breed	0.11565	0.00115251	1324028
+Horst1	Welsh Terrier	breed	0.116218	0.00112753	1324029
+Horst1	Whippet	sighthound	0.11936	0.00115439	1324170
+Horst1	White Swiss Shepherd Dog	breed	0.116141	0.00115525	1324146
+Horst1	Wire Fox Terrier	breed	0.115927	0.00113641	1324044
+Horst1	Wirehaired Pointing Griffon	breed	0.115233	0.0011478	1324081
+Horst1	Wolf (Europe)	wolf	0.0613273	0.000963067	1324211
+Horst1	Wolf (other)	wolf	0.0608225	0.000893004	1324231
+Horst1	Xoloitzcuintli	breed	0.114737	0.00112427	1324164
+Horst1	Yorkshire Terrier	breed	0.115975	0.0011408	1324078
+Horst1	Zagar	breed	0.114011	0.00113082	1324150
+Soe1	Affenpinscher	breed	0.116488	0.0011643	1313526
+Soe1	Afghan Hound	sighthound	0.106916	0.00118938	1312698
+Soe1	Airedale Terrier	breed	0.117547	0.00123263	1312703
+Soe1	Akbash	breed	0.109663	0.00112006	1313651
+Soe1	Alaskan Malamute	breed	0.102268	0.00114452	1313581
+Soe1	Alpine Dachsbracke	breed	0.115868	0.00117069	1313532
+Soe1	American Akita	breed	0.0970994	0.00116331	1313598
+Soe1	American Bulldog	breed	0.119443	0.00119806	1313571
+Soe1	American Eskimo Dog	breed	0.115485	0.00113575	1313554
+Soe1	American Foxhound	breed	0.116557	0.00115031	1313610
+Soe1	American Hairless Terrier	breed	0.117022	0.00115751	1313551
+Soe1	American Staffordshire Terrier	breed	0.119382	0.00120114	1313573
+Soe1	American Water Spaniel	breed	0.116567	0.00114638	1313598
+Soe1	Anatolian Shepherd Dog	breed	0.109136	0.00111609	1313627
+Soe1	Appenzeller Sennenhund	breed	0.11695	0.00114862	1313379
+Soe1	Ariege Pointer	breed	0.115484	0.00116929	1313518
+Soe1	Ariegeois	breed	0.115835	0.00123417	1313073
+Soe1	Artois Hound	breed	0.115729	0.00118651	1313395
+Soe1	Australian Cattle Dog	breed	0.116943	0.00116424	1313565
+Soe1	Australian Kelpie	breed	0.116102	0.00112796	1313607
+Soe1	Australian Shepherd	breed	0.116557	0.0011299	1313558
+Soe1	Australian Terrier	breed	0.116543	0.00116699	1313574
+Soe1	Auvergne Pointer	breed	0.115301	0.00119473	1313574
+Soe1	Azawakh	sighthound	0.110044	0.00115669	1295937
+Soe1	Barbet	breed	0.116027	0.00117265	1313578
+Soe1	Basset Artesien Normand	breed	0.115867	0.00118198	1313481
+Soe1	Basset Fauve de Bretagne	breed	0.115562	0.00111639	1313626
+Soe1	Basset Hound	breed	0.115683	0.0012204	1313538
+Soe1	Bavarian Mountain Scent Hound	breed	0.115943	0.00112984	1313582
+Soe1	Beauceron	breed	0.117035	0.00114906	1313586
+Soe1	Bedlington Terrier	breed	0.11782	0.00120874	1313420
+Soe1	Belgian Laekenois	breed	0.117148	0.00115255	1313569
+Soe1	Belgian Malinois	breed	0.116767	0.00111924	1313623
+Soe1	Belgian Sheepdog	breed	0.117246	0.00116239	1313546
+Soe1	Belgian Tervuren	breed	0.116989	0.00112906	1313609
+Soe1	Bergamasco Sheepdog	breed	0.116269	0.0011701	1313614
+Soe1	Bernese Mountain Dog	breed	0.117357	0.00114938	1313540
+Soe1	Bichon Frise	breed	0.115824	0.00113434	1313603
+Soe1	Biewer Terrier	breed	0.116428	0.00113403	1313548
+Soe1	Billy	breed	0.115838	0.00116263	1313513
+Soe1	Black Russian Terrier	breed	0.1159	0.00117742	1313586
+Soe1	Black and Tan Coonhound	breed	0.117248	0.00116221	1312535
+Soe1	Bloodhound	breed	0.116721	0.00117184	1313478
+Soe1	Blue Gascony Griffon	breed	0.11602	0.00113587	1313655
+Soe1	Blue Picardy Spaniel	breed	0.116937	0.00115267	1313631
+Soe1	Bluetick Coonhound	breed	0.116759	0.00115256	1313276
+Soe1	Boerboel	breed	0.118488	0.00120957	1313621
+Soe1	Bohemian Shepherd	breed	0.11698	0.00117283	1313488
+Soe1	Bolognese	breed	0.115869	0.00115002	1313598
+Soe1	Boston Terrier	breed	0.119707	0.00119984	1313568
+Soe1	Bourbonnais Pointing Dog	breed	0.115973	0.00120818	1313599
+Soe1	Bouvier des Ardennes	breed	0.116748	0.00118821	1313015
+Soe1	Bouvier des Flandres	breed	0.117449	0.0011746	1313562
+Soe1	Boxer	mastiff	0.119954	0.00120229	1313492
+Soe1	Boykin Spaniel	breed	0.116611	0.0011762	1313597
+Soe1	Bracco Italiano	breed	0.115716	0.00115427	1313552
+Soe1	Braques Francais	breed	0.116036	0.00115136	1313606
+Soe1	Brazilian Terrier	breed	0.117261	0.00117861	1313470
+Soe1	Briard	breed	0.116726	0.00115592	1313552
+Soe1	Briquet Griffon Vendeen	breed	0.115284	0.0011623	1313468
+Soe1	Brittany	breed	0.11626	0.00117104	1313590
+Soe1	Broholmer	breed	0.116711	0.00117346	1313516
+Soe1	Bruno Jura Hound	breed	0.116088	0.00114045	1313637
+Soe1	Brussels Griffon	breed	0.115922	0.00114025	1313578
+Soe1	Brussels Griffon (smooth)	breed	0.116225	0.00115905	1313516
+Soe1	Bull Terrier	breed	0.119263	0.0012117	1313413
+Soe1	Bullmastiff	mastiff	0.11912	0.0011916	1313624
+Soe1	Cairn Terrier	breed	0.116763	0.0011735	1313551
+Soe1	Canaan Dog	breed	0.107813	0.00111937	1313570
+Soe1	Cane Corso	mastiff	0.117944	0.00116763	1313663
+Soe1	Cardigan Welsh Corgi	breed	0.117561	0.001162	1313576
+Soe1	Catahoula Leopard Dog	breed	0.116325	0.00116998	1313651
+Soe1	Catalan Sheepdog	breed	0.116192	0.00114215	1313586
+Soe1	Catalburun	breed	0.114581	0.00114094	1313631
+Soe1	Caucasian Ovcharka	breed	0.110213	0.00111668	1313645
+Soe1	Cavalier King Charles Spaniel	breed	0.116442	0.00119235	1313512
+Soe1	Central Asian Shepherd Dog	breed	0.107199	0.00111626	1313635
+Soe1	Cesky Fousek	breed	0.116207	0.00116152	1313583
+Soe1	Cesky Terrier	breed	0.116876	0.00119806	1313400
+Soe1	Chesapeake Bay Retriever	breed	0.117881	0.00111899	1313616
+Soe1	Chihuahua	breed	0.114358	0.00116467	1313474
+Soe1	Chinese Crested	breed	0.115562	0.00117602	1313505
+Soe1	Chinese Shar-Pei	breed	0.0975276	0.00113881	1313599
+Soe1	Chinook	breed	0.114295	0.00118596	1313538
+Soe1	Chow Chow	breed	0.094393	0.00111754	1313511
+Soe1	Cirneco dell'Etna	breed	0.115505	0.00112664	1313610
+Soe1	Clumber Spaniel	breed	0.116647	0.00117648	1313413
+Soe1	Cocker Spaniel	breed	0.116776	0.00117376	1313537
+Soe1	Collie	breed	0.116561	0.00115514	1313435
+Soe1	Continental Bulldog	breed	0.120084	0.00120513	1313581
+Soe1	Continental Toy Spaniel (Papillon)	breed	0.116574	0.00115224	1313618
+Soe1	Continental Toy Spaniel (Phalene)	breed	0.116139	0.00112189	1313539
+Soe1	Coton de Tulear	breed	0.115246	0.00113845	1313586
+Soe1	Cretan Tracer	breed	0.113449	0.00114967	1313566
+Soe1	Croatian Sheepdog	breed	0.115404	0.00114045	1313601
+Soe1	Curly-Coated Retriever	breed	0.117204	0.00114695	1313461
+Soe1	Czechoslovakian Wolfdog	breed	0.102046	0.00129165	1313589
+Soe1	Dachshund	breed	0.116119	0.00116309	1313609
+Soe1	Dalmatian	breed	0.116595	0.00117797	1313508
+Soe1	Dandie Dinmont Terrier	breed	0.117138	0.00121532	1313455
+Soe1	Danish-Swedish Farmdog	breed	0.116747	0.00114309	1313627
+Soe1	Doberman Pinscher	breed	0.116314	0.00120321	1313462
+Soe1	Dogo Argentino	breed	0.119508	0.00117782	1313549
+Soe1	Dogo Canario	breed	0.118876	0.00116778	1313625
+Soe1	Dogue de Bordeaux	mastiff	0.118533	0.00117644	1313548
+Soe1	Drever	breed	0.116105	0.00115188	1313566
+Soe1	Dutch Partridge Dog	breed	0.115643	0.00118296	1312875
+Soe1	Dutch Shepherd	breed	0.116817	0.00115194	1313631
+Soe1	East-European shepherd	breed	0.117037	0.00114672	1313634
+Soe1	Elo	breed	0.108232	0.00111779	1313582
+Soe1	English Bulldog	mastiff	0.120266	0.00122501	1313369
+Soe1	English Cocker Spaniel	breed	0.11628	0.00114596	1313547
+Soe1	English Foxhound	breed	0.116195	0.00118204	1313376
+Soe1	English Pointer	breed	0.115971	0.0011645	1313609
+Soe1	English Setter	breed	0.115703	0.00116096	1313550
+Soe1	English Shepherd	breed	0.116585	0.00114542	1313561
+Soe1	English Springer Spaniel	breed	0.116411	0.00114277	1313540
+Soe1	English Toy Spaniel	breed	0.11662	0.00114671	1313425
+Soe1	English Toy Terrier	breed	0.116911	0.00115742	1313593
+Soe1	Entlebucher Mountain Dog	breed	0.116199	0.00118332	1313448
+Soe1	Estonian Hound	breed	0.116233	0.00114077	1313563
+Soe1	Estrela Mountain Dog	breed	0.114997	0.00114911	1313644
+Soe1	Eurasier	breed	0.104458	0.00112303	1313602
+Soe1	Field Spaniel	breed	0.116335	0.00115184	1313459
+Soe1	Finnish Hound	breed	0.115965	0.00113189	1313573
+Soe1	Finnish Spitz	breed	0.111999	0.00114782	1313498
+Soe1	Flat-Coated Retriever	breed	0.117444	0.00119052	1313546
+Soe1	Formosan Mountain Dog	breed	0.103534	0.00112257	1313551
+Soe1	French Bulldog	breed	0.119199	0.00120537	1313531
+Soe1	French Spaniel	breed	0.116408	0.00117817	1313586
+Soe1	Galgo Espanol	sighthound	0.116854	0.00112989	1313670
+Soe1	German Giant Spitz	breed	0.114825	0.00114507	1313301
+Soe1	German Hound	breed	0.116056	0.00116261	1313350
+Soe1	German Hunting Terrier	breed	0.117761	0.0011654	1313581
+Soe1	German Pinscher	breed	0.116293	0.00113972	1313597
+Soe1	German Shepherd Dog	breed	0.116962	0.00118084	1313572
+Soe1	German Shorthaired Pointer	breed	0.115703	0.00119287	1313593
+Soe1	German Spaniel	breed	0.116513	0.00118056	1313487
+Soe1	German Spitz	breed	0.113883	0.00112052	1313635
+Soe1	German Spitz Klein	breed	0.115962	0.0011347	1313624
+Soe1	German Spitz Mittel	breed	0.115494	0.00112844	1313619
+Soe1	German Wirehaired Pointer	breed	0.115843	0.00115154	1313586
+Soe1	Giant Schnauzer	breed	0.116006	0.00114903	1313612
+Soe1	Glen of Imaal Terrier	breed	0.118097	0.00118208	1313515
+Soe1	Golden Retriever	breed	0.117176	0.00118837	1313536
+Soe1	Gordon Setter	breed	0.115912	0.00123064	1312770
+Soe1	Gotland Hound	breed	0.115834	0.00117587	1312922
+Soe1	Grand Basset Griffon Vendeen	breed	0.116185	0.0011641	1313601
+Soe1	Grand Bleu de Gascogne	breed	0.116545	0.0011592	1312923
+Soe1	Grand Griffon Vendeen	breed	0.115795	0.00115105	1313485
+Soe1	Great Anglo-French Tricolour Hound	breed	0.113787	0.0011533	1313587
+Soe1	Great Anglo-French White and Orange Hound	breed	0.116239	0.00115397	1313602
+Soe1	Great Dane	Great Dane	0.117594	0.0011952	1313560
+Soe1	Great Pyrenees	breed	0.115957	0.00113039	1313622
+Soe1	Greater Swiss Mountain Dog	breed	0.116555	0.00115434	1313404
+Soe1	Greenland Dog	breed	0.0998119	0.00114757	1313484
+Soe1	Griffon Fauve de Bretagne	breed	0.115611	0.00120273	1312920
+Soe1	Griffon Nivernais	breed	0.115981	0.00116091	1313621
+Soe1	Groenendael	breed	0.117057	0.00116755	1313568
+Soe1	Hallefors Elkhound	breed	0.111576	0.00119664	1312955
+Soe1	Hamiltonstovare	breed	0.115689	0.00119228	1313562
+Soe1	Hanoverian Scenthound	breed	0.116013	0.00117042	1312583
+Soe1	Harrier	breed	0.115822	0.00116566	1313550
+Soe1	Havanese	breed	0.115762	0.00112733	1313642
+Soe1	Hellenic Hound	breed	0.114638	0.00115605	1313588
+Soe1	Hokkaido	breed	0.0968323	0.00116732	1313271
+Soe1	Horst1	ancient	0.118988	0.00120404	1313040
+Soe1	Hortaya Borzaya	breed	0.113391	0.00114485	1313514
+Soe1	Hovawart	breed	0.116632	0.00114557	1313582
+Soe1	Ibizan Hound	breed	0.115414	0.00117082	1313579
+Soe1	Icelandic Sheepdog	breed	0.114885	0.00113338	1313541
+Soe1	Irish Red and White Setter	breed	0.11631	0.00122299	1311457
+Soe1	Irish Setter	breed	0.115938	0.00120983	1313604
+Soe1	Irish Terrier	breed	0.117381	0.00116311	1313337
+Soe1	Irish Water Spaniel	breed	0.117279	0.00115938	1313530
+Soe1	Japanese Akita	breed	0.0959298	0.00113394	1313426
+Soe1	Japanese Chin	breed	0.109479	0.00118011	1313539
+Soe1	Japanese Spitz	breed	0.114159	0.00114341	1313566
+Soe1	Kai Ken	breed	0.102187	0.00120388	1313532
+Soe1	Kangal	breed	0.109184	0.0011244	1313575
+Soe1	Kars	breed	0.109294	0.00111852	1313642
+Soe1	Keeshond	breed	0.115168	0.0011544	1313621
+Soe1	Kerry Blue Terrier	breed	0.117531	0.0011387	1313383
+Soe1	Kintamani	breed	0.0920597	0.00114706	1312462
+Soe1	Kishu	breed	0.0964	0.00114797	1313475
+Soe1	Kromfohrlander	breed	0.116654	0.00118412	1313401
+Soe1	Kuvasz	breed	0.114626	0.00112609	1313623
+Soe1	Labrador Retriever	breed	0.117724	0.00115761	1313410
+Soe1	Lagotto Romagnolo	breed	0.115811	0.00113801	1313603
+Soe1	Lakeland Terrier	breed	0.117582	0.00118771	1313556
+Soe1	Lancashire Heeler	breed	0.116549	0.00114572	1313577
+Soe1	Landseer	breed	0.117435	0.00115852	1313555
+Soe1	Large Munsterlander	breed	0.116212	0.00118445	1312820
+Soe1	Leonberger	breed	0.117142	0.00117513	1313554
+Soe1	Lhasa Apso	breed	0.108576	0.00116022	1313599
+Soe1	Lowchen	breed	0.116028	0.00116781	1313567
+Soe1	Magyar Agar	sighthound	0.117814	0.00114563	1313644
+Soe1	Majorca Mastiff	breed	0.118676	0.00117837	1313554
+Soe1	Maltese	breed	0.115739	0.00114681	1313563
+Soe1	Manchester Terrier (Standard)	breed	0.11752	0.00121839	1313484
+Soe1	Maremma Sheepdog	breed	0.115233	0.00112096	1313633
+Soe1	Mastiff	mastiff	0.118481	0.00115965	1313643
+Soe1	Miniature Bull Terrier	breed	0.119066	0.00120989	1313388
+Soe1	Miniature Pinscher	breed	0.116034	0.00113861	1313616
+Soe1	Miniature Poodle	breed	0.116225	0.00118894	1312531
+Soe1	Miniature Schnauzer	breed	0.115924	0.00114617	1313514
+Soe1	Mountain Cur	breed	0.116884	0.0011377	1313581
+Soe1	Mudi	breed	0.115793	0.00113002	1313611
+Soe1	Neapolitan Mastiff	mastiff	0.117748	0.00117365	1313648
+Soe1	Newfoundland	mastiff	0.11732	0.00117518	1313654
+Soe1	Norfolk Terrier	breed	0.11627	0.00122171	1313406
+Soe1	Norrbottenspitz	breed	0.112394	0.00113042	1313598
+Soe1	Norwegian Buhund	breed	0.114489	0.00113362	1313578
+Soe1	Norwegian Elkhound	breed	0.114123	0.00114367	1313611
+Soe1	Norwegian Lundehund	breed	0.114612	0.00120743	1312985
+Soe1	Norwich Terrier	breed	0.116118	0.00118155	1313485
+Soe1	Nova Scotia Duck Tolling Retriever	breed	0.116381	0.00119053	1313617
+Soe1	Old English Sheepdog	breed	0.11713	0.00116321	1313577
+Soe1	Old German Shepherd	breed	0.116811	0.00114847	1313553
+Soe1	Olde English Bulldogge	breed	0.11897	0.00120005	1313550
+Soe1	Otterhound	breed	0.115719	0.00115457	1313517
+Soe1	Parson Russell Terrier	breed	0.117502	0.00115042	1313636
+Soe1	Patterdale Terrier	breed	0.117559	0.00116363	1313609
+Soe1	Pekingese	breed	0.11043	0.00116871	1313545
+Soe1	Pembroke Welsh Corgi	breed	0.115898	0.00116993	1312807
+Soe1	Peruvian Hairless	breed	0.115475	0.00116699	1313567
+Soe1	Petit Basset Griffon Vendeen	breed	0.116136	0.00116526	1313542
+Soe1	Petit Bleu de Gascogne	breed	0.116137	0.00115232	1313608
+Soe1	Pharaoh Hound	breed	0.115944	0.00115799	1313506
+Soe1	Picardy Shepherd	breed	0.117529	0.00118618	1313334
+Soe1	Picardy Spaniel	breed	0.116619	0.00116363	1313585
+Soe1	Plott Hound	breed	0.117419	0.00118041	1312915
+Soe1	Polish Greyhound	sighthound	0.115161	0.00113054	1313673
+Soe1	Polish Lowland Sheepdog	breed	0.116159	0.00112956	1313458
+Soe1	Polish Tatra Sheepdog	breed	0.114914	0.00113336	1313552
+Soe1	Pomeranian	breed	0.115927	0.00111935	1313627
+Soe1	Pont-Audemer spaniel	breed	0.116436	0.0011716	1313566
+Soe1	Poodle	breed	0.116736	0.00117528	1312511
+Soe1	Porcelaine	breed	0.116383	0.00121066	1312764
+Soe1	Portuguese Podengo	breed	0.116107	0.00113682	1313520
+Soe1	Portuguese Podengo Pequeno	breed	0.116175	0.00112834	1313624
+Soe1	Portuguese Pointer	breed	0.115848	0.00120244	1312699
+Soe1	Portuguese Sheepdog	breed	0.116477	0.00114642	1313523
+Soe1	Portuguese Water Dog	breed	0.116105	0.00116281	1313590
+Soe1	Posavac Hound	breed	0.113985	0.00118196	1312877
+Soe1	Prague Ratter	breed	0.11608	0.00115811	1313583
+Soe1	Pudelpointer	breed	0.116063	0.00116091	1313583
+Soe1	Pug	breed	0.115603	0.00117139	1312711
+Soe1	Puli	breed	0.115685	0.00114834	1313608
+Soe1	Pumi	breed	0.115201	0.00115506	1313631
+Soe1	Pyrenean Mastiff	mastiff	0.11578	0.00114661	1313647
+Soe1	Pyrenean Shepherd	breed	0.116472	0.00114642	1313553
+Soe1	Rat Terrier	breed	0.115651	0.00117711	1313512
+Soe1	Ratonero Bodeguero Andaluz	breed	0.115932	0.00125432	1313048
+Soe1	Redbone Coonhound	breed	0.117035	0.00115338	1313600
+Soe1	Rhodesian Ridgeback	breed	0.116566	0.00117455	1313590
+Soe1	Russian Hound	breed	0.114391	0.00115771	1313593
+Soe1	Russian Toy	breed	0.115669	0.00112523	1313629
+Soe1	Russian Tsvetnaya Bolonka	breed	0.114572	0.00111825	1313601
+Soe1	Saarloos Wolfdog	breed	0.0980286	0.00128916	1313572
+Soe1	Saint Bernard	mastiff	0.117453	0.00113182	1313681
+Soe1	Saint Miguel Cattle Dog	breed	0.117037	0.00116058	1313483
+Soe1	Saint-Usuge Spaniel	breed	0.116308	0.00115995	1312484
+Soe1	Saluki	sighthound	0.10829	0.00111599	1313607
+Soe1	Samoyed	breed	0.109291	0.0011545	1313535
+Soe1	Sarabi	breed	0.109303	0.00115148	1313535
+Soe1	Sarplaninac	breed	0.112069	0.00112235	1313622
+Soe1	Schapendoes	breed	0.116551	0.00116126	1313517
+Soe1	Schipperke	breed	0.116094	0.00114444	1313557
+Soe1	Scottish Deerhound	sighthound	0.118975	0.0011844	1313484
+Soe1	Sealyham Terrier	breed	0.117447	0.00116898	1313381
+Soe1	Segugio Italiano	breed	0.115607	0.00112824	1313635
+Soe1	Shetland Sheepdog	breed	0.116787	0.00113782	1313522
+Soe1	Shiba Inu	breed	0.0976088	0.00114071	1313541
+Soe1	Shih Tzu	breed	0.110171	0.00114266	1313549
+Soe1	Shikoku	breed	0.0936335	0.00119359	1312612
+Soe1	Shiloh Shepherd	breed	0.114723	0.0012104	1312953
+Soe1	Silken Windhound	breed	0.117753	0.00115929	1313360
+Soe1	Silky Terrier	breed	0.116783	0.00113852	1313582
+Soe1	Skye Terrier	breed	0.116709	0.0012162	1313454
+Soe1	Sloughi	sighthound	0.113138	0.00116618	1313579
+Soe1	Slovak Cuvac	breed	0.115082	0.0011642	1313547
+Soe1	Slovakian Wirehaired Pointer	breed	0.116027	0.00118738	1313544
+Soe1	Slovensky Kopov	breed	0.115651	0.00116053	1313528
+Soe1	Small Munsterlander	breed	0.115789	0.00114407	1313618
+Soe1	Small Swiss Hound	breed	0.116197	0.00117766	1313047
+Soe1	Smooth Fox Terrier	breed	0.118197	0.00120186	1313507
+Soe1	South Russian Ovcharka	breed	0.113095	0.00111663	1313570
+Soe1	Spanish Mastiff	mastiff	0.115653	0.00112065	1313667
+Soe1	Spanish Water Dog	breed	0.11598	0.00112574	1313618
+Soe1	Spinone Italiano	breed	0.116136	0.00113571	1313630
+Soe1	Stabyhoun	breed	0.117088	0.00112637	1313516
+Soe1	Staffordshire Bull Terrier	breed	0.119823	0.00122238	1313567
+Soe1	Standard Schnauzer	breed	0.115489	0.00114707	1312964
+Soe1	Sussex Spaniel	breed	0.11722	0.00119481	1313325
+Soe1	Swedish Elkhound	breed	0.114529	0.00111913	1313579
+Soe1	Swedish Lapphund	breed	0.113905	0.00115097	1313582
+Soe1	Swedish Vallhund	breed	0.115551	0.00114645	1313519
+Soe1	Swedish White Elkhound	breed	0.113569	0.00114052	1313535
+Soe1	Swiss Hound	breed	0.115865	0.0011747	1313574
+Soe1	Tamaskan	breed	0.1086	0.00125476	1311648
+Soe1	Tazi	breed	0.107588	0.00115942	1313535
+Soe1	Teddy Roosevelt Terrier	breed	0.116376	0.00115416	1313567
+Soe1	Thai Ridgeback	breed	0.095775	0.00111384	1313624
+Soe1	Tibetan Spaniel	breed	0.106698	0.0011288	1313615
+Soe1	Tibetan Terrier	breed	0.111807	0.00113452	1313581
+Soe1	Tosa Inu	breed	0.112763	0.00114303	1313560
+Soe1	Toy Fox Terrier	breed	0.117125	0.00113198	1313501
+Soe1	Toy Poodle	breed	0.11614	0.00115303	1313512
+Soe1	Treeing Walker Coonhound	breed	0.116217	0.00125825	1312967
+Soe1	Turkish Mastiff	breed	0.109178	0.00111159	1313639
+Soe1	Turkish Zerdava	breed	0.110778	0.00113876	1313620
+Soe1	Village (Europe)	village	0.115181	0.00117082	1313549
+Soe1	Village (other)	village	0.10869	0.00109772	1313703
+Soe1	Vizsla	breed	0.1156	0.00119543	1313583
+Soe1	Volpino Italiano	breed	0.115763	0.00111581	1313537
+Soe1	Weimaraner	breed	0.115508	0.00120456	1313628
+Soe1	Welsh Springer Spaniel	breed	0.116474	0.0011763	1313529
+Soe1	Welsh Terrier	breed	0.117524	0.0011615	1313598
+Soe1	Whippet	sighthound	0.119025	0.00115033	1313653
+Soe1	White Swiss Shepherd Dog	breed	0.116614	0.0011624	1313631
+Soe1	Wire Fox Terrier	breed	0.117229	0.00116514	1313553
+Soe1	Wirehaired Pointing Griffon	breed	0.115792	0.00115806	1313590
+Soe1	Wolf (Europe)	wolf	0.0613876	0.000967627	1313690
+Soe1	Wolf (other)	wolf	0.0606571	0.0009094	1313703
+Soe1	Xoloitzcuintli	breed	0.11542	0.00111943	1313648
+Soe1	Yorkshire Terrier	breed	0.117536	0.0011426	1313581
+Soe1	Zagar	breed	0.114143	0.00113664	1313651

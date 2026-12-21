@@ -1,8 +1,8 @@
 comparison	breeds	f4_x1000	z
-European sighthounds	Whippet, Scottish Deerhound, Magyar Agar, Polish Greyhound, Galgo Espanol	-1.287	-3.8
-non-European sighthounds	Saluki, Sloughi, Azawakh, Afghan Hound	-0.837	-2.18
-molossers	Mastiff, Bullmastiff, Boxer, English Bulldog, Dogue de Bordeaux, Neapolitan Mastiff, Cane Corso	1.526	4.21
-mountain and livestock mastiffs	Saint Bernard, Newfoundland, Spanish Mastiff, Pyrenean Mastiff	0.413	1.16
-symmetry SAMN10741017 vs SAMN14820584		0.472	0.94
-symmetry SAMN10741017 vs SAMN14820585		0.425	0.87
-symmetry SAMN14820584 vs SAMN14820585		-0.063	-0.13
+European sighthounds	Whippet, Scottish Deerhound, Magyar Agar, Polish Greyhound, Galgo Espanol	-1.149	-3.41
+non-European sighthounds	Saluki, Sloughi, Azawakh, Afghan Hound	-0.653	-1.73
+molossers	Mastiff, Bullmastiff, Boxer, English Bulldog, Dogue de Bordeaux, Neapolitan Mastiff, Cane Corso	1.682	4.71
+mountain and livestock mastiffs	Saint Bernard, Newfoundland, Spanish Mastiff, Pyrenean Mastiff	0.498	1.42
+symmetry SAMN10741017 vs SAMN14820584		0.454	0.92
+symmetry SAMN10741017 vs SAMN14820585		0.506	1.05
+symmetry SAMN14820584 vs SAMN14820585		0.045	0.09
