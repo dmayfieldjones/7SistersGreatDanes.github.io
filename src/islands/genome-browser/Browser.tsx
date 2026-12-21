@@ -23,6 +23,9 @@ interface TourStop {
   // `gene`, not just linked to, since the story doesn't make sense with only
   // one half of it.
   companionGene?: string
+  // Other catalog genes the story covers: lit up on the chromosomes and
+  // described in their own accordion.
+  relatedGenes?: string[]
   intro?: string
   // Overrides the gene's own catalog coordinates for the live browser's
   // default view — for a story about a variant near, not inside, the gene
@@ -36,7 +39,7 @@ interface TourStop {
   // easier to see as a picture than as a genome track.
   diagram?: 'coat' | 'aging'
   // A static picture of the locus (no live browser needed to follow the story).
-  strip?: 'coat' | 'fgf4' | 'amy2b'
+  strip?: 'coat' | 'fgf4' | 'amy2b' | 'behavior'
   // Specific published variants to mark on the browser.
   markers?: StoryMarker[]
   // Several places to look at for one story, switched between with buttons
@@ -139,6 +142,73 @@ const MORE_STORIES: MoreStory[] = [
     intro:
       "Small breeds can live up to twice as long as giant ones. The Dog Aging Project (Mariner, McCoy et al., Science, October 2026) asked whether big dogs die earlier or age faster. They measured methylation, chemical tags on DNA that change predictably with age, in 1,640 blood samples from 894 pet dogs, and found that larger dogs, and males, age faster by this molecular clock. The biggest differences were in transposons, the 'jumping genes' that make up a large share of the genome. Transposons lose tags with age, which can wake them up, and they lose tags faster in larger dogs, most of all in the youngest LINE-1 families. The authors caution that the pattern in tags does not show cause, because they did not measure transposon activity. The pictures above use the study's public data.",
   },
+  {
+    theme: 'Behavior',
+    label: 'Personality',
+    gene: 'PHIP',
+    relatedGenes: ['IRAK1BP1', 'NTNG1', 'PRMT6', 'GPR35', 'RAMP1'],
+    strip: 'behavior',
+    browser: 'optional',
+    hook: 'Do the genes behind a bold or friendly dog also shape human personality?',
+    markers: [
+      {
+        refName: 'chr12',
+        start: 40043579,
+        end: 40043580,
+        name: 'Boldness variant',
+        description:
+          'Lead variant for boldness after a surprising event (Gnanadesikan et al. 2026), chr12:40,043,580 in canFam4.',
+      },
+      {
+        refName: 'chr6',
+        start: 44898300,
+        end: 44898301,
+        name: 'Closeness variant (chr6)',
+        description:
+          'Lead variant for time spent close to a person (Gnanadesikan et al. 2026), chr6:44,898,301 in canFam4.',
+      },
+      {
+        refName: 'chr25',
+        start: 50895534,
+        end: 50895535,
+        name: 'Closeness variant (GPR35)',
+        description:
+          'Lead variant for time spent close to a person (Gnanadesikan et al. 2026), chr25:50,895,535 in canFam4.',
+      },
+      {
+        refName: 'chr25',
+        start: 48758023,
+        end: 48758024,
+        name: 'Self-control variant',
+        description:
+          'Lead variant for inhibitory control in the cylinder task (Gnanadesikan et al. 2026), chr25:48,758,024 in canFam4.',
+      },
+    ],
+    views: [
+      {
+        label: 'Boldness (PHIP)',
+        location: 'chr12:40020000-40250000',
+        note: 'The marker is the variant most strongly associated with boldness after a surprising event. It lies between genes, with IRAK1BP1 and PHIP to its right.',
+      },
+      {
+        label: 'Closeness (NTNG1, PRMT6)',
+        location: 'chr6:44480000-45040000',
+        note: 'The marker is a variant associated with time spent close to a person. PRMT6 is the nearest gene, and NTNG1 is the long gene to the left.',
+      },
+      {
+        label: 'Closeness (GPR35)',
+        location: 'chr25:50880000-50902000',
+        note: 'The marker is a second variant associated with time spent close to a person, inside GPR35.',
+      },
+      {
+        label: 'Self-control (RAMP1)',
+        location: 'chr25:48703000-48780000',
+        note: 'The marker is the variant most strongly associated with self-control. It lies inside a non-coding RNA gene, just past the end of RAMP1.',
+      },
+    ],
+    intro:
+      "Researchers at the University of Arizona and Canine Companions (Gnanadesikan et al., PLOS Genetics, December 2026) gave 1,089 Labradors, golden retrievers and their crosses the same set of behavior tests, then compared the results with each dog's DNA. Nine places in the genome were associated with self-control, interest in people, or boldness. The six genes shown here are the candidates the authors discuss at four of those places. None of the variants changes a protein, so they may affect when and where a nearby gene is switched on. Each place has a small effect: DNA differences explained about 27% of the variation in boldness after a surprise, and the region beside PHIP accounted for about 1%. The rest is spread over many genes, and human personality follows the same pattern. The link to people comes from comparing whole sets of genes. Genes associated with staying close to a person overlapped with genes tied to extraversion in people, and genes associated with boldness overlapped with genes tied to human temperament. That overlap suggests that dogs and people share some of the biology of personality, but it does not show that any one of these six genes shapes personality in people. No Great Danes were tested, and the authors caution against assuming that the results hold for other dogs.",
+  },
 ]
 
 const AMY2B_ROWS: StripRow[] = [
@@ -188,6 +258,65 @@ function StoryStrip({ kind }: { kind: NonNullable<TourStop['strip']> }) {
       )
     case 'fgf4':
       return <BreedDots />
+    case 'behavior':
+      return (
+        <>
+          <GeneStrip
+            title="Boldness after a surprise: chromosome 12"
+            chr="chr12"
+            start={40020000}
+            stop={40250000}
+            genes={[
+              { name: 'IRAK1BP1', start: 40060083, stop: 40086305 },
+              { name: 'PHIP', start: 40102603, stop: 40234495 },
+            ]}
+            markers={[{ pos: 40043580, label: 'Boldness variant' }]}
+          />
+          <GeneStrip
+            title="Staying close to a person: chromosome 6"
+            chr="chr6"
+            start={44480000}
+            stop={45040000}
+            genes={[
+              { name: 'NTNG1', start: 44504683, stop: 44821791 },
+              {
+                name: 'PRMT6',
+                start: 44890485,
+                stop: 44893116,
+                labelLeft: true,
+              },
+            ]}
+            markers={[{ pos: 44898301, label: 'Closeness variant' }]}
+          />
+          <GeneStrip
+            title="Staying close to a person: chromosome 25"
+            chr="chr25"
+            start={50880000}
+            stop={50902000}
+            genes={[
+              { name: 'GPR35', start: 50882551, stop: 50897299 },
+            ]}
+            markers={[{ pos: 50895535, label: 'Closeness variant' }]}
+          />
+          <GeneStrip
+            title="Self-control: chromosome 25"
+            chr="chr25"
+            start={48703000}
+            stop={48780000}
+            genes={[
+              { name: 'RAMP1', start: 48710077, stop: 48748033 },
+              {
+                name: 'Non-coding RNA',
+                start: 48754680,
+                stop: 48768183,
+                labelLeft: true,
+              },
+            ]}
+            markers={[{ pos: 48758024, label: 'Self-control variant' }]}
+            caption="Each dot is the DNA variant most strongly associated with the behavior at that place, in a study of 1,089 retrievers. The genes drawn are the candidates nearby; which ones matter is not yet known. Other non-coding genes in these windows are left out."
+          />
+        </>
+      )
     case 'amy2b':
       return (
         <GeneStrip
@@ -363,6 +492,10 @@ export default function Browser({ geneCategories, chromosomes }: BrowserProps) {
     entry => entry.name === activeTourStop?.companionGene,
   )
 
+  const relatedEntries = geneCategories.filter(entry =>
+    activeTourStop?.relatedGenes?.includes(entry.name),
+  )
+
   const annotations = placedGenes.flatMap(entry => {
     const { location, name, type: category } = entry
     const [chrRaw, rest] = location.split(':')
@@ -466,9 +599,11 @@ export default function Browser({ geneCategories, chromosomes }: BrowserProps) {
   const markers = useMemo(() => activeTourStop?.markers ?? [], [activeTourStop])
   const storyGenes = useMemo(
     () =>
-      [activeTourStop?.gene, activeTourStop?.companionGene].filter(
-        (name): name is string => !!name,
-      ),
+      [
+        activeTourStop?.gene,
+        activeTourStop?.companionGene,
+        ...(activeTourStop?.relatedGenes ?? []),
+      ].filter((name): name is string => !!name),
     [activeTourStop],
   )
   const showSvTrack = storyTracks.includes('sv')
@@ -690,6 +825,19 @@ export default function Browser({ geneCategories, chromosomes }: BrowserProps) {
                       <summary>The companion gene</summary>
                       <div className="genome-accordion-body">
                         <DescriptionComponent geneEntry={companionEntry} />
+                      </div>
+                    </details>
+                  ) : null}
+                  {relatedEntries.length ? (
+                    <details className="genome-accordion">
+                      <summary>The other genes in this story</summary>
+                      <div className="genome-accordion-body">
+                        {relatedEntries.map(entry => (
+                          <DescriptionComponent
+                            key={entry.name}
+                            geneEntry={entry}
+                          />
+                        ))}
                       </div>
                     </details>
                   ) : null}

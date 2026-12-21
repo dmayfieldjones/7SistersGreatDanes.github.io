@@ -7,6 +7,9 @@ export interface StripGene {
   name: string
   start: number
   stop: number
+  // Puts the name to the left of the gene, clear of a marker line that would
+  // otherwise run through it.
+  labelLeft?: boolean
 }
 
 export interface StripMarker {
@@ -161,6 +164,7 @@ export default function GeneStrip({
             <text
               x={x(gene.start)}
               y={geneY + 22}
+              textAnchor={gene.labelLeft ? 'end' : 'start'}
               className="gene-strip-gene-label"
             >
               {gene.name}
