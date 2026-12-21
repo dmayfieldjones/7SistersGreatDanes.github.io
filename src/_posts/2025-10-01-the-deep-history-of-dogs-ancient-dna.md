@@ -9,6 +9,8 @@ featured: true
 
 [← Back to Blog Archive](/archive)
 
+*Continued in [Part 2: Paleolithic Partners](/posts/2026-03-28-the-deep-history-of-dogs-palaeolithic-partners) and [Part 3: Sighthound or Mastiff?](/posts/2026-12-21-the-deep-history-of-dogs-sighthound-or-mastiff), where Colin Diesh and I test modern Great Danes against two ancient German dogs.*
+
 ## Why Your Dog's Genetics Matter More Than You Think
 
 When you look into your dog's eyes, you're looking at the culmination of a 20,000-year partnership that shaped both your species. Recent breakthroughs in ancient DNA research have revealed that your dog carries genetic signatures from ice age wolves, ancient human migrations, and evolutionary adaptations that made the human-dog bond possible.

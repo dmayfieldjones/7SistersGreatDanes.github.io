@@ -79,7 +79,7 @@ For a while that sentence opened the Great Dane standard. It appears in the Grea
 <figcaption>Mrs. H. Horsfall's Great Dane, Ch. Viola of Redgrave, photographed by Coe of Norwich. Leighton printed this plate facing page 48 of <i>Dogs and All About Them</i> (1910), right next to the standard. Click to see the original scan.</figcaption>
 </figure>
 
-The comparison turns up all over the older books. Harry Huntington's [*My Dog and I*](https://archive.org/details/mydogibeingconci00hunt/page/20/mode/1up), published in New York in 1897, gives the Dane's general appearance as "not so heavy as the mastiff, nor too much of the greyhound type." Leighton's own chapter puts it a little differently: "the lightness of the Greyhound, as well as the heaviness of the Mastiff, must be avoided." The origin stories say much the same thing, with boarhounds in 16th-century Germany bred from heavy mastiff types and fast greyhound types.
+The comparison turns up all over the older books. Harry Huntington's [*My Dog and I*](https://archive.org/details/mydogibeingconci00hunt/page/20/mode/1up), published in New York in 1897, gives the Dane's general appearance as "not so heavy as the mastiff, nor too much of the greyhound type." Leighton's own chapter puts it a little differently: "the lightness of the Greyhound, as well as the heaviness of the Mastiff, must be avoided."
 
 Neither of the two German dogs is a known Great Dane ancestor, but together they make a scale running from one end of the old standard's sentence to the other.
 
@@ -205,7 +205,7 @@ Before trusting the result we downloaded the raw ancient DNA, aligned it ourselv
 
 ## What This Doesn't Tell Us
 
-The 0.54 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross from a breed with no special tie to either dog, and it counts everything that went into the breed after the 1500s, so it describes the modern Dane rather than its 16th-century ancestors. Two single dogs with thin DNA define the scale, and the breeds named most often in Dane origin stories, the Irish Wolfhound, the Greyhound and the Borzoi, aren't in Dog10K, so we couldn't compare the Dane with them directly. The Methods section below has the details.
+The 0.54 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross from a breed with no special tie to either dog, and it counts everything that went into the breed after the 1500s, so it describes the modern Dane rather than its 16th-century ancestors. Two single dogs with thin DNA define the scale, and the Greyhound, the Irish Wolfhound and the Borzoi aren't in Dog10K, so we couldn't compare the Dane with them directly. The Methods section below has the details.
 
 It also says nothing about what these dogs were for. I think about that more than the sighthound-or-mastiff label. The breed histories call the Dane's ancestors boar hunters, and other accounts describe estate guards or personal protection dogs. Sorting that out with credible sources would be a research project of its own.
 

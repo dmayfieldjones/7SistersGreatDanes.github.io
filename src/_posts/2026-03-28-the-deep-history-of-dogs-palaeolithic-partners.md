@@ -9,6 +9,8 @@ featured: true
 
 [← Back to Blog Archive](/archive)
 
+*Continued in [Part 3: Sighthound or Mastiff?](/posts/2026-12-21-the-deep-history-of-dogs-sighthound-or-mastiff), where Colin Diesh and I test modern Great Danes against two ancient German dogs.*
+
 *A sequel to [The Deep History of Dogs: A Story Written in Ancient DNA](/posts/2025-10-01-the-deep-history-of-dogs-ancient-dna).*
 
 <details>
