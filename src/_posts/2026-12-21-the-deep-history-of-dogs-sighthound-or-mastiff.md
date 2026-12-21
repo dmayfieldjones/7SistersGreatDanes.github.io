@@ -205,7 +205,7 @@ Before trusting the result we downloaded the raw ancient DNA, aligned it ourselv
 
 The 0.59 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross from a breed with no special tie to either dog, and it counts everything that went into the breed after the 1500s, so it describes the modern Dane rather than its 16th-century ancestors. Two single dogs with thin DNA define the scale, and the Greyhound, the Irish Wolfhound and the Borzoi aren't in Dog10K, so we couldn't compare the Dane with them directly.
 
-Parker and colleagues' study fills in part of that gap. They looked for long stretches of DNA shared between breeds, the mark of crosses made within roughly the last 150 years. The Great Dane's largest share was with the Irish Wolfhound. Its other shares were with mastiff-type and working breeds, such as the Rottweiler, the Rhodesian Ridgeback, the Leonberger and the Saint Bernard, and it showed no clear sharing with the Greyhound, the Whippet, the Deerhound or the Borzoi. A shared stretch can't show which breed went into which, so the Wolfhound result alone doesn't say whether Danes were bred into Wolfhounds or the other way around. The Methods section below has the details.
+Parker and colleagues' study fills in part of that gap. They looked for long stretches of DNA shared between breeds, the mark of crosses made within roughly the last 150 years. The Great Dane's largest share was with the Irish Wolfhound. Its other shares were with mastiff-type and working breeds, such as the Rottweiler, the Rhodesian Ridgeback, the Leonberger and the Saint Bernard, and it showed no clear sharing with the Greyhound, the Whippet, the Deerhound or the Borzoi. A shared stretch can't show which breed went into which, but the Wolfhound's history does. When Captain G. A. Graham set out to revive the Irish Wolfhound in 1862, he crossed in Scottish Deerhounds, Borzoi and Great Danes ([Bernini and colleagues, 2026](https://doi.org/10.1038/s41598-026-56093-5)). The Methods section below has the details.
 
 It also says nothing about what these dogs were for. I think about that more than the sighthound-or-mastiff label. The breed histories call the Dane's ancestors boar hunters, and other accounts describe estate guards or personal protection dogs. Sorting that out with credible sources would be a research project of its own.
 
@@ -268,6 +268,8 @@ Fédération Cynologique Internationale. [FCI Standard No. 235, Great Dane (Deut
 **Primary research:**
 
 Botigué, L., Winkelbach, L., Bertino, T., et al. (2026). Lineages leading to European dog breeds diverged by the high Middle Ages. *Nature*. [DOI: 10.1038/s41586-026-11383-w](https://doi.org/10.1038/s41586-026-11383-w)
+
+Bernini, F., Marelli, S. P., Poli, M., & Strillacci, M. G. (2026). An analysis of the genomic architecture of the worldwide Irish Wolfhound dogs. *Scientific Reports*, 16, 20534. [DOI: 10.1038/s41598-026-56093-5](https://doi.org/10.1038/s41598-026-56093-5)
 
 Meadows, J. R. S., et al. (2023). Genome sequencing of 2000 canids by the Dog10K consortium advances the understanding of demography, genome function and architecture. *Genome Biology*, 24, 187. [DOI: 10.1186/s13059-023-03023-7](https://doi.org/10.1186/s13059-023-03023-7)
 
