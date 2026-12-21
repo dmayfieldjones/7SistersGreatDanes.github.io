@@ -79,7 +79,14 @@ For a while that sentence opened the Great Dane standard. It appears in the Grea
 <figcaption>Mrs. H. Horsfall's Great Dane, Ch. Viola of Redgrave, photographed by Coe of Norwich. Leighton printed this plate facing page 48 of <i>Dogs and All About Them</i> (1910), right next to the standard. Click to see the original scan.</figcaption>
 </figure>
 
+<details>
+<summary><span class="accent-color">More from the old books</span></summary>
+<div>
+
 The comparison turns up all over the older books. Harry Huntington's [*My Dog and I*](https://archive.org/details/mydogibeingconci00hunt/page/20/mode/1up), published in New York in 1897, gives the Dane's general appearance as "not so heavy as the mastiff, nor too much of the greyhound type." Leighton's own chapter puts it a little differently: "the lightness of the Greyhound, as well as the heaviness of the Mastiff, must be avoided."
+
+</div>
+</details>
 
 Neither of the two German dogs is a known Great Dane ancestor, but together they make a scale running from one end of the old standard's sentence to the other.
 
@@ -124,9 +131,20 @@ Horst1 lived in 1534 and was found at a castle in Gelsenkirchen, a large, slende
 <figcaption>Each dot shows a group's position on the scale, and the bars are 95% intervals. The diamonds are the two reference groups, which sit at 0 and 1 by definition. Hover over a row for the numbers, click a group to find its breeds in the next figure, or click one of the Danes to open its record at NCBI.</figcaption>
 </figure>
 
-All three Danes fell between the two groups, at 0.53, 0.55 and 0.70, and pooled they sit at 0.59, close to halfway. They lean further toward the greyhound-like dog than the heavy mastiff and bulldog breeds do (the Mastiff, Bullmastiff, Boxer and their relatives), and not as far as the Whippet, Deerhound and other European sighthounds. Both differences hold up statistically. That sounds like a tidy answer, but on its own it isn't much of one, because most breeds land in the middle of this scale. Horst1 and Soe1 were both German dogs of the same century, so they share most of their ancestry with each other and with nearly every modern European breed. The scale only picks up the part each one doesn't share with the other, and a breed moves toward an end only if it carries a lot of one dog's particular branch. The middle doesn't mean half mastiff and half greyhound. It means no special pull toward either dog, and a 50/50 cross of the two types would land there too. Of the 322 breeds in the next figure, about four in five fall between 0.25 and 0.75, and the Danes sit right beside the Kuvasz, the Belgian Malinois and the Swedish Elkhound. Only two kinds of breeds move out toward the ends, the bulldog and bull terrier breeds at the mastiff end and the true sighthounds, such as the Deerhound, Polish Greyhound and Galgo, at the other. Among the big mastiff groups, the one we couldn't tell the Danes apart from was the mountain and livestock mastiffs, the Saint Bernard, Newfoundland, Spanish Mastiff and Pyrenean Mastiff. That fits an older study of 161 breeds by [Parker and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC5492993), which found the Great Dane sharing long stretches of DNA with the Saint Bernard and the Leonberger, a sign of crosses within roughly the last 150 years.
+All three Danes fell between the two groups, at 0.53, 0.55 and 0.70, and pooled they sit at 0.59, close to halfway. They lean further toward the greyhound-like dog than the heavy mastiff and bulldog breeds do (the Mastiff, Bullmastiff, Boxer and their relatives), and not as far as the Whippet, Deerhound and other European sighthounds. Both differences hold up statistically. That sounds like a tidy answer, but on its own it isn't much of one, because most breeds land in the middle of this scale. The middle doesn't mean half mastiff and half greyhound. It means no special pull toward either dog, and a 50/50 cross of the two types would land there too.
+
+Of the 322 breeds in the next figure, about four in five fall between 0.25 and 0.75, and the Danes sit right beside the Kuvasz, the Belgian Malinois and the Swedish Elkhound. Among the big mastiff groups, the one we couldn't tell the Danes apart from was the mountain and livestock mastiffs, the Saint Bernard, Newfoundland, Spanish Mastiff and Pyrenean Mastiff. That fits an older study of 161 breeds by [Parker and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC5492993), which found the Great Dane sharing long stretches of DNA with the Saint Bernard and the Leonberger, a sign of crosses within roughly the last 150 years.
+
+<details>
+<summary><span class="accent-color">Why most breeds land in the middle</span></summary>
+<div>
+
+Horst1 and Soe1 were both German dogs of the same century, so they share most of their ancestry with each other and with nearly every modern European breed. The scale only picks up the part each one doesn't share with the other, and a breed moves toward an end only if it carries a lot of one dog's particular branch. Only two kinds of breeds move out toward the ends, the bulldog and bull terrier breeds at the mastiff end and the true sighthounds, such as the Deerhound, Polish Greyhound and Galgo, at the other.
 
 The 95% interval runs from 0.37 to 0.82, which is wide, and most of that width comes from the two old dogs rather than from the Danes, so adding more Danes would only narrow it a little.
+
+</div>
+</details>
 
 ## Every Breed on the Same Scale
 
@@ -170,7 +188,9 @@ The top of the list is the Dogo Argentino. Antonio Nores Martínez, a surgeon fr
 </figure>
 Put the two charts together and the result gets more interesting. All twelve of the Danes' closest relatives on this list sit at the mastiff end of the first scale, between −0.28 and 0.13, and the Danes sit at 0.59. Whatever the Dane shares with the mastiff and bulldog breeds, it doesn't share their lean toward Soe1. A dose of greyhound-type ancestry would move a mastiff relative toward the middle, which fits what the old breed histories describe. So would ancestry from almost any other European breed, since most of them sit in the middle too, and this scale can't tell those two apart. The old dogs answer one question well, whether the Dane leans toward either 16th-century type, but they can't say where the Dane's non-mastiff ancestry came from. For that, the next step starts from the Mastiff, the Dane's close relative, and asks whether the DNA the Dane carries beyond it matches Horst1 and modern sighthounds such as the Whippet and Deerhound, or ordinary European breeds. Colin has a first pass of that test, and we'll add it here once it's checked.
 
-## How We Did It
+<details>
+<summary><span class="accent-color">How we did it, and how we checked it</span></summary>
+<div>
 
 The test is called an *f*<sub>4</sub> statistic. At about 1.3 million places in the genome where dogs commonly differ, we looked at the spots where Horst1 and Soe1 carry different versions and asked which one the Danes match, then asked the same of every modern breed. The paper itself never tested Great Danes, because Dog10K doesn't include any, so we added three public Dane genomes.
 
@@ -201,11 +221,21 @@ Before trusting the result we downloaded the raw ancient DNA, aligned it ourselv
 </div>
 </details>
 
+</div>
+</details>
+
 ## What This Doesn't Tell Us
 
-The 0.59 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross from a breed with no special tie to either dog, and it counts everything that went into the breed after the 1500s, so it describes the modern Dane rather than its 16th-century ancestors. Two single dogs with thin DNA define the scale, and the Greyhound, the Irish Wolfhound and the Borzoi aren't in Dog10K, so we couldn't compare the Dane with them directly.
+The 0.59 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross from a breed with no special tie to either dog, and it counts everything that went into the breed after the 1500s, so it describes the modern Dane rather than its 16th-century ancestors. Two single dogs with thin DNA define the scale, and the Greyhound, the Irish Wolfhound and the Borzoi aren't in Dog10K, so we couldn't compare the Dane with them directly. The Methods section below has the details.
 
-Parker and colleagues' study fills in part of that gap. They looked for long stretches of DNA shared between breeds, the mark of crosses made within roughly the last 150 years. The Great Dane's largest share was with the Irish Wolfhound. Its other shares were with mastiff-type and working breeds, such as the Rottweiler, the Rhodesian Ridgeback, the Leonberger and the Saint Bernard, and it showed no clear sharing with the Greyhound, the Whippet, the Deerhound or the Borzoi. A shared stretch can't show which breed went into which, but the Wolfhound's history does. When Captain G. A. Graham set out to revive the Irish Wolfhound in 1862, he crossed in Scottish Deerhounds, Borzoi and Great Danes ([Bernini and colleagues, 2026](https://doi.org/10.1038/s41598-026-56093-5)). The Methods section below has the details.
+<details>
+<summary><span class="accent-color">What an older study shows about the Irish Wolfhound</span></summary>
+<div>
+
+Parker and colleagues' study fills in part of that gap. They looked for long stretches of DNA shared between breeds, the mark of crosses made within roughly the last 150 years. The Great Dane's largest share was with the Irish Wolfhound. Its other shares were with mastiff-type and working breeds, such as the Rottweiler, the Rhodesian Ridgeback, the Leonberger and the Saint Bernard, and it showed no clear sharing with the Greyhound, the Whippet, the Deerhound or the Borzoi. A shared stretch can't show which breed went into which, but the Wolfhound's history does. When Captain G. A. Graham set out to revive the Irish Wolfhound in 1862, he crossed in Scottish Deerhounds, Borzoi and Great Danes ([Bernini and colleagues, 2026](https://doi.org/10.1038/s41598-026-56093-5)).
+
+</div>
+</details>
 
 It also says nothing about what these dogs were for. I think about that more than the sighthound-or-mastiff label. The breed histories call the Dane's ancestors boar hunters, and other accounts describe estate guards or personal protection dogs. Sorting that out with credible sources would be a research project of its own.
 
@@ -221,7 +251,11 @@ The comparisons didn't last. The current FCI standard, kept by the German breed 
 
 Our analysis makes the same comparison the old standard made, a Dane measured against a mastiff and a greyhound. What keeps it from going in circles is that Horst1 and Soe1 lived and died more than four hundred years ago, so unlike a modern Mastiff or Greyhound, neither one can drift with a breed standard.
 
-## Data
+## Data, Methods and Sources
+
+<details>
+<summary><span class="accent-color">Data downloads</span></summary>
+<div>
 
 We did all of this with public data. The numbers behind each figure are here if you want to check them or use them yourself.
 
@@ -232,6 +266,9 @@ We did all of this with public data. The numbers behind each figure are here if 
 <a href="/data/dane-f4/outgroup_f3.tsv" download>outgroup_f3.tsv</a><span>Shared genetic history between every breed and the Danes, Horst1 and Soe1 (third figure)</span>
 <a href="/data/dane-f4/controls.tsv" download>controls.tsv</a><span>The Dane position and checks for each version of the ancient data (Methods)</span>
 </div>
+
+</div>
+</details>
 
 <details>
 <summary><span class="accent-color">Methods</span></summary>
@@ -252,7 +289,9 @@ We did all of this with public data. The numbers behind each figure are here if 
 </div>
 </details>
 
-## Sources
+<details>
+<summary><span class="accent-color">Sources</span></summary>
+<div>
 
 **Breed standards:**
 
@@ -282,6 +321,9 @@ UC Davis Veterinary Genetics Laboratory. [Great Dane genetic diversity report](h
 Fédération Cynologique Internationale. [Dogo Argentino breed presentation](https://www.fci.be/Nomenclature/Education/292g02-PRE-en.pdf) (in Spanish).
 
 American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/dog-breeds/great-dane/).
+
+</div>
+</details>
 
 <script>
 (function () {
