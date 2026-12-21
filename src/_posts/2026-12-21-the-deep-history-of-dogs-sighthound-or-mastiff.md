@@ -209,7 +209,7 @@ The 0.54 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross f
 
 It also says nothing about what these dogs were for. I think about that more than the sighthound-or-mastiff label. The breed histories call the Dane's ancestors boar hunters, and other accounts describe estate guards or personal protection dogs. Sorting that out with credible sources would be a research project of its own.
 
-*Update in progress: we're still running checks on the ancient DNA, splitting the data by library type and read length and testing for reference bias. We'll update this post when they finish.*
+*Update, December 21: Colin finished the ancient-DNA checks. The Danes stayed between 0.52 and 0.59 whichever library type or read length we used, and with all of the sequencing runs combined they sit at 0.59 (95% CI 0.37–0.82). One subset showed some reference bias, but it didn't noticeably change the answer. The figures above still show our first run, 0.54, and we'll update them with the full data soon.*
 
 ## Back to the Standard
 
