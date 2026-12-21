@@ -141,7 +141,7 @@ The 95% interval runs from 0.31 to 0.77, which is wide, and most of that width c
 </div>
 <div id="df-strip"></div>
 </div>
-<figcaption>Each dot is one Dog10K breed, measured against coyotes as a fixed outside reference: <i>f</i><sub>4</sub>(Horst1, Soe1; breed, coyote) × 1,000. Hover for the numbers, click a dot to pin its name, or <a href="/data/dane-f4/breeds_f4_horst1_soe1_coyote.tsv" download>download the table (TSV)</a>.</figcaption>
+<figcaption>Each dot is one Dog10K breed, except in the red Great Danes row, which shows the three Danes we added: the solid dot is all three together, with its 95% interval, and the open circles are each Dane on its own. Breeds are measured against coyotes as a fixed outside reference: <i>f</i><sub>4</sub>(Horst1, Soe1; breed, coyote) × 1,000. Hover for the numbers, click a dot to pin its name, or <a href="/data/dane-f4/breeds_f4_horst1_soe1_coyote.tsv" download>download the table (TSV)</a>.</figcaption>
 </figure>
 
 Here are 322 breeds from Dog10K, a public collection of dog genomes, on the same scale. Click Great Danes to see how many breeds share their spot, or type your own breed into the search box to see where it lands.
@@ -516,6 +516,23 @@ American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/
         g.addEventListener('click', function () { focus([d]); input.value = b.name; });
         if (b.pool !== 'dane') { var o = document.createElement('option'); o.value = b.name; list.appendChild(o); }
       });
+      // the three Great Danes we added, each on its own (placed from its 0-1 position)
+      (function () {
+        function mean(pool) { var v = D.breeds.filter(function (b) { return b.pool === pool; }).map(function (b) { return b.f4; }); return v.reduce(function (a, b) { return a + b; }, 0) / v.length; }
+        var pooled = D.breeds.filter(function (b) { return b.pool === 'dane'; })[0];
+        var pooledPos = D.positions.filter(function (q) { return q.key === 'Great Dane'; })[0];
+        if (!pooled || !pooledPos) return;
+        var slope = mean('euro') - mean('molossers'), icpt = pooled.f4 - pooledPos.value * slope;
+        var y0 = rowY.dane + (cp ? 18 : 17);
+        D.positions.filter(function (q) { return q.biosample; }).forEach(function (q) {
+          var x = X(icpt + q.value * slope);
+          var g = el('g', { class: 'df-hit' }, s);
+          el('circle', { cx: x, cy: y0, r: 9, fill: 'transparent' }, g);
+          el('circle', { cx: x, cy: y0, r: 5, fill: '#fff', stroke: C.dane, 'stroke-width': 2.2 }, g);
+          hover(g, '<b>' + q.label + '</b><br>Position ' + q.value.toFixed(2) + ' on the 0 to 1 scale<div class="df-tip-sub">' + q.source + ' · ' + q.biosample + '</div><div class="df-tip-act">Click to open its public DNA record at NCBI ↗</div>');
+          g.addEventListener('click', function () { window.open('https://www.ncbi.nlm.nih.gov/biosample/' + q.biosample, '_blank', 'noopener'); });
+        });
+      })();
       s.appendChild(labelLayer);
       function label(d, strong) {
         var up = d.y - (d.r0 + 7), t = txt(labelLayer, d.x, up, d.b.name, { anchor: 'middle', size: strong ? 13 : 11.5, weight: strong ? 700 : 'normal', fill: C.ink });
