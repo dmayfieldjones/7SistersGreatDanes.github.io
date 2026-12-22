@@ -60,14 +60,14 @@ featured: true
 
 *[Colin Diesh](https://scholar.google.com/citations?user=--FwzsgAAAAJ&hl=en&oi=ao) and I did this analysis together.*
 
-<figure class="df-fig" style="max-width:720px;margin-left:auto;margin-right:auto">
-<a href="https://archive.org/details/dogsallaboutthem00leig/page/n68/mode/1up" target="_blank" rel="noopener"><img src="/img/dane-f4/viola-of-redgrave-1910.jpg" alt="Black-and-white photograph of a brindle Great Dane with natural ears, standing in profile on a lawn, wearing a thin collar." style="width:100%;height:auto;border-radius:12px;display:block" loading="lazy" width="1200" height="846" /></a>
-<figcaption>Mrs. H. Horsfall's Great Dane, Ch. Viola of Redgrave, photographed by Coe of Norwich. Leighton printed this plate facing page 48 of <i>Dogs and All About Them</i> (1910), right next to the standard. Click to see the original scan.</figcaption>
+<figure class="df-fig" style="max-width:440px;margin-left:auto;margin-right:auto">
+<a href="https://commons.wikimedia.org/wiki/File:Le_grand_Danois._-_dessin_-_De_Seve._1753._-_btv1b10527954b.jpg" target="_blank" rel="noopener"><img src="/img/dane-f4/le-grand-danois-de-seve-1753.jpg" alt="Gray ink drawing of a lean, long-legged dog with a white blaze and collar markings, standing in profile on a terrace in front of a formal garden pavilion" loading="lazy" style="width:100%;height:auto;border-radius:8px" /></a>
+<figcaption><i>Le grand Danois</i>, drawn by Jacques de Sève in 1753. De Sève drew the animals for Buffon's <i>Histoire naturelle</i>, whose volume on dogs, published in 1755, includes a plate of the grand Danois. Public domain, from the Bibliothèque nationale de France; click to see it on Wikimedia Commons.</figcaption>
 </figure>
 
 <div class="df-quote"><p>&ldquo;The Great Dane is not so heavy or massive as the <span class="df-m">Mastiff</span>, nor should he too nearly approach the <span class="df-g">Greyhound</span> type.&rdquo;</p><cite>Great Dane Club standard, as printed in <a href="https://archive.org/details/historydescripti1897leer/page/341/mode/1up" target="_blank" rel="noopener" title="Rawdon Lee, Modern Dogs, Sporting Division (1897), p. 341: scan of the original page">1897</a> and <a href="https://archive.org/details/dogsallaboutthem00leig/page/47/mode/1up" target="_blank" rel="noopener" title="Robert Leighton, Dogs and All About Them (1910), p. 47: scan of the original page">1910</a></cite></div>
 
-The first writers on dog breeds often described one breed by comparing it with others. Early in the development of the breed, the Great Dane standard said the Dane should fall between the Mastiff and the Greyhound, and the same writers described the Irish Wolfhound by comparison with the Dane. Eventually the standards dropped those comparisons. Describing breeds by one another is circular, and it only works while the other breeds stay the same. The old sentence stayed with me, though, so when a new paper came out in December with genomes from two German dogs of the 1500s, one built like a greyhound and one like a mastiff, I was excited to test modern Danes against dogs that lived about 300 years before the breed got its name.
+The first writers on dog breeds often described one breed by comparing it with others. Early in the development of the breed, the Great Dane standard said the Dane should fall between the Mastiff and the Greyhound, and the same writers described the Irish Wolfhound by comparison with the Dane. Eventually the standards dropped those comparisons. Describing breeds by one another is circular, and it only works while the other breeds stay the same. The old sentence stayed with me, though, so when a new paper came out in December with genomes from two German dogs of the 1500s, one built like a greyhound and one like a mastiff, I was excited to test modern Danes against dogs that lived about 300 years before the breed's first standard.
 
 The standard describes how a Dane should look, not where it came from, but DNA can show whether the Dane leans toward either kind of dog. Comparing Danes with today's Mastiffs and Greyhounds runs into the same problem the old standards had, because those breeds have changed since the 1500s, and breeds were crossed with each other along the way. The two German dogs from the 1500s can't have changed since they died, and their skeletons tell us their build, so they make fixed reference points. They also come from what is now Germany, the breed's official country of origin. The breed's own standard names boar hounds and mastiff-type dogs among the Dane's forerunners, and the paper suggests the mastiff-like dog belonged to a type used for guarding or boar hunting.
 
@@ -79,6 +79,11 @@ The Danes came out close to halfway between the two, at 0.59, where 0 is the mas
 
 For a while the sentence quoted at the top of this post opened the Great Dane standard. It appears in the Great Dane Club's standard as Rawdon Lee printed it in 1897 and as Robert Leighton printed it in 1910, and Leighton's version also asks for a second thigh "long and well developed as in a Greyhound." Later standards dropped those comparisons. I'll come back to why at the end.
 
+<figure class="df-fig" style="max-width:720px;margin-left:auto;margin-right:auto">
+<a href="https://archive.org/details/dogsallaboutthem00leig/page/n68/mode/1up" target="_blank" rel="noopener"><img src="/img/dane-f4/viola-of-redgrave-1910.jpg" alt="Black-and-white photograph of a brindle Great Dane with natural ears, standing in profile on a lawn, wearing a thin collar." style="width:100%;height:auto;border-radius:12px;display:block" loading="lazy" width="1200" height="846" /></a>
+<figcaption>Mrs. H. Horsfall's Great Dane, Ch. Viola of Redgrave, photographed by Coe of Norwich. Leighton printed this plate facing page 48 of <i>Dogs and All About Them</i> (1910), right next to the standard. Click to see the original scan.</figcaption>
+</figure>
+
 <details>
 <summary><span class="accent-color">More from the old books</span></summary>
 <div>
@@ -89,11 +94,6 @@ The comparison turns up all over the older books. Harry Huntington's [*My Dog an
 </details>
 
 You could argue it either way. The FCI files the Dane with the mastiff-type breeds, its German name, *Deutsche Dogge*, means a mastiff-type dog, and a 2017 family tree of 161 breeds puts it in a European mastiff group with the Mastiff, the Cane Corso and the Rhodesian Ridgeback. But the old standard leaned on the Greyhound for the loin, the thigh and the ears, and a boarhound had to run a boar down before it could hold it.
-
-<figure class="df-fig" style="max-width:460px;margin-left:auto;margin-right:auto">
-<a href="https://commons.wikimedia.org/wiki/File:Le_grand_Danois._-_dessin_-_De_Seve._1753._-_btv1b10527954b.jpg" target="_blank" rel="noopener"><img src="/img/dane-f4/le-grand-danois-de-seve-1753.jpg" alt="Gray ink drawing of a lean, long-legged dog with a white blaze and collar markings, standing in profile on a terrace in front of a formal garden pavilion" loading="lazy" style="width:100%;height:auto;border-radius:8px" /></a>
-<figcaption><i>Le grand Danois</i>, drawn by Jacques de Sève in 1753. De Sève drew the animals for Buffon's <i>Histoire naturelle</i>, and its volume on dogs, published in 1755, includes a plate of the grand Danois. Public domain, from the Bibliothèque nationale de France. Click to see it on Wikimedia Commons.</figcaption>
-</figure>
 
 ## The Two Dogs
 
@@ -195,7 +195,6 @@ Put the two charts together and the result looks like a contradiction at first. 
 The two charts measure different things. The closest-relatives chart counts all of the DNA history two breeds share, and the Dane shares a lot with the mastiff and bulldog breeds. The first scale ignores what breeds have in common and asks only which of the two old dogs a breed leans toward. The Dogos and the Mastiff carry mostly mastiff and bulldog ancestry, which pulls them toward Soe1. The Dane shares much of that ancestry, but it also carries enough of something else to pull it toward the middle. A family works the same way: a child can be closest kin to the cousins on the mother's side and still land halfway between the two parents' backgrounds.
 
 A dose of greyhound-type ancestry would pull a mastiff relative toward the middle, which fits what the old breed histories describe. So would ancestry from almost any other European breed, since most of them sit in the middle too, and this scale can't tell those two apart.
-
 
 <details>
 <summary><span class="accent-color">How we did it, and how we checked it</span></summary>
