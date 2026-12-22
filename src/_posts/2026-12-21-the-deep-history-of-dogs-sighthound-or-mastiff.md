@@ -2,6 +2,7 @@
 title: "The Deep History of Dogs, Part 3: Sighthound or Mastiff?"
 description: "We compared modern Great Dane genomes with two 16th-century German dogs from a new Nature paper, one greyhound-like and one mastiff-like, to test the old standard's claim that the Dane sits between the Mastiff and the Greyhound."
 date: 2026-12-21
+updated: 2026-12-22
 categories: ["Breeding", "Research", "Genetics"]
 tags: ["Ancient DNA", "Breed History", "Evolution"]
 featured: true
@@ -45,7 +46,7 @@ featured: true
   .df-table th { font-weight: 600; background: #fafafa; }
   .df-match { color: #00835f; font-weight: 600; }
   .df-quote { margin: 1.5rem 0 2rem; padding: 1.6rem 1.8rem 1.3rem; border-radius: 14px; background: linear-gradient(90deg, rgba(37,125,224,.08), rgba(0,163,131,.08)); position: relative; }
-  .df-quote p { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 1.45rem; line-height: 1.45; color: #1d1d1d; }
+  .df-quote p { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 1.45rem; line-height: 1.45; color: #1d1d1d; text-align: left; }
   .df-quote .df-m { color: #1f6fcc; font-weight: 600; }
   .df-quote .df-g { color: #00866b; font-weight: 600; }
   .df-quote cite a { color: #bf141c; text-decoration: underline; text-underline-offset: 2px; }
@@ -58,6 +59,13 @@ featured: true
 
 *[Colin Diesh](https://scholar.google.com/citations?user=--FwzsgAAAAJ&hl=en&oi=ao) and I did this analysis together.*
 
+<figure class="df-fig" style="max-width:720px;margin-left:auto;margin-right:auto">
+<a href="https://archive.org/details/dogsallaboutthem00leig/page/n68/mode/1up" target="_blank" rel="noopener"><img src="/img/dane-f4/viola-of-redgrave-1910.jpg" alt="Black-and-white photograph of a brindle Great Dane with natural ears, standing in profile on a lawn, wearing a thin collar." style="width:100%;height:auto;border-radius:12px;display:block" loading="lazy" width="1200" height="846" /></a>
+<figcaption>Mrs. H. Horsfall's Great Dane, Ch. Viola of Redgrave, photographed by Coe of Norwich. Leighton printed this plate facing page 48 of <i>Dogs and All About Them</i> (1910), right next to the standard. Click to see the original scan.</figcaption>
+</figure>
+
+<div class="df-quote"><p>&ldquo;The Great Dane is not so heavy or massive as the <span class="df-m">Mastiff</span>, nor should he too nearly approach the <span class="df-g">Greyhound</span> type.&rdquo;</p><cite>Great Dane Club standard, as printed in <a href="https://archive.org/details/historydescripti1897leer/page/341/mode/1up" target="_blank" rel="noopener" title="Rawdon Lee, Modern Dogs, Sporting Division (1897), p. 341: scan of the original page">1897</a> and <a href="https://archive.org/details/dogsallaboutthem00leig/page/47/mode/1up" target="_blank" rel="noopener" title="Robert Leighton, Dogs and All About Them (1910), p. 47: scan of the original page">1910</a></cite></div>
+
 The first writers on dog breeds often described one breed by comparing it with others. Early in the development of the breed, the Great Dane standard said the Dane should fall between the Mastiff and the Greyhound, and the same writers described the Irish Wolfhound by comparison with the Dane. Eventually the standards dropped those comparisons. Describing breeds by one another is circular, and it only works while the other breeds stay the same. The old sentence stayed with me, though, so when a new paper came out in December with genomes from two German dogs of the 1500s, one built like a greyhound and one like a mastiff, I was excited to test modern Danes against dogs that lived about 300 years before the breed got its name.
 
 The standard describes how a Dane should look, not where it came from, but DNA can show whether the Dane leans toward either kind of dog. Comparing Danes with today's Mastiffs and Greyhounds runs into the same problem the old standards had, because those breeds have changed since the 1500s, and breeds were crossed with each other along the way. The two German dogs from the 1500s can't have changed since they died, and their skeletons tell us their build, so they make fixed reference points. They also come from the country where the breed would later take shape. The breed's own standard names boar hounds and mastiff-type dogs among the Dane's forerunners, and the paper suggests the mastiff-like dog belonged to a type used for guarding or boar hunting.
@@ -68,16 +76,7 @@ The Danes came out close to halfway between the two, at 0.59, where 0 is the mas
 
 ## The Question
 
-The old standard put it this way.
-
-<div class="df-quote"><p>&ldquo;The Great Dane is not so heavy or massive as the <span class="df-m">Mastiff</span>, nor should he too nearly approach the <span class="df-g">Greyhound</span> type.&rdquo;</p><cite>Great Dane Club standard, as printed in <a href="https://archive.org/details/historydescripti1897leer/page/341/mode/1up" target="_blank" rel="noopener" title="Rawdon Lee, Modern Dogs, Sporting Division (1897), p. 341: scan of the original page">1897</a> and <a href="https://archive.org/details/dogsallaboutthem00leig/page/47/mode/1up" target="_blank" rel="noopener" title="Robert Leighton, Dogs and All About Them (1910), p. 47: scan of the original page">1910</a></cite></div>
-
-For a while that sentence opened the Great Dane standard. It appears in the Great Dane Club's standard as Rawdon Lee printed it in 1897 and as Robert Leighton printed it in 1910, and Leighton's version also asks for a second thigh "long and well developed as in a Greyhound." Later standards dropped those comparisons. I'll come back to why at the end.
-
-<figure class="df-fig" style="max-width:720px;margin-left:auto;margin-right:auto">
-<a href="https://archive.org/details/dogsallaboutthem00leig/page/n68/mode/1up" target="_blank" rel="noopener"><img src="/img/dane-f4/viola-of-redgrave-1910.jpg" alt="Black-and-white photograph of a brindle Great Dane with natural ears, standing in profile on a lawn, wearing a thin collar." style="width:100%;height:auto;border-radius:12px;display:block" loading="lazy" width="1200" height="846" /></a>
-<figcaption>Mrs. H. Horsfall's Great Dane, Ch. Viola of Redgrave, photographed by Coe of Norwich. Leighton printed this plate facing page 48 of <i>Dogs and All About Them</i> (1910), right next to the standard. Click to see the original scan.</figcaption>
-</figure>
+For a while the sentence quoted at the top of this post opened the Great Dane standard. It appears in the Great Dane Club's standard as Rawdon Lee printed it in 1897 and as Robert Leighton printed it in 1910, and Leighton's version also asks for a second thigh "long and well developed as in a Greyhound." Later standards dropped those comparisons. I'll come back to why at the end.
 
 <details>
 <summary><span class="accent-color">More from the old books</span></summary>
@@ -247,8 +246,6 @@ Parker and colleagues' study fills in part of that gap. They looked for long str
 
 It also says nothing about what these dogs were for. I think about that more than the sighthound-or-mastiff label. The breed histories call the Dane's ancestors boar hunters, and other accounts describe estate guards or personal protection dogs. Sorting that out with credible sources would be a research project of its own.
 
-*Updated December 21 with all of the ancient DNA. The first version of this post used part of it and put the Danes at 0.54. Our checks on the ancient data are in the Methods below, and none of them changed the answer.*
-
 ## Back to the Standard
 
 So did the old standard have it right? Partly. The Dane doesn't sit with the Mastiff, even though the mastiff breeds are its closest relatives, and it doesn't sit with the sighthounds either. But by this measure, "between the Mastiff and the Greyhound" describes most dogs, the Toy Poodle included, so it can't tell us whether greyhound blood went into the Dane.
@@ -290,7 +287,7 @@ We did all of this with public data. The numbers behind each figure are here if 
 
 **Statistics.** *f*<sub>4</sub> statistics, *f*<sub>4</sub>-ratios and outgroup *f*<sub>3</sub> statistics from population allele frequencies, with standard errors from a weighted block jackknife over 465 blocks of 5 Mb. 
 
-**Checks on the ancient DNA.** Old DNA is damaged and comes in short pieces, and short reads can match the reference genome (a German Shepherd) better than they should. So we repeated the analysis on six versions of the ancient data: the first run (seven sequencing runs from one library type), all 12 runs, each of the two library types in the archive on its own, short reads only (35 to 50 aligned bases) and long reads only (51 or more). The Dane position came out at 0.54, 0.59, 0.56, 0.58, 0.55 and 0.52, each with a standard error of 0.11 to 0.12, and no version differed from the first run by more than two standard errors. European sighthounds and molossers separated clearly in every version (Z = 10.8 to 11.4), and the order of the breeds barely changed (rank correlation with the first run 0.96 to 0.98). The test for bias toward the reference genome was significant in only one library type (Z = −3.6), and not with all runs combined (Z = −1.7) or in the short or long reads alone (Z = 0.1 and −0.5). We haven't run a stricter test that re-aligns the reads. The full results are in [controls.tsv](/data/dane-f4/controls.tsv).
+**Checks on the ancient DNA.** Old DNA is damaged and comes in short pieces, and short reads can match the reference genome (a German Shepherd) better than they should. So we repeated the analysis on six versions of the ancient data: the first run (seven sequencing runs from one library type, which the first version of this post used), all 12 runs, each of the two library types in the archive on its own, short reads only (35 to 50 aligned bases) and long reads only (51 or more). The Dane position came out at 0.54, 0.59, 0.56, 0.58, 0.55 and 0.52, each with a standard error of 0.11 to 0.12, and no version differed from the first run by more than two standard errors. European sighthounds and molossers separated clearly in every version (Z = 10.8 to 11.4), and the order of the breeds barely changed (rank correlation with the first run 0.96 to 0.98). The test for bias toward the reference genome was significant in only one library type (Z = −3.6), and not with all runs combined (Z = −1.7) or in the short or long reads alone (Z = 0.1 and −0.5). We haven't run a stricter test that re-aligns the reads. The full results are in [controls.tsv](/data/dane-f4/controls.tsv).
 
 **Comparison groups.** Molossers: Mastiff, Bullmastiff, Boxer, English Bulldog, Dogue de Bordeaux, Neapolitan Mastiff, Cane Corso. Mountain and livestock mastiffs: Saint Bernard, Newfoundland, Spanish Mastiff, Pyrenean Mastiff. European sighthounds: Whippet, Scottish Deerhound, Magyar Agár, Polish Greyhound, Galgo Español. Non-European sighthounds: Saluki, Sloughi, Azawakh, Afghan Hound.
 
@@ -310,7 +307,6 @@ Huntington, H. W. (1897). *My Dog and I*. New York: Caxton Press. The Great Dane
 Leighton, R. (1910). *Dogs and All About Them*. London: Cassell. Chapter VI, The Great Dane; standard on p. 47. [Scan of the original page](https://archive.org/details/dogsallaboutthem00leig/page/47/mode/1up) (Internet Archive, from the Boston Public Library); [searchable text](https://www.gutenberg.org/ebooks/10991) (Project Gutenberg).
 
 Fédération Cynologique Internationale. [FCI Standard No. 235, Great Dane (Deutsche Dogge)](https://www.doggen.de/fileadmin/PDF/Allgemeines/Standard_2024-10-2_en.pdf), English version of 2024, Deutscher Doggen Club 1888.
-
 
 **Primary research:**
 
