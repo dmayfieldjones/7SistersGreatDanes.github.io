@@ -1,0 +1,352 @@
+X	X_group	dogs	f4_x1000	se_x1000	z
+Reference genome (German Shepherd)	control	1	2.158	0.472	4.57
+Rhodesian Ridgeback	other	3	1.552	0.387	4.01
+Dogo Argentino	other	3	1.394	0.491	2.84
+German Shepherd Dog	other	2	1.11	0.41	2.71
+Sarabi	other	2	0.951	0.344	2.77
+East-European shepherd	other	3	0.937	0.401	2.34
+Bohemian Shepherd	other	3	0.822	0.429	1.91
+Shiloh Shepherd	other	1	0.764	0.457	1.67
+Entlebucher Mountain Dog	other	3	0.754	0.414	1.82
+Bouvier des Ardennes	other	1	0.738	0.42	1.76
+White Swiss Shepherd Dog	other	3	0.728	0.415	1.75
+Afghan Hound	non-European sighthound	1	0.682	0.341	2.0
+Chinook	other	3	0.661	0.416	1.59
+Tazi	other	2	0.633	0.276	2.29
+Leonberger	other	3	0.625	0.413	1.52
+Horst1	ancient	1	0.615	0.43	1.43
+Small Swiss Hound	other	3	0.61	0.33	1.85
+Saarloos Wolfdog	other	3	0.565	0.342	1.65
+Saint Miguel Cattle Dog	other	2	0.553	0.407	1.36
+Hovawart	other	3	0.547	0.437	1.25
+Polish Lowland Sheepdog	other	2	0.542	0.403	1.34
+Weimaraner	other	3	0.512	0.334	1.53
+Caucasian Ovcharka	other	3	0.509	0.303	1.68
+Sloughi	non-European sighthound	3	0.508	0.319	1.59
+Ariegeois	other	1	0.478	0.386	1.24
+Griffon Fauve de Bretagne	other	1	0.444	0.395	1.12
+Doberman Pinscher	other	3	0.437	0.401	1.09
+Croatian Sheepdog	other	3	0.384	0.378	1.02
+Czechoslovakian Wolfdog	other	3	0.357	0.361	0.99
+Basset Hound	other	3	0.35	0.4	0.88
+Finnish Hound	other	3	0.349	0.327	1.07
+Zagar	other	3	0.317	0.328	0.97
+Swiss Hound	other	3	0.308	0.323	0.95
+Old German Shepherd	other	3	0.307	0.392	0.78
+Finnish Spitz	other	3	0.28	0.304	0.92
+Keeshond	other	3	0.274	0.354	0.78
+German Hound	other	3	0.272	0.363	0.75
+Azawakh	non-European sighthound	1	0.27	0.347	0.78
+American Eskimo Dog	other	3	0.268	0.345	0.78
+German Giant Spitz	other	3	0.253	0.364	0.7
+Miniature Poodle	other	1	0.253	0.422	0.6
+Sarplaninac	other	3	0.237	0.308	0.77
+Gordon Setter	other	1	0.235	0.427	0.55
+Porcelaine	other	1	0.235	0.391	0.6
+Appenzeller Sennenhund	other	3	0.227	0.45	0.5
+Kuvasz	other	3	0.212	0.347	0.61
+Dandie Dinmont Terrier	other	3	0.206	0.408	0.5
+Turkish Zerdava	other	3	0.2	0.333	0.6
+Village dog, Uzbekistan	village	3	0.199	0.299	0.67
+Kars	other	3	0.198	0.302	0.66
+Saluki	non-European sighthound	3	0.197	0.271	0.73
+Ibizan Hound	other	3	0.196	0.331	0.59
+Turkish Mastiff	other	3	0.196	0.288	0.68
+Polish Greyhound	European sighthound	7	0.19	0.308	0.62
+Akbash	other	3	0.188	0.306	0.61
+Chihuahua	other	2	0.186	0.315	0.59
+Artois Hound	other	2	0.183	0.409	0.45
+Great Pyrenees	other	3	0.183	0.355	0.52
+Anatolian Shepherd Dog	other	3	0.182	0.31	0.59
+German Spaniel	other	3	0.182	0.396	0.46
+Pug	other	1	0.181	0.438	0.41
+Village dog, Sri Lanka	village	1	0.181	0.373	0.49
+Village dog, Mexico	village	3	0.18	0.298	0.6
+Braques Francais	other	3	0.179	0.321	0.56
+Puli	other	3	0.173	0.354	0.49
+Eurasier	other	3	0.166	0.311	0.54
+Catalan Sheepdog	other	3	0.163	0.379	0.43
+Miniature Pinscher	other	3	0.16	0.371	0.43
+Village dog, Congo	village	3	0.159	0.298	0.53
+Magyar Agar	European sighthound	6	0.158	0.334	0.47
+Village dog, Thailand	village	3	0.158	0.282	0.56
+Auvergne Pointer	other	3	0.148	0.398	0.37
+Lhasa Apso	other	3	0.146	0.317	0.46
+Cesky Fousek	other	3	0.139	0.343	0.41
+Village dog, Iran	village	3	0.139	0.273	0.51
+Shikoku	other	1	0.138	0.336	0.41
+Kromfohrlander	other	3	0.13	0.418	0.31
+Village dog, Azerbaijan	village	3	0.128	0.267	0.48
+Village dog, South America	village	3	0.122	0.341	0.36
+Picardy Shepherd	other	3	0.113	0.463	0.24
+Bergamasco Sheepdog	other	3	0.107	0.349	0.31
+Standard Schnauzer	other	1	0.103	0.43	0.24
+Polish Tatra Sheepdog	other	3	0.1	0.369	0.27
+Vizsla	other	3	0.091	0.329	0.28
+Grand Griffon Vendeen	other	2	0.088	0.355	0.25
+German Shorthaired Pointer	other	3	0.074	0.341	0.22
+Bruno Jura Hound	other	3	0.072	0.313	0.23
+Dachshund	other	3	0.071	0.326	0.22
+Village dog, Nepal	village	3	0.07	0.287	0.24
+Norrbottenspitz	other	3	0.065	0.325	0.2
+Village dog, Mongolian Bankhar Dog	village	2	0.061	0.294	0.21
+Canaan Dog	other	2	0.052	0.319	0.16
+Bloodhound	other	3	0.05	0.413	0.12
+Bavarian Mountain Scent Hound	other	3	0.05	0.36	0.14
+Drever	other	3	0.048	0.365	0.13
+Norwegian Buhund	other	3	0.047	0.363	0.13
+Hanoverian Scenthound	other	1	0.043	0.416	0.1
+German Spitz	other	3	0.042	0.283	0.15
+Cairn Terrier	other	3	0.038	0.343	0.11
+Hamiltonstovare	other	3	0.034	0.343	0.1
+Irish Setter	other	3	0.019	0.356	0.05
+Slovensky Kopov	other	2	0.016	0.348	0.04
+Village dog, Philippines	village	1	0.016	0.358	0.04
+Tamaskan	other	1	0.015	0.421	0.04
+Field Spaniel	other	3	0.013	0.36	0.04
+Australian Kelpie	other	3	0.012	0.332	0.04
+Great Anglo-French White and Orange Hound	other	3	0.01	0.355	0.03
+Mudi	other	3	0.008	0.358	0.02
+Maremma Sheepdog	other	3	0.002	0.342	0.01
+Alpine Dachsbracke	other	3	0.001	0.366	0.0
+Swedish White Elkhound	other	3	-0.001	0.343	-0.0
+Ariege Pointer	other	3	-0.003	0.352	-0.01
+Village dog, Afghanistan	village	3	-0.004	0.293	-0.01
+Petit Basset Griffon Vendeen	other	3	-0.006	0.33	-0.02
+Grand Basset Griffon Vendeen	other	3	-0.009	0.343	-0.03
+Chinese Crested	other	2	-0.011	0.338	-0.03
+English Cocker Spaniel	other	3	-0.013	0.379	-0.03
+Village dog, Bulgaria	village	2	-0.014	0.314	-0.04
+French Spaniel	other	3	-0.016	0.369	-0.04
+Icelandic Sheepdog	other	3	-0.017	0.351	-0.05
+Central Asian Shepherd Dog	other	3	-0.018	0.29	-0.06
+Village dog, Liberia	village	3	-0.024	0.282	-0.09
+Briquet Griffon Vendeen	other	2	-0.025	0.351	-0.07
+Toy Poodle	other	2	-0.026	0.337	-0.08
+Portuguese Sheepdog	other	3	-0.027	0.36	-0.08
+Slovak Cuvac	other	3	-0.028	0.358	-0.08
+Village dog, China	village	3	-0.029	0.28	-0.1
+Hokkaido	other	2	-0.031	0.332	-0.09
+Russian Hound	other	3	-0.032	0.323	-0.1
+Swedish Elkhound	other	3	-0.033	0.34	-0.1
+Ratonero Bodeguero Andaluz	other	1	-0.04	0.415	-0.1
+Bracco Italiano	other	3	-0.042	0.369	-0.11
+Dutch Shepherd	other	3	-0.043	0.341	-0.13
+Peruvian Hairless	other	3	-0.044	0.362	-0.12
+Village dog, Alaska	village	3	-0.044	0.287	-0.15
+Spinone Italiano	other	3	-0.047	0.357	-0.13
+Kangal	other	2	-0.051	0.319	-0.16
+Pont-Audemer spaniel	other	3	-0.055	0.349	-0.16
+Thai Ridgeback	other	3	-0.055	0.235	-0.23
+Posavac Hound	other	1	-0.057	0.356	-0.16
+Swedish Lapphund	other	3	-0.057	0.359	-0.16
+Catalburun	other	3	-0.06	0.309	-0.19
+Small Munsterlander	other	3	-0.062	0.336	-0.19
+Slovakian Wirehaired Pointer	other	3	-0.064	0.36	-0.18
+Treeing Walker Coonhound	other	1	-0.069	0.435	-0.16
+Segugio Italiano	other	3	-0.075	0.305	-0.24
+Chow Chow	other	3	-0.076	0.3	-0.25
+Estonian Hound	other	3	-0.076	0.349	-0.22
+Bernese Mountain Dog	other	3	-0.079	0.401	-0.2
+Xoloitzcuintli	other	3	-0.082	0.339	-0.24
+Bouvier des Flandres	other	3	-0.083	0.387	-0.22
+Village dogs, all	village	65	-0.083	0.238	-0.35
+Cirneco dell'Etna	other	3	-0.087	0.369	-0.24
+Sussex Spaniel	other	3	-0.096	0.45	-0.21
+Village dog, Cuba	village	1	-0.098	0.397	-0.25
+Poodle	other	1	-0.099	0.403	-0.24
+German Wirehaired Pointer	other	3	-0.1	0.36	-0.28
+Hellenic Hound	other	3	-0.102	0.301	-0.34
+Saint-Usuge Spaniel	other	1	-0.102	0.416	-0.25
+Swedish Vallhund	other	3	-0.104	0.394	-0.26
+South Russian Ovcharka	other	3	-0.107	0.354	-0.3
+Village dog, Tajikistan	village	1	-0.108	0.361	-0.3
+German Pinscher	other	3	-0.111	0.358	-0.31
+Schipperke	other	3	-0.113	0.371	-0.3
+Hortaya Borzaya	other	2	-0.113	0.362	-0.31
+Galgo Espanol	European sighthound	6	-0.118	0.311	-0.38
+German Spitz Mittel	other	3	-0.119	0.347	-0.34
+Continental Toy Spaniel (Phalene)	other	3	-0.129	0.376	-0.34
+Belgian Laekenois	other	3	-0.13	0.418	-0.31
+Pomeranian	other	3	-0.134	0.356	-0.38
+Spanish Mastiff	mountain and livestock mastiff	6	-0.142	0.33	-0.43
+Collie	other	3	-0.143	0.419	-0.34
+Basset Artesien Normand	other	3	-0.146	0.398	-0.37
+Village dog, Kenya	village	3	-0.146	0.271	-0.54
+Cocker Spaniel	other	3	-0.152	0.379	-0.4
+Japanese Chin	other	3	-0.154	0.333	-0.46
+Portuguese Pointer	other	1	-0.158	0.379	-0.42
+Elo	other	3	-0.161	0.328	-0.49
+Gotland Hound	other	1	-0.163	0.37	-0.44
+Japanese Akita	other	3	-0.173	0.314	-0.55
+Pumi	other	3	-0.176	0.362	-0.49
+Brazilian Terrier	other	3	-0.185	0.407	-0.45
+Black and Tan Coonhound	other	1	-0.189	0.434	-0.44
+Black Russian Terrier	other	3	-0.192	0.39	-0.49
+Portuguese Podengo	other	2	-0.193	0.366	-0.53
+Australian Cattle Dog	other	3	-0.196	0.371	-0.53
+Manchester Terrier (Standard)	other	3	-0.198	0.442	-0.45
+Tibetan Terrier	other	3	-0.2	0.346	-0.58
+Miniature Schnauzer	other	3	-0.204	0.409	-0.5
+Shetland Sheepdog	other	3	-0.204	0.385	-0.53
+Old English Sheepdog	other	3	-0.205	0.406	-0.5
+Volpino Italiano	other	3	-0.206	0.392	-0.52
+Irish Red and White Setter	other	1	-0.207	0.402	-0.52
+Samoyed	other	3	-0.21	0.3	-0.7
+Cretan Tracer	other	3	-0.212	0.334	-0.63
+Barbet	other	3	-0.216	0.335	-0.64
+Belgian Malinois	other	3	-0.226	0.356	-0.64
+Large Munsterlander	other	1	-0.226	0.409	-0.55
+Hallefors Elkhound	other	1	-0.23	0.403	-0.57
+Bluetick Coonhound	other	2	-0.231	0.351	-0.66
+Basset Fauve de Bretagne	other	3	-0.237	0.325	-0.73
+Clumber Spaniel	other	3	-0.242	0.422	-0.57
+English Foxhound	other	2	-0.245	0.38	-0.64
+Giant Schnauzer	other	3	-0.249	0.351	-0.71
+American Akita	other	3	-0.257	0.292	-0.88
+English Pointer	other	3	-0.26	0.329	-0.79
+English Setter	other	3	-0.265	0.317	-0.84
+Shiba Inu	other	3	-0.266	0.269	-0.99
+Lagotto Romagnolo	other	3	-0.273	0.349	-0.78
+Russian Toy	other	3	-0.273	0.346	-0.79
+Greater Swiss Mountain Dog	other	3	-0.274	0.445	-0.62
+Pudelpointer	other	3	-0.275	0.348	-0.79
+German Hunting Terrier	other	3	-0.278	0.372	-0.75
+Glen of Imaal Terrier	other	3	-0.278	0.418	-0.67
+Village dog, French Polynesia	village	3	-0.278	0.34	-0.82
+Portuguese Water Dog	other	3	-0.283	0.388	-0.73
+Petit Bleu de Gascogne	other	3	-0.285	0.308	-0.92
+Teddy Roosevelt Terrier	other	2	-0.285	0.374	-0.76
+Estrela Mountain Dog	other	3	-0.286	0.349	-0.82
+Pekingese	other	3	-0.286	0.371	-0.77
+Kai Ken	other	3	-0.301	0.294	-1.02
+Silken Windhound	other	2	-0.306	0.412	-0.74
+Catahoula Leopard Dog	other	3	-0.307	0.31	-0.99
+Bourbonnais Pointing Dog	other	3	-0.309	0.332	-0.93
+Coton de Tulear	other	3	-0.309	0.356	-0.87
+Nova Scotia Duck Tolling Retriever	other	3	-0.312	0.363	-0.86
+Maltese	other	3	-0.316	0.375	-0.84
+Affenpinscher	other	3	-0.317	0.377	-0.84
+Blue Gascony Griffon	other	3	-0.318	0.309	-1.03
+Russian Tsvetnaya Bolonka	other	3	-0.32	0.323	-0.99
+Kintamani	other	1	-0.322	0.311	-1.04
+Irish Water Spaniel	other	3	-0.324	0.371	-0.87
+Formosan Mountain Dog	other	3	-0.328	0.306	-1.07
+Norwich Terrier	other	3	-0.335	0.413	-0.81
+Pyrenean Mastiff	mountain and livestock mastiff	6	-0.337	0.361	-0.93
+Welsh Terrier	other	3	-0.337	0.391	-0.86
+Chesapeake Bay Retriever	other	3	-0.339	0.353	-0.96
+Cavalier King Charles Spaniel	other	3	-0.347	0.381	-0.91
+Village dog, Cambodia	village	3	-0.348	0.272	-1.28
+Havanese	other	3	-0.362	0.342	-1.06
+Japanese Spitz	other	3	-0.362	0.385	-0.94
+Pyrenean Shepherd	other	3	-0.365	0.382	-0.96
+Norfolk Terrier	other	3	-0.369	0.409	-0.9
+Billy	other	2	-0.372	0.351	-1.06
+American Foxhound	other	3	-0.373	0.331	-1.13
+Portuguese Podengo Pequeno	other	3	-0.374	0.362	-1.03
+German Spitz Klein	other	3	-0.383	0.355	-1.08
+English Shepherd	other	3	-0.386	0.35	-1.1
+Pembroke Welsh Corgi	other	1	-0.388	0.377	-1.03
+Great Anglo-French Tricolour Hound	other	3	-0.39	0.351	-1.11
+American Water Spaniel	other	3	-0.391	0.364	-1.08
+Danish-Swedish Farmdog	other	3	-0.393	0.332	-1.18
+Norwegian Lundehund	other	3	-0.399	0.481	-0.83
+Grand Bleu de Gascogne	other	1	-0.4	0.404	-0.99
+Griffon Nivernais	other	3	-0.402	0.324	-1.24
+Picardy Spaniel	other	3	-0.402	0.37	-1.09
+Whippet	European sighthound	6	-0.402	0.389	-1.03
+Brittany	other	3	-0.405	0.365	-1.11
+Prague Ratter	other	3	-0.406	0.337	-1.21
+American Hairless Terrier	other	3	-0.408	0.379	-1.08
+Wirehaired Pointing Griffon	other	3	-0.408	0.358	-1.14
+Harrier	other	3	-0.413	0.374	-1.11
+Beauceron	other	3	-0.416	0.349	-1.19
+Bichon Frise	other	3	-0.424	0.317	-1.34
+Pharaoh Hound	other	3	-0.427	0.406	-1.05
+Village dog, Fiji	village	3	-0.429	0.351	-1.22
+Brussels Griffon	other	3	-0.447	0.381	-1.17
+Schapendoes	other	3	-0.448	0.395	-1.14
+Scottish Deerhound	European sighthound	3	-0.449	0.393	-1.14
+Otterhound	other	3	-0.451	0.373	-1.21
+Shih Tzu	other	3	-0.451	0.316	-1.43
+English Springer Spaniel	other	3	-0.454	0.373	-1.22
+Chinese Shar-Pei	other	3	-0.456	0.281	-1.62
+Belgian Sheepdog	other	3	-0.457	0.39	-1.17
+Briard	other	3	-0.459	0.357	-1.29
+Village dog, Costa Rica	village	3	-0.479	0.348	-1.38
+Norwegian Elkhound	other	3	-0.481	0.381	-1.26
+Village dog, Belize	village	3	-0.485	0.342	-1.42
+Welsh Springer Spaniel	other	3	-0.486	0.375	-1.3
+Kishu	other	3	-0.49	0.311	-1.58
+Stabyhoun	other	3	-0.495	0.386	-1.28
+Groenendael	other	3	-0.496	0.385	-1.29
+Biewer Terrier	other	3	-0.499	0.354	-1.41
+Rat Terrier	other	2	-0.503	0.322	-1.56
+Village dog, Myanmar	village	2	-0.524	0.285	-1.84
+Boykin Spaniel	other	3	-0.525	0.346	-1.52
+Tibetan Spaniel	other	3	-0.527	0.336	-1.57
+Blue Picardy Spaniel	other	3	-0.533	0.369	-1.45
+Dalmatian	other	3	-0.552	0.387	-1.43
+Redbone Coonhound	other	3	-0.565	0.329	-1.72
+Airedale Terrier	other	1	-0.567	0.461	-1.23
+Skye Terrier	other	3	-0.578	0.411	-1.41
+Continental Toy Spaniel (Papillon)	other	3	-0.58	0.38	-1.53
+Bolognese	other	3	-0.582	0.329	-1.77
+Brussels Griffon (smooth)	other	2	-0.582	0.387	-1.5
+English Toy Spaniel	other	3	-0.6	0.383	-1.57
+Belgian Tervuren	other	3	-0.601	0.367	-1.64
+English Toy Terrier	other	3	-0.603	0.37	-1.63
+Dutch Partridge Dog	other	1	-0.606	0.442	-1.37
+Yorkshire Terrier	other	3	-0.62	0.378	-1.64
+Lowchen	other	3	-0.623	0.351	-1.77
+Australian Shepherd	other	3	-0.626	0.379	-1.65
+Spanish Water Dog	other	3	-0.653	0.339	-1.92
+Alaskan Malamute	other	3	-0.654	0.32	-2.04
+Cesky Terrier	other	3	-0.667	0.434	-1.54
+Cardigan Welsh Corgi	other	3	-0.671	0.392	-1.71
+Mountain Cur	other	2	-0.692	0.339	-2.04
+Patterdale Terrier	other	3	-0.723	0.359	-2.02
+Lakeland Terrier	other	3	-0.732	0.416	-1.76
+Golden Retriever	other	3	-0.757	0.384	-1.97
+Greenland Dog	other	3	-0.796	0.371	-2.15
+Wire Fox Terrier	other	3	-0.8	0.428	-1.87
+Lancashire Heeler	other	3	-0.803	0.365	-2.2
+Kerry Blue Terrier	other	2	-0.813	0.388	-2.09
+Irish Terrier	other	2	-0.827	0.44	-1.88
+Parson Russell Terrier	other	3	-0.85	0.393	-2.16
+Toy Fox Terrier	other	3	-0.881	0.369	-2.39
+Soe1	ancient	1	-0.894	0.436	-2.05
+Village dog, Turks and Caicos Islands	village	1	-0.899	0.437	-2.06
+Silky Terrier	other	3	-0.902	0.344	-2.62
+Sealyham Terrier	other	3	-0.907	0.393	-2.31
+Australian Terrier	other	3	-0.92	0.382	-2.41
+Plott Hound	other	1	-0.923	0.445	-2.08
+Bedlington Terrier	other	3	-1.096	0.421	-2.6
+Smooth Fox Terrier	other	3	-1.097	0.421	-2.61
+Labrador Retriever	other	3	-1.131	0.381	-2.97
+Dogo Canario	other	3	-1.156	0.448	-2.58
+Curly-Coated Retriever	other	3	-1.165	0.389	-3.0
+Landseer	other	3	-1.194	0.377	-3.17
+Broholmer	other	3	-1.424	0.415	-3.43
+Newfoundland	mountain and livestock mastiff	6	-1.48	0.37	-4.0
+American Staffordshire Terrier	other	3	-1.565	0.43	-3.63
+Flat-Coated Retriever	other	3	-1.635	0.429	-3.81
+Miniature Bull Terrier	other	3	-1.648	0.513	-3.21
+Neapolitan Mastiff	molosser	5	-1.71	0.385	-4.44
+Boston Terrier	other	3	-1.896	0.445	-4.26
+Bull Terrier	other	3	-1.922	0.528	-3.64
+Staffordshire Bull Terrier	other	3	-2.145	0.493	-4.35
+Saint Bernard	mountain and livestock mastiff	13	-2.281	0.406	-5.61
+French Bulldog	other	3	-2.32	0.421	-5.51
+Majorca Mastiff	other	3	-2.354	0.458	-5.14
+Boxer	molosser	5	-2.624	0.505	-5.19
+American Bulldog	other	3	-2.779	0.445	-6.24
+Cane Corso	molosser	4	-2.981	0.408	-7.31
+Dogue de Bordeaux	molosser	5	-3.288	0.474	-6.93
+Tosa Inu	other	3	-3.294	0.431	-7.64
+Olde English Bulldogge	other	3	-4.2	0.499	-8.42
+Boerboel	other	3	-4.506	0.475	-9.48
+English Bulldog	molosser	2	-4.536	0.566	-8.02
+Continental Bulldog	other	3	-4.841	0.517	-9.36
+Bullmastiff	molosser	6	-12.242	0.58	-21.09

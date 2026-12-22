@@ -30,6 +30,7 @@ featured: true
   .df-controls input:focus { outline: 2px solid #bf141c33; border-color: #bf141c; }
   .df-chip { font: inherit; font-size: .85rem; padding: .3rem .75rem; border-radius: 999px; border: 1px solid #d5d5d5; background: #fff; cursor: pointer; color: #222; display: inline-flex; align-items: center; gap: .4rem; }
   .df-chip i { width: .7rem; height: .7rem; border-radius: 50%; background: var(--df-c); display: inline-block; }
+  @media (max-width: 640px) { .df-controls { gap: .3rem; } .df-controls input { min-width: 0; width: 100%; } .df-chip { font-size: .72rem; padding: .25rem .4rem; gap: .25rem; } }
   .df-chip[aria-pressed="true"] { border-color: var(--df-c, #333); box-shadow: inset 0 0 0 1px var(--df-c, #333); background: #fafafa; font-weight: 600; }
   .df-svg { width: 100%; height: auto; display: block; overflow: visible; }
   .df-svg text { font-family: Arial, Helvetica, sans-serif; }
@@ -68,11 +69,11 @@ featured: true
 
 The first writers on dog breeds often described one breed by comparing it with others. Early in the development of the breed, the Great Dane standard said the Dane should fall between the Mastiff and the Greyhound, and the same writers described the Irish Wolfhound by comparison with the Dane. Eventually the standards dropped those comparisons. Describing breeds by one another is circular, and it only works while the other breeds stay the same. The old sentence stayed with me, though, so when a new paper came out in December with genomes from two German dogs of the 1500s, one built like a greyhound and one like a mastiff, I was excited to test modern Danes against dogs that lived about 300 years before the breed got its name.
 
-The standard describes how a Dane should look, not where it came from, but DNA can show whether the Dane leans toward either kind of dog. Comparing Danes with today's Mastiffs and Greyhounds runs into the same problem the old standards had, because those breeds have changed since the 1500s, and breeds were crossed with each other along the way. The two German dogs from the 1500s can't have changed since they died, and their skeletons tell us their build, so they make fixed reference points. They also come from the country where the breed would later take shape. The breed's own standard names boar hounds and mastiff-type dogs among the Dane's forerunners, and the paper suggests the mastiff-like dog belonged to a type used for guarding or boar hunting.
+The standard describes how a Dane should look, not where it came from, but DNA can show whether the Dane leans toward either kind of dog. Comparing Danes with today's Mastiffs and Greyhounds runs into the same problem the old standards had, because those breeds have changed since the 1500s, and breeds were crossed with each other along the way. The two German dogs from the 1500s can't have changed since they died, and their skeletons tell us their build, so they make fixed reference points. They also come from what is now Germany, the breed's official country of origin. The breed's own standard names boar hounds and mastiff-type dogs among the Dane's forerunners, and the paper suggests the mastiff-like dog belonged to a type used for guarding or boar hunting.
 
 The paper, by Laura Botigué and colleagues in *Nature*, reports 51 ancient dog genomes. Horst1 lived in western Germany in 1534, and Soe1 lived nearby around 1600. The paper compared each ancient dog with the modern breeds in the Dog10K collection and reported the breeds each one matched best. Dog10K has no Great Danes, so the Dane was never tested. Colin and I added three Great Dane genomes and put the Danes and every Dog10K breed on a single scale running from Horst1 to Soe1.
 
-The Danes came out close to halfway between the two, at 0.59, where 0 is the mastiff breeds and 1 is the European sighthounds. Most breeds land near the middle too, so most of this post is about what that number does and doesn't mean.
+The Danes came out close to halfway between the two, at 0.59, where 0 is the mastiff breeds and 1 is the European sighthounds. Most breeds land near the middle too, so we ran a second test, starting from the Mastiff, to ask whether the DNA that sets Danes apart from Mastiffs came from greyhound-type dogs. We found no sign that it did.
 
 ## The Question
 
@@ -158,7 +159,7 @@ Here are 322 breeds from Dog10K, a public collection of dog genomes, on the same
 </div>
 <div id="df-strip"></div>
 </div>
-<figcaption>Each dot is one Dog10K breed, except in the red Great Danes row, which shows the three Danes we added: the solid dot is all three together, with its 95% interval, and the open circles are each Dane on its own. Breeds are measured against coyotes as a fixed outside reference: <i>f</i><sub>4</sub>(Horst1, Soe1; breed, coyote) × 1,000. Hover for the numbers, click a dot to pin its name, or <a href="/data/dane-f4/breeds_f4_horst1_soe1_coyote.tsv" download>download the table (TSV)</a>.</figcaption>
+<figcaption>The paper reported only the closest breeds to each old dog, so we placed all 322 Dog10K breeds on this scale ourselves. Each dot is one Dog10K breed, except in the red Great Danes row, which shows the three Danes we added: the solid dot is all three together, with its 95% interval, and the open circles are each Dane on its own. Breeds are measured against coyotes as a fixed outside reference: <i>f</i><sub>4</sub>(Horst1, Soe1; breed, coyote) × 1,000. Hover for the numbers, click a dot to pin its name, or <a href="/data/dane-f4/breeds_f4_horst1_soe1_coyote.tsv" download>download the table (TSV)</a>.</figcaption>
 </figure>
 
 ## The Breeds Closest to the Danes
@@ -184,16 +185,12 @@ The top of the list is the Dogo Argentino. Antonio Nores Martínez, a surgeon fr
 <figcaption>I finally got to see a Dogo Argentino in Argentina, on my last night there. I was in Mendoza to help with a vineyard trial for FrostDefense, a company founded by Dr. Manfredo Seufferheld that makes a biodegradable coating to protect grapevine buds from frost. I met Manfredo through my job at the University of Illinois Research Park.</figcaption>
 </figure>
 
-Put the two charts together and the result gets more interesting. All twelve of the Danes' closest relatives on this list sit at the mastiff end of the first scale, between −0.28 and 0.13, and the Danes sit at 0.59. Whatever the Dane shares with the mastiff and bulldog breeds, it doesn't share their lean toward Soe1. A dose of greyhound-type ancestry would move a mastiff relative toward the middle, which fits what the old breed histories describe. So would ancestry from almost any other European breed, since most of them sit in the middle too, and this scale can't tell those two apart. We have a first pass of a test that can, and we'll add it here once it's checked.
+Put the two charts together and the result looks like a contradiction at first. The Danes' closest relatives are the Dogo Argentino, the Dogo Canario and the Mastiff, but on the first scale those breeds sit at the mastiff end, at −0.07, 0.01 and 0.10, while the Danes sit at 0.59. All twelve of the Danes' closest relatives land between −0.28 and 0.13.
 
-<details>
-<summary><span class="accent-color">What the next test asks</span></summary>
-<div>
+The two charts measure different things. The closest-relatives chart counts all of the DNA history two breeds share, and the Dane shares a lot with the mastiff and bulldog breeds. The first scale ignores what breeds have in common and asks only which of the two old dogs a breed leans toward. The Dogos and the Mastiff carry mostly mastiff and bulldog ancestry, which pulls them toward Soe1. The Dane shares much of that ancestry, but it also carries enough of something else to pull it toward the middle. A family works the same way: a child can be closest kin to the cousins on the mother's side and still land halfway between the two parents' backgrounds.
 
-The old dogs answer one question well, whether the Dane leans toward either 16th-century type, but they can't say where the Dane's non-mastiff ancestry came from. For that, the next step starts from the Mastiff, the Dane's close relative, and asks whether the DNA the Dane carries beyond it matches Horst1 and modern sighthounds such as the Whippet and Deerhound, or ordinary European breeds.
+A dose of greyhound-type ancestry would pull a mastiff relative toward the middle, which fits what the old breed histories describe. So would ancestry from almost any other European breed, since most of them sit in the middle too, and this scale can't tell those two apart.
 
-</div>
-</details>
 
 <details>
 <summary><span class="accent-color">How we did it, and how we checked it</span></summary>
@@ -231,6 +228,30 @@ Before trusting the result we downloaded the raw ancient DNA, aligned it ourselv
 </div>
 </details>
 
+## What the Dane Carries Beyond the Mastiff
+
+The first scale can't tell greyhound-type ancestry from ancestry from any other European breed, so we ran a second test. It starts from the Mastiff, one of the Dane's closest relatives, and asks which breeds share more DNA with the Danes than with Mastiffs. If greyhound-type dogs went into the Dane, the Whippet, the Deerhound and the other European sighthounds should stand out on the right side of this chart.
+
+<figure class="df-fig">
+<div class="df-panel">
+<div id="df-mastiff"></div>
+</div>
+<figcaption>The paper didn't run this test, so we ran it for every Dog10K breed. Each dot is one Dog10K breed, or one of the two old German dogs, compared with the three Danes and six Mastiffs. Dots to the right share more DNA with the Danes than with Mastiffs. The dashed line marks the typical breed. Mastiff and mountain mastiff breeds are left out. Hover for the numbers: <i>f</i><sub>4</sub>(Great Dane, Mastiff; breed, coyote) × 1,000, or <a href="/data/dane-f4/dane_vs_mastiff_f4.tsv" download>download the table (TSV)</a>.</figcaption>
+</figure>
+
+They don't stand out. The European sighthounds land among the ordinary breeds, and none of them differs from the typical breed by more than chance would explain. Horst1 lands to the right of most breeds, but not by enough for us to be sure. The breeds at the top are the Rhodesian Ridgeback and the Dogo Argentino. The Dogo descends partly from the Dane, and Parker's study found the Dane sharing long stretches of DNA with the Ridgeback. The Greyhound itself isn't in Dog10K, so the Whippet, the Deerhound and their relatives stand in for it here, and none of them points to greyhound-type ancestry in the Dane.
+
+<details>
+<summary><span class="accent-color">Two results we can't explain yet</span></summary>
+<div>
+
+Salukis, Sloughis, Azawakhs and Afghan Hounds share slightly more with the Danes than ordinary breeds do. We suspected that Mastiff relatives among the ordinary breeds were skewing the comparison, but leaving out the 30 breeds closest to the Mastiff shrank the difference by only about a fifth, and it holds against village dogs as well. That doesn't mean Danes descend from Salukis or Afghans. Older ancestry shared across many dogs could produce the same pattern, and we haven't tested which explanation fits.
+
+German Shepherds and breeds made from them also sit near the top. Most of that comes from one of our three Danes, Great Dane 1, which matches German Shepherds and the reference genome (itself a German Shepherd) more closely than the other two Danes do. The Methods below have the details.
+
+</div>
+</details>
+
 ## What This Doesn't Tell Us
 
 The 0.59 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross from a breed with no special tie to either dog, and it counts everything that went into the breed after the 1500s, so it describes the modern Dane rather than its 16th-century ancestors. Two single dogs with thin DNA define the scale, and the Greyhound, the Irish Wolfhound and the Borzoi aren't in Dog10K, so we couldn't compare the Dane with them directly. The Methods section below has the details.
@@ -248,7 +269,7 @@ It also says nothing about what these dogs were for. I think about that more tha
 
 ## Back to the Standard
 
-So did the old standard have it right? Partly. The Dane doesn't sit with the Mastiff, even though the mastiff breeds are its closest relatives, and it doesn't sit with the sighthounds either. But by this measure, "between the Mastiff and the Greyhound" describes most dogs, the Toy Poodle included, so it can't tell us whether greyhound blood went into the Dane.
+So did the old standard have it right? Partly. The Dane doesn't sit with the Mastiff, even though the mastiff breeds are its closest relatives, and it doesn't sit with the sighthounds either. But by this measure, "between the Mastiff and the Greyhound" describes most dogs, the Toy Poodle included, so it can't tell us whether greyhound blood went into the Dane. The second test looked for that in the DNA that sets the Dane apart from the Mastiff and didn't find it.
 
 The same books show how tangled the comparisons could get: Lee's description of the Irish Wolfhound, which Huntington reprinted, calls that breed "not so heavy or massive as the Great Dane, but more so than the deerhound." The Dane was measured against the Mastiff and the Greyhound, and the Wolfhound was then measured against the Dane.
 
@@ -270,6 +291,10 @@ We did all of this with public data. The numbers behind each figure are here if 
 <a href="/data/dane-f4/dane_vs_groups_f4.tsv" download>dane_vs_groups_f4.tsv</a><span>Danes against each comparison group, and the checks between the three Danes</span>
 <a href="/data/dane-f4/outgroup_f3.tsv" download>outgroup_f3.tsv</a><span>Shared genetic history between every breed and the Danes, Horst1 and Soe1 (third figure)</span>
 <a href="/data/dane-f4/controls.tsv" download>controls.tsv</a><span>The Dane position and checks for each version of the ancient data (Methods)</span>
+<a href="/data/dane-f4/dane_vs_mastiff_f4.tsv" download>dane_vs_mastiff_f4.tsv</a><span>The Mastiff test for every breed, the village dogs and the two old dogs (fourth figure)</span>
+<a href="/data/dane-f4/dane_vs_mastiff_f4_by_dane.tsv" download>dane_vs_mastiff_f4_by_dane.tsv</a><span>The Mastiff test for each Dane separately</span>
+<a href="/data/dane-f4/recall_compare.txt" download>recall_compare.txt</a><span>The processing check on one Mastiff and one Whippet (Methods)</span>
+<a href="/data/dane-f4/extra_checks.txt" download>extra_checks.txt</a><span>The non-European sighthound and Great Dane 1 checks (Methods)</span>
 </div>
 
 </div>
@@ -281,13 +306,19 @@ We did all of this with public data. The numbers behind each figure are here if 
 
 **Ancient dogs.** All 12 sequencing runs for Horst1 and Soe1 from [PRJNA1316715](https://www.ebi.ac.uk/ena/browser/view/PRJNA1316715). AdapterRemoval 3.0.2 trimmed adapters and low-quality ends and dropped reads under 30 bp. Reads were aligned to the UU_Cfam_GSD_1.0 reference with BWA-MEM; we kept reads with mapping quality of at least 30 and at least 35 aligned bases, marked duplicates, and drew one random read per site (pseudohaploid calls, the standard approach for sparse ancient DNA).
 
-**Modern dogs.** Three public Great Dane genomes, aligned the same way, with diploid genotypes called at the panel sites with bcftools: [SAMN10741017](https://www.ncbi.nlm.nih.gov/biosample/SAMN10741017) (Cornell University), [SAMN14820584](https://www.ncbi.nlm.nih.gov/biosample/SAMN14820584) and [SAMN14820585](https://www.ncbi.nlm.nih.gov/biosample/SAMN14820585) (University of Helsinki). Dog10K breeds, village dogs, wolves and coyotes ([PRJEB62420](https://www.ebi.ac.uk/ena/browser/view/PRJEB62420)) as released.
+**Modern dogs.** Three public Great Dane genomes, aligned the same way, with diploid genotypes called at the panel sites with bcftools: [SAMN10741017](https://www.ncbi.nlm.nih.gov/biosample/SAMN10741017) (Cornell University), [SAMN14820584](https://www.ncbi.nlm.nih.gov/biosample/SAMN14820584) and [SAMN14820585](https://www.ncbi.nlm.nih.gov/biosample/SAMN14820585) (University of Helsinki). Dog10K breeds, village dogs, wolves and coyotes ([PRJEB62420](https://www.ebi.ac.uk/ena/browser/view/PRJEB62420)) as released. The Dog10K sample table lists 325 breed labels. Two of them, Griffon and Huntaway, have no dogs in the released genotypes, and one is "Unknown", which leaves the 322 breeds we used. The paper reports 331 breeds, and we couldn't account for the difference from the public table.
 
 **Sites.** 1,340,362 transversion SNPs that vary among Dog10K coyotes and among modern dogs. Choosing sites that vary in coyotes, a group outside the dogs, avoids favoring variants common in any one breed.
 
 **Statistics.** *f*<sub>4</sub> statistics, *f*<sub>4</sub>-ratios and outgroup *f*<sub>3</sub> statistics from population allele frequencies, with standard errors from a weighted block jackknife over 465 blocks of 5 Mb. 
 
 **Checks on the ancient DNA.** Old DNA is damaged and comes in short pieces, and short reads can match the reference genome (a German Shepherd) better than they should. So we repeated the analysis on six versions of the ancient data: the first run (seven sequencing runs from one library type, which the first version of this post used), all 12 runs, each of the two library types in the archive on its own, short reads only (35 to 50 aligned bases) and long reads only (51 or more). The Dane position came out at 0.54, 0.59, 0.56, 0.58, 0.55 and 0.52, each with a standard error of 0.11 to 0.12, and no version differed from the first run by more than two standard errors. European sighthounds and molossers separated clearly in every version (Z = 10.8 to 11.4), and the order of the breeds barely changed (rank correlation with the first run 0.96 to 0.98). The test for bias toward the reference genome was significant in only one library type (Z = −3.6), and not with all runs combined (Z = −1.7) or in the short or long reads alone (Z = 0.1 and −0.5). We haven't run a stricter test that re-aligns the reads. The full results are in [controls.tsv](/data/dane-f4/controls.tsv).
+
+**The Mastiff test.** *f*<sub>4</sub>(Great Dane, Mastiff; X, coyote) for every Dog10K breed, the village dog groups, Horst1, Soe1 and the reference genome, using all six Dog10K Mastiffs. European sighthounds ranged from −0.45 to +0.19 (× 1,000; every |Z| below 1.2), against a median of −0.18 for the 302 other breeds, and as a group they didn't differ from the other breeds (Z = 1.0) or from village dogs (Z = −0.2). Horst1 was +0.61 (Z = 1.4), above 96% of the other breeds. Against the other breeds directly it came out at Z = 2.0 to 2.7, depending on how many Mastiff relatives we left out, which we read as suggestive at most. The Danes do lean to Horst1 over Soe1 here (Z = 3.4), which matches the first scale. Non-European sighthounds as a group scored 0.67 against all other breeds (Z = 4.1), 0.53 without the 30 breeds closest to the Mastiff (Z = 3.3) and 0.49 against village dogs (Z = 3.0). The highest breeds were the Rhodesian Ridgeback (+1.55, Z = 4.0), the Dogo Argentino (+1.39, Z = 2.8) and the German Shepherd Dog (+1.11, Z = 2.7). The highest value of all was the reference genome (+2.16, Z = 4.6). Results for each Dane separately are in [dane_vs_mastiff_f4_by_dane.tsv](/data/dane-f4/dane_vs_mastiff_f4_by_dane.tsv).
+
+**Processing check.** We called the Danes' genotypes with our own pipeline, and Dog10K called the Mastiffs' with theirs, so part of any difference could be technical. To measure that, we re-aligned and re-called one Dog10K Mastiff (MAST000001) and one Whippet (WHIP000001) with the Danes' settings. This check used only one dog of each breed. Genotypes from the two pipelines agreed at 99.5% of sites for each dog. Our calls lean slightly toward the reference genome, which accounts for about a third of the Danes' extra match to it. Repeating the Mastiff test with that one Mastiff, using each pipeline's calls in turn, gave nearly the same results: European sighthounds against other breeds 0.07 and 0.08 (Z = 0.4 and 0.5), non-European sighthounds 0.59 and 0.61 (Z = 2.9 and 3.0), Horst1 0.79 and 0.54 (Z = 1.6 and 1.1), and a breed rank correlation of 0.999. Correcting the main scale for the pipeline difference moves the Danes from 0.59 to 0.62. Details are in [recall_compare.txt](/data/dane-f4/recall_compare.txt).
+
+**Great Dane 1.** Compared with Danes 2 and 3, Great Dane 1 matches the reference genome more closely (Z = 6.6) and German Shepherds more closely than other breeds (Z = 3.8). Four of the five breeds it favors most are German Shepherds or breeds developed from them. At its heterozygous sites, its reads split evenly between the two variants (0.50 reference), so we see no read-level bias toward the reference, but we can't fully separate German Shepherd ancestry from a technical effect. Without Great Dane 1, the Danes sit at 0.54 (95% interval 0.29 to 0.79), still in the middle. Details are in [extra_checks.txt](/data/dane-f4/extra_checks.txt).
 
 **Comparison groups.** Molossers: Mastiff, Bullmastiff, Boxer, English Bulldog, Dogue de Bordeaux, Neapolitan Mastiff, Cane Corso. Mountain and livestock mastiffs: Saint Bernard, Newfoundland, Spanish Mastiff, Pyrenean Mastiff. European sighthounds: Whippet, Scottish Deerhound, Magyar Agár, Polish Greyhound, Galgo Español. Non-European sighthounds: Saluki, Sloughi, Azawakh, Afghan Hound.
 
@@ -401,10 +432,10 @@ American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/
       txt(s, left - 16, y + 4, cm + ' cm', { size: 11, anchor: 'end', fill: C.ink2 });
     });
     items.forEach(function (d, i) {
-      var x = left + (cp ? 12 : 40) + i * gap, w = cp ? 62 : 74, h = d.cm * scale;
+      var x = left + (cp ? 12 : 40) + i * gap, w = cp ? 62 : 74, h = (d.hi || d.cm) * scale;
       var g = el('g', { class: 'df-hit' }, s);
       var bar = el('rect', { x: x, y: base, width: w, height: 0, rx: 6, fill: d.c, 'fill-opacity': d.min ? 0.18 : 0.9, stroke: d.c, 'stroke-width': d.min ? 2 : 0, 'stroke-dasharray': d.min ? '5 4' : '' }, g);
-      if (d.lo) el('line', { x1: x + w / 2, x2: x + w / 2, y1: base - d.hi * scale, y2: base - d.lo * scale, stroke: '#fff', 'stroke-width': 3, 'stroke-linecap': 'round' }, g);
+      var cap = d.lo ? el('rect', { x: x, y: base - d.hi * scale, width: w, height: (d.hi - d.lo) * scale, fill: '#fff', 'fill-opacity': 0, 'pointer-events': 'none' }, g) : null;
       var v = txt(g, x + w / 2, base - h - 8, d.lo ? d.lo + '–' + d.hi + ' cm' : (d.min ? '≥ ' : '') + d.cm + ' cm', { anchor: 'middle', weight: 600, size: 13 });
       txt(g, x + w / 2, base + 18, d.label, { anchor: 'middle', weight: 600, size: 13, fill: d.min ? C.dane : C.ink });
       txt(g, x + w / 2, base + 34, d.sub, { anchor: 'middle', size: 11, fill: C.ink2 });
@@ -418,13 +449,79 @@ American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/
           k = 1 - Math.pow(1 - k, 3);
           bar.setAttribute('y', base - h * k);
           bar.setAttribute('height', h * k);
-          if (k >= 1) v.setAttribute('opacity', 1); else requestAnimationFrame(step);
+          if (k >= 1) { v.setAttribute('opacity', 1); if (cap) cap.setAttribute('fill-opacity', 0.45); } else requestAnimationFrame(step);
         }
         requestAnimationFrame(step);
       });
     });
     el('line', { x1: left - 10, x2: W - 10, y1: base, y2: base, stroke: '#999' }, s);
   })();
+
+  // ---------- Mastiff test ----------
+  fetch('/data/dane-f4/dane_vs_mastiff_f4.tsv').then(function (r) { return r.text(); }).then(function (T) {
+    var host = document.getElementById('df-mastiff');
+    if (!host) return;
+    var lines = T.trim().split('\n'), H0 = lines.shift().split('\t'), data = [];
+    lines.forEach(function (l) { var c = l.split('\t'), o = {}; H0.forEach(function (h, i) { o[h] = c[i]; }); o.v = +o.f4_x1000; o.se = +o.se_x1000; o.z = +o.z; o.n = +o.dogs; data.push(o); });
+    var rowOf = { 'European sighthound': 'euro', 'non-European sighthound': 'noneuro', 'ancient': 'ancient', 'other': 'other' };
+    var rows = [['euro', 'European sighthounds'], ['noneuro', 'Non-European sighthounds'], ['ancient', 'The two old German dogs'], ['other', 'Other Dog10K breeds (302)']];
+    var show = { 'Whippet': 'left', 'Scottish Deerhound': 'down', 'Polish Greyhound': 'right', 'Saluki': 'down', 'Afghan Hound': 'right', 'Horst1': 'up', 'Soe1': 'up', 'Rhodesian Ridgeback': 'right', 'Dogo Argentino': 'right', 'Boerboel': 'up' };
+    var nudge = { 'Rhodesian Ridgeback': -9, 'Dogo Argentino': 9, 'Scottish Deerhound': 5, 'Whippet': -5 };
+    var cp = compact(host);
+    var W = cp ? 420 : 760, left = cp ? 14 : 210, right = cp ? 14 : 20, top = 16, rh = cp ? 70 : 62, H = top + rh * rows.length + 58;
+    var a0 = -5.4, a1 = 3.6;
+    function X(v) { return left + (v - a0) / (a1 - a0) * (W - left - right); }
+    var s = svg(host, W, H, 'Strip chart of the Mastiff test: which breeds share more DNA with Great Danes than with Mastiffs');
+    for (var t = -5; t <= 3; t++) {
+      el('line', { x1: X(t), x2: X(t), y1: top, y2: top + rh * rows.length, stroke: t === 0 ? '#bdbdbd' : C.grid }, s);
+      txt(s, X(t), top + rh * rows.length + 18, t === 0 ? '0' : fmt(t, 0), { anchor: 'middle', size: 12, fill: C.ink2 });
+    }
+    var others = data.filter(function (d) { return d.X_group === 'other'; }).map(function (d) { return d.v; }).sort(function (a, b) { return a - b; });
+    var med = others[Math.floor(others.length / 2)];
+    el('line', { x1: X(med), x2: X(med), y1: top - 4, y2: top + rh * rows.length, stroke: '#777', 'stroke-dasharray': '4 4' }, s);
+    txt(s, X(med), top + rh * rows.length + 34, 'typical breed', { anchor: 'middle', size: 11.5, fill: C.ink2 });
+    txt(s, X(a0), top + rh * rows.length + 50, '← more like the Mastiffs', { size: 12.5, fill: C.mast, weight: 600 });
+    txt(s, X(a1), top + rh * rows.length + 50, 'more like the Danes →', { size: 12.5, fill: C.dane, weight: 600, anchor: 'end' });
+    var rowY = {};
+    rows.forEach(function (r, i) {
+      var y = top + rh * i + rh / 2;
+      rowY[r[0]] = y;
+      if (i % 2 === 0) el('rect', { x: left - 6, y: y - rh / 2, width: W - left - right + 12, height: rh, fill: '#fafafa' }, s).parentNode.insertBefore(s.lastChild, s.firstChild);
+      if (cp) { txt(s, left - 2, y - rh / 2 + 14, r[1], { size: 12, weight: 600, fill: C.ink2 }); rowY[r[0]] = y + 6; }
+      else txt(s, left - 14, y + 4, r[1], { anchor: 'end', size: 13, fill: C.ink });
+    });
+    var seed = 7;
+    function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647 - 0.5; }
+    var labels = el('g', {}, null), dots = [];
+    data.forEach(function (d) {
+      var row = rowOf[d.X_group];
+      if (!row) return;
+      var col = row === 'other' ? C.other : row === 'ancient' ? (d.X === 'Horst1' ? C.sight : C.mast) : C.sight;
+      var y = rowY[row] + (show[d.X] || row === 'ancient' ? (nudge[d.X] || 0) : rnd() * (row === 'other' ? 30 : 14));
+      var g = el('g', { class: 'df-hit' }, s);
+      el('circle', { cx: X(d.v), cy: y, r: 10, fill: 'transparent' }, g);
+      var c = el('circle', { class: 'df-dot', cx: X(a0 + (a1 - a0) / 2), cy: y, r: row === 'other' ? 4 : row === 'ancient' ? 8 : 6, fill: col, stroke: '#fff', 'stroke-width': 1.5 }, g);
+      dots.push({ c: c, x: X(d.v) });
+      hover(g, '<b>' + d.X + '</b><br>' + fmt(d.v) + ' (95% interval ' + fmt(d.v - 1.96 * d.se) + ' to ' + fmt(d.v + 1.96 * d.se) + ')<div class="df-tip-sub">' + (d.X_group === 'ancient' ? (d.X === 'Horst1' ? 'greyhound-like, 1534' : 'mastiff-like, about 1600') : d.n + ' dog' + (d.n > 1 ? 's' : '')) + ' · Z = ' + d.z.toFixed(1) + '</div>');
+      if (show[d.X]) {
+        var pos = show[d.X], lx = X(d.v) + (pos === 'left' ? -9 : pos === 'right' ? 9 : 0), ly = pos === 'up' ? y - 11 : pos === 'down' ? y + 20 : y + 4;
+        var lt = txt(labels, lx, ly, d.X, { anchor: pos === 'left' ? 'end' : pos === 'right' ? 'start' : 'middle', size: 11.5, fill: C.ink });
+        lt.setAttribute('stroke', '#fff'); lt.setAttribute('stroke-width', 3); lt.setAttribute('paint-order', 'stroke');
+      }
+    });
+    s.appendChild(labels);
+    labels.setAttribute('opacity', 0);
+    whenVisible(host, function () {
+      var t0 = null;
+      function step(ts) {
+        if (t0 == null) t0 = ts;
+        var k = reduce ? 1 : Math.min(1, (ts - t0) / 900), e = 1 - Math.pow(1 - k, 3);
+        dots.forEach(function (d) { var x0 = X(a0 + (a1 - a0) / 2); d.c.setAttribute('cx', x0 + (d.x - x0) * e); });
+        if (k < 1) requestAnimationFrame(step); else labels.setAttribute('opacity', 1);
+      }
+      requestAnimationFrame(step);
+    });
+  });
 
   fetch('/data/dane-f4/dane-f4.json').then(function (r) { return r.json(); }).then(function (D) {
     var strip = null;
@@ -527,7 +624,7 @@ American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/
       var host = document.getElementById('df-strip');
       var rows = [
         ['euro', 'European sighthounds'], ['noneuro', 'Non-European sighthounds'], ['dane', 'Great Danes'],
-        ['mountain', 'Mountain and livestock mastiffs'], ['molossers', 'Molossers'], ['other', 'All other breeds']
+        ['mountain', 'Mountain and livestock mastiffs'], ['molossers', 'Molossers'], ['other', 'Other Dog10K breeds']
       ];
       var named = { 'Whippet': 1, 'Scottish Deerhound': 1, 'Saluki': 1, 'Mastiff': 1, 'Boxer': 1, 'Saint Bernard': 1, 'Dogo Argentino': 1, 'Dogo Canario': 1 };
       var cp = compact(host);
@@ -587,6 +684,7 @@ American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/
       s.appendChild(labelLayer);
       function label(d, strong) {
         var up = d.y - (d.r0 + 7), t = txt(labelLayer, d.x, up, d.b.name, { anchor: 'middle', size: strong ? 13 : 11.5, weight: strong ? 700 : 'normal', fill: C.ink });
+        t.setAttribute('stroke', '#fff'); t.setAttribute('stroke-width', 3); t.setAttribute('paint-order', 'stroke');
         if (strong) {
           var bb = t.getBBox();
           var bg = el('rect', { x: bb.x - 5, y: bb.y - 2, width: bb.width + 10, height: bb.height + 4, rx: 5, fill: '#fff', stroke: C[d.fam] === C.other ? '#888' : C[d.fam], 'stroke-width': 1.2 }, null);

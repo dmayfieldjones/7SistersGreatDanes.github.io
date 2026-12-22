@@ -1,0 +1,52 @@
+1. f4(Danes, Mastiff; A, B) x1000. 30 breeds closest to the Mastiff by outgroup f3: Continental Bulldog, Olde English Bulldogge, Boerboel, Dogo Canario, American Bulldog, Staffordshire Bull Terrier, Bull Terrier, Boston Terrier, French Bulldog, Miniature Bull Terrier, Majorca Mastiff, American Staffordshire Terrier, Dogo Argentino, Landseer, Labrador Retriever, Broholmer, Flat-Coated Retriever, Smooth Fox Terrier, Glen of Imaal Terrier, Curly-Coated Retriever, Sealyham Terrier, Chesapeake Bay Retriever, Lakeland Terrier, Patterdale Terrier, Leonberger, Bedlington Terrier, Parson Russell Terrier, Airedale Terrier, Kerry Blue Terrier, Golden Retriever
+  non-European sighthounds vs all other breeds (302)                0.668 se 0.165 Z   4.06
+  European sighthounds vs all other breeds                          0.132 se 0.132 Z   1.00
+  Horst1 vs all other breeds                                        0.872 se 0.327 Z   2.67
+  non-European sighthounds vs without the 15 closest to the Mastiff (287)  0.568 se 0.164 Z   3.47
+  European sighthounds vs without the 15 closest to the Mastiff     0.033 se 0.133 Z   0.25
+  Horst1 vs without the 15 closest to the Mastiff                   0.772 se 0.327 Z   2.36
+  non-European sighthounds vs without the 30 closest (272)          0.534 se 0.163 Z   3.27
+  European sighthounds vs without the 30 closest                   -0.002 se 0.134 Z  -0.01
+  Horst1 vs without the 30 closest                                  0.737 se 0.328 Z   2.25
+  non-European sighthounds vs without the 100 closest (202)         0.465 se 0.162 Z   2.88
+  European sighthounds vs without the 100 closest                  -0.070 se 0.137 Z  -0.51
+  Horst1 vs without the 100 closest                                 0.670 se 0.330 Z   2.03
+  non-European sighthounds vs village other (n=63)                  0.493 se 0.163 Z   3.03
+  non-European sighthounds vs village Europe (n=2)                  0.425 se 0.239 Z   1.78
+  non-European sighthounds vs village all (n=65)                    0.491 se 0.162 Z   3.03
+  non-European vs European sighthounds                              0.535 se 0.194 Z   2.77
+  Saluki vs without the 30 closest                                  0.320 se 0.198 Z   1.62
+  Sloughi vs without the 30 closest                                 0.634 se 0.249 Z   2.54
+  Azawakh vs without the 30 closest                                 0.368 se 0.273 Z   1.35
+  Afghan Hound vs without the 30 closest                            0.799 se 0.314 Z   2.55
+  D1: non-European sighthounds vs without the 30 closest            0.598 se 0.203 Z   2.94
+  D2: non-European sighthounds vs without the 30 closest            0.493 se 0.192 Z   2.57
+  D3: non-European sighthounds vs without the 30 closest            0.496 se 0.178 Z   2.78
+  D23: non-European sighthounds vs without the 30 closest           0.495 se 0.165 Z   2.99
+
+2. Great Dane 1 against Danes 2 and 3: f4(Dane 1, Danes 2+3; X, coyote) x1000
+  reference vs coyote                                               3.518 se 0.530 Z   6.64
+  German Shepherd Dog vs coyote                                     1.699 se 0.481 Z   3.53
+  German Shepherd Dog vs other breeds                               1.429 se 0.375 Z   3.81
+  reference vs German Shepherd Dog                                  1.814 se 0.298 Z   6.09
+  reference vs other breeds                                         3.248 se 0.442 Z   7.36
+  European sighthounds vs other breeds                             -0.007 se 0.142 Z  -0.05
+  Horst1 vs Soe1                                                    0.478 se 0.423 Z   1.13
+  Danes 2 vs 3: reference vs coyote                                -1.217 se 0.474 Z  -2.57
+  closest to Dane 1 rather than 2+3 (vs other breeds): [('Shiloh Shepherd', 1.69, 3.8), ('East-European shepherd', 1.68, 4.4), ('Chinook', 1.66, 3.6), ('White Swiss Shepherd Dog', 1.49, 4.0), ('German Shepherd Dog', 1.43, 3.8), ('Bohemian Shepherd', 1.33, 3.8), ('Tamaskan', 0.96, 3.1), ('Artois Hound', 0.9, 2.0), ('Saarloos Wolfdog', 0.9, 3.2), ('Czechoslovakian Wolfdog', 0.81, 2.6), ('Basset Hound', 0.65, 1.5), ('Old German Shepherd', 0.63, 2.3)]
+  furthest: [('Alpine Dachsbracke', -0.72, -2.9), ('Bedlington Terrier', -0.74, -2.6), ('Boerboel', -0.8, -2.5), ('Dogo Argentino', -0.8, -2.1), ('Cesky Terrier', -0.81, -2.7), ('Bernese Mountain Dog', -0.84, -2.6)]
+  D1 SAMN10741017 missing 0.0059 het 0.1702 alt freq 0.20218
+  D2 SAMN14820584 missing 0.0018 het 0.1400 alt freq 0.21126
+  D3 SAMN14820585 missing 0.0016 het 0.1699 alt freq 0.20901
+
+position (molossers 0, European sighthounds 1)
+  Great Dane  0.594 se 0.114 CI 0.37-0.82
+  D1          0.702 se 0.146 CI 0.42-0.99
+  D2          0.552 se 0.159 CI 0.24-0.86
+  D3          0.528 se 0.151 CI 0.23-0.83
+  D23         0.538 se 0.129 CI 0.29-0.79
+MAST000001 mean depth 19.1709 hets 180510 reference read share at hets 0.506768
+WHIP000001 mean depth 21.5225 hets 190880 reference read share at hets 0.506581
+SAMN14820585 mean depth 24.4143 hets 227357 reference read share at hets 0.504909
+SAMN10741017 mean depth 14.3851 hets 226831 reference read share at hets 0.499822
+SAMN14820584 mean depth 25.3678 hets 187363 reference read share at hets 0.505431
