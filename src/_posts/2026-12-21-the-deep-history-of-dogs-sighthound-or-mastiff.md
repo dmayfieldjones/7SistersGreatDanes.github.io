@@ -88,13 +88,11 @@ The comparison turns up all over the older books. Harry Huntington's [*My Dog an
 </div>
 </details>
 
-Neither of the two German dogs is a known Great Dane ancestor, but together they make a scale running from one end of the old standard's sentence to the other.
-
 You could argue it either way. The FCI files the Dane with the mastiff-type breeds, its German name, *Deutsche Dogge*, means a mastiff-type dog, and a 2017 family tree of 161 breeds puts it in a European mastiff group with the Mastiff, the Cane Corso and the Rhodesian Ridgeback. But the old standard leaned on the Greyhound for the loin, the thigh and the ears, and a boarhound had to run a boar down before it could hold it.
 
 ## The Two Dogs
 
-Horst1 lived in 1534 and was found at a castle in Gelsenkirchen, a large, slender dog with long legs. Soe1 lived around 1600 in Soest, about 70 km to the east. It was an old dog, more than seven years old, and it was found with the remains of its collar. The paper matched each one to the modern breeds it most resembles.
+Neither dog is a known Great Dane ancestor. They lived about 70 km apart, and the paper matched each one to the modern breeds it most resembles.
 
 <div class="df-card-wrap">
 <div class="df-card" style="--df-c:#00a383">
@@ -186,7 +184,16 @@ The top of the list is the Dogo Argentino. Antonio Nores Martínez, a surgeon fr
 <img src="/img/dane-f4/dogo-argentino-argentina.jpg" alt="Dustin crouching on a city sidewalk at night to greet a white Dogo Argentino in a harness, in Mendoza, Argentina." style="width:100%;border-radius:12px;display:block" loading="lazy" />
 <figcaption>I finally got to see a Dogo Argentino in Argentina, on my last night there. I was in Mendoza to help with a vineyard trial for FrostDefense, a company founded by Dr. Manfredo Seufferheld that makes a biodegradable coating to protect grapevine buds from frost. I met Manfredo through my job at the University of Illinois Research Park.</figcaption>
 </figure>
-Put the two charts together and the result gets more interesting. All twelve of the Danes' closest relatives on this list sit at the mastiff end of the first scale, between −0.28 and 0.13, and the Danes sit at 0.59. Whatever the Dane shares with the mastiff and bulldog breeds, it doesn't share their lean toward Soe1. A dose of greyhound-type ancestry would move a mastiff relative toward the middle, which fits what the old breed histories describe. So would ancestry from almost any other European breed, since most of them sit in the middle too, and this scale can't tell those two apart. The old dogs answer one question well, whether the Dane leans toward either 16th-century type, but they can't say where the Dane's non-mastiff ancestry came from. For that, the next step starts from the Mastiff, the Dane's close relative, and asks whether the DNA the Dane carries beyond it matches Horst1 and modern sighthounds such as the Whippet and Deerhound, or ordinary European breeds. We have a first pass of that test, and we'll add it here once it's checked.
+Put the two charts together and the result gets more interesting. All twelve of the Danes' closest relatives on this list sit at the mastiff end of the first scale, between −0.28 and 0.13, and the Danes sit at 0.59. Whatever the Dane shares with the mastiff and bulldog breeds, it doesn't share their lean toward Soe1. A dose of greyhound-type ancestry would move a mastiff relative toward the middle, which fits what the old breed histories describe. So would ancestry from almost any other European breed, since most of them sit in the middle too, and this scale can't tell those two apart. We have a first pass of a test that can, and we'll add it here once it's checked.
+
+<details>
+<summary><span class="accent-color">What the next test asks</span></summary>
+<div>
+
+The old dogs answer one question well, whether the Dane leans toward either 16th-century type, but they can't say where the Dane's non-mastiff ancestry came from. For that, the next step starts from the Mastiff, the Dane's close relative, and asks whether the DNA the Dane carries beyond it matches Horst1 and modern sighthounds such as the Whippet and Deerhound, or ordinary European breeds.
+
+</div>
+</details>
 
 <details>
 <summary><span class="accent-color">How we did it, and how we checked it</span></summary>
@@ -245,7 +252,7 @@ It also says nothing about what these dogs were for. I think about that more tha
 
 So did the old standard have it right? Partly. The Dane doesn't sit with the Mastiff, even though the mastiff breeds are its closest relatives, and it doesn't sit with the sighthounds either. But by this measure, "between the Mastiff and the Greyhound" describes most dogs, the Toy Poodle included, so it can't tell us whether greyhound blood went into the Dane.
 
-The old comparison was also circular. Describing one breed by two others only works while those two stay put, and the Dane, the Mastiff and the Greyhound each had a standard of its own, so each could change on its own. The same books show how tangled it could get: Lee's description of the Irish Wolfhound, which Huntington reprinted, calls that breed "not so heavy or massive as the Great Dane, but more so than the deerhound." The Dane was measured against the Mastiff and the Greyhound, and the Wolfhound was then measured against the Dane.
+The same books show how tangled the comparisons could get: Lee's description of the Irish Wolfhound, which Huntington reprinted, calls that breed "not so heavy or massive as the Great Dane, but more so than the deerhound." The Dane was measured against the Mastiff and the Greyhound, and the Wolfhound was then measured against the Dane.
 
 The comparisons didn't last. The current FCI standard, kept by the German breed club, describes the Dane on its own terms and mentions the Mastiff and the Greyhound only in its historical summary, where it says the Dane's forerunners "were midway between the strong Mastiff of English type and the fast, handy Greyhound." It files the breed with the mastiff-type molossers.
 

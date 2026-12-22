@@ -83,7 +83,7 @@ export const getReadingTime = (id: string) => {
     '2025-09-12-breeding-for-temperament-research-tools': '9 min read', // ~1,930 words
     '2025-10-01-the-deep-history-of-dogs-ancient-dna': '12 min read', // 2,647 words
     '2026-03-28-the-deep-history-of-dogs-palaeolithic-partners': '14 min read',
-    '2026-12-21-the-deep-history-of-dogs-sighthound-or-mastiff': '10 min read', // ~2,130 words outside the accordions (3,730 with them)
+    '2026-12-21-the-deep-history-of-dogs-sighthound-or-mastiff': '9 min read', // ~1,960 words outside the accordions
   }
   return readingTimes[id] || '5 min read'
 }
