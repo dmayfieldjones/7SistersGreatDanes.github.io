@@ -954,9 +954,7 @@ export default function Browser({ geneCategories, chromosomes }: BrowserProps) {
                   </li>
                   <li>
                     Curated gene catalog: our own, {geneCategories.length}{' '}
-                    genes. So far{' '}
-                    {geneCategories.filter(entry => entry.citations).length} of
-                    them link to published sources, and we are adding the rest.
+                    genes, each with links to published sources.
                   </li>
                   <li>
                     Built with{' '}
