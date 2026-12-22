@@ -908,3 +908,13 @@ ul.genome-accordion-body {
   background: var(--genome-accent);
   border-color: var(--genome-accent);
 }
+
+.genome-category-genes-group + .genome-category-genes-group {
+  margin-top: 0.75rem;
+}
+
+.genome-category-genes-group-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}

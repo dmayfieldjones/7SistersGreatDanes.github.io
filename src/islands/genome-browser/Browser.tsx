@@ -26,6 +26,9 @@ interface TourStop {
   // Other catalog genes the story covers: lit up on the chromosomes and
   // described in their own accordion.
   relatedGenes?: string[]
+  // The gene category this story belongs to: opening the story turns on that
+  // filter button, so the button and the chromosome map agree.
+  category?: string
   intro?: string
   // Overrides the gene's own catalog coordinates for the live browser's
   // default view — for a story about a variant near, not inside, the gene
@@ -145,6 +148,7 @@ const MORE_STORIES: MoreStory[] = [
   {
     theme: 'Behavior',
     label: 'Personality',
+    category: 'behavior',
     gene: 'PHIP',
     relatedGenes: ['IRAK1BP1', 'NTNG1', 'PRMT6', 'GPR35', 'RAMP1'],
     strip: 'behavior',
@@ -541,6 +545,12 @@ export default function Browser({ geneCategories, chromosomes }: BrowserProps) {
           .toSorted((a, b) => a.name.localeCompare(b.name))
       : []
 
+  // Categories whose genes carry a `group` in the catalog are listed under
+  // those headings; the rest are one unlabeled list.
+  const categoryGroups = [
+    ...new Set(categoryGenes.map(entry => entry.group ?? '')),
+  ].toSorted()
+
   const searchMatches = searchQuery.trim()
     ? geneCategories
         .filter(entry =>
@@ -573,6 +583,7 @@ export default function Browser({ geneCategories, chromosomes }: BrowserProps) {
 
   function openTourStop(stop: TourStop) {
     selectGene(stop.gene)
+    setType(stop.category ?? 'all')
     // Start the live browser loading now, in the background, but scroll to
     // the written story first — by the time someone reads it and scrolls
     // past the karyotype themselves, the browser below is more likely to
@@ -1037,21 +1048,35 @@ export default function Browser({ geneCategories, chromosomes }: BrowserProps) {
                 {effectiveType} genes ({categoryGenes.length}) - select one to
                 learn more
               </div>
-              <div className="genome-category-genes-chips">
-                {categoryGenes.map(entry => (
-                  <button
-                    key={entry.name}
-                    type="button"
-                    className={
-                      'genome-chip' +
-                      (entry.name === gene ? ' genome-chip-active' : '')
-                    }
-                    onClick={() => selectGeneFromExplorer(entry.name)}
-                  >
-                    {entry.name}
-                  </button>
-                ))}
-              </div>
+              {categoryGroups.map(group => (
+                <div key={group} className="genome-category-genes-group">
+                  {group ? (
+                    <div className="genome-category-genes-group-label">
+                      {group}
+                    </div>
+                  ) : null}
+                  <div className="genome-category-genes-chips">
+                    {categoryGenes
+                      .filter(entry => (entry.group ?? '') === group)
+                      .map(entry => (
+                        <button
+                          key={entry.name}
+                          type="button"
+                          className={
+                            'genome-chip' +
+                            (storyGenes.includes(entry.name) ||
+                            entry.name === gene
+                              ? ' genome-chip-active'
+                              : '')
+                          }
+                          onClick={() => selectGeneFromExplorer(entry.name)}
+                        >
+                          {entry.name}
+                        </button>
+                      ))}
+                  </div>
+                </div>
+              ))}
             </div>
           ) : null}
         </main>

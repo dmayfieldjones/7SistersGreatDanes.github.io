@@ -29,6 +29,7 @@ const LABEL_WIDTH = 34
 const COLUMN_GAP = 28
 const LANE_GAP = 7
 const MIN_MARKER_GAP = 6
+const MIN_LABEL_GAP = 70
 
 function assignLanes(sorted: GeneAnnotation[], pxPerBp: number) {
   const lastPxByLane: number[] = []
@@ -51,14 +52,6 @@ function laneOffset(lane: number) {
   const level = Math.ceil(lane / 2)
   const sign = lane % 2 === 1 ? -1 : 1
   return sign * level * LANE_GAP
-}
-
-function filterByCategory(
-  annotations: GeneAnnotation[],
-  activeCategory?: string,
-) {
-  if (!activeCategory || activeCategory === 'all') return annotations
-  return annotations.filter(a => a.category === activeCategory)
 }
 
 function computeRowLayout(annotations: GeneAnnotation[], pxPerBp: number) {
@@ -84,7 +77,6 @@ interface ChromosomeRowProps {
   selectedGene?: string
   // Genes the current story is about: drawn like the selection, with a label.
   highlightGenes?: string[]
-  activeCategory?: string
   onSelectGene: (gene: string) => void
   onHover: (state: TooltipState | null) => void
 }
@@ -103,20 +95,29 @@ function ChromosomeRow({
   trackWidth,
   selectedGene,
   highlightGenes,
-  activeCategory,
   onSelectGene,
   onHover,
 }: ChromosomeRowProps) {
-  const visibleAnnotations = useMemo(
-    () => filterByCategory(annotations, activeCategory),
-    [annotations, activeCategory],
-  )
   const { lanes, topPad, svgHeight } = useMemo(
-    () => computeRowLayout(visibleAnnotations, pxPerBp),
-    [visibleAnnotations, pxPerBp],
+    () => computeRowLayout(annotations, pxPerBp),
+    [annotations, pxPerBp],
   )
   const barWidth = Math.max(chromInfo.lengthBp * pxPerBp, 2)
   const barCenterY = topPad + BAR_HEIGHT / 2
+  // Story genes too close together to label separately share one label, placed
+  // after the last of them.
+  const storyLabels: { x: number; names: string[] }[] = []
+  for (const { name, start, stop } of annotations) {
+    if (!highlightGenes?.includes(name)) continue
+    const x = ((start + stop) / 2) * pxPerBp
+    const last = storyLabels.at(-1)
+    if (last && x - last.x < MIN_LABEL_GAP) {
+      last.x = x
+      last.names.push(geneLabel(name))
+    } else {
+      storyLabels.push({ x, names: [geneLabel(name)] })
+    }
+  }
   const centromerePos =
     chromInfo.centromereBp !== undefined
       ? Math.min(Math.max(chromInfo.centromereBp * pxPerBp, 1), barWidth - 1)
@@ -155,7 +156,7 @@ function ChromosomeRow({
             />
           </g>
         ) : null}
-        {visibleAnnotations.map((annotation, idx) => {
+        {annotations.map((annotation, idx) => {
           const pos = ((annotation.start + annotation.stop) / 2) * pxPerBp
           const offset = laneOffset(lanes[idx])
           const cy = barCenterY + offset
@@ -190,14 +191,19 @@ function ChromosomeRow({
                 r={isSelected ? 5 : 3.5}
                 className="genome-marker-dot"
               />
-              {isStoryGene ? (
-                <text x={pos + 8} y={cy + 3.5} className="genome-marker-label">
-                  {geneLabel(annotation.name)}
-                </text>
-              ) : null}
             </g>
           )
         })}
+        {storyLabels.map(({ x, names }) => (
+          <text
+            key={names[0]}
+            x={x + 8}
+            y={barCenterY + 3.5}
+            className="genome-marker-label"
+          >
+            {names.join(', ')}
+          </text>
+        ))}
       </svg>
     </div>
   )
@@ -241,23 +247,28 @@ export default function GenomeIdeogram({
   const annotationsByChr = useMemo(() => {
     const map = new Map<string, GeneAnnotation[]>()
     for (const annotation of annotations) {
+      // The filter never hides the picked gene or the current story's genes.
+      const visible =
+        !activeCategory ||
+        activeCategory === 'all' ||
+        annotation.category === activeCategory ||
+        annotation.name === selectedGene ||
+        highlightGenes?.includes(annotation.name)
+      if (!visible) continue
       const list = map.get(annotation.chr) ?? []
       list.push(annotation)
       map.set(annotation.chr, list)
     }
     for (const list of map.values()) list.sort((a, b) => a.start - b.start)
     return map
-  }, [annotations])
+  }, [annotations, activeCategory, selectedGene, highlightGenes])
 
   const columnsOfChromosomes = useMemo(() => {
     if (columnCount === 1) return [chromosomes]
 
     const rowHeights = chromosomes.map(
       c =>
-        computeRowLayout(
-          filterByCategory(annotationsByChr.get(c.chr) ?? [], activeCategory),
-          pxPerBp,
-        ).svgHeight,
+        computeRowLayout(annotationsByChr.get(c.chr) ?? [], pxPerBp).svgHeight,
     )
     const totalHeight = rowHeights.reduce((sum, h) => sum + h, 0)
 
@@ -274,7 +285,7 @@ export default function GenomeIdeogram({
     }
 
     return [chromosomes.slice(0, bestSplit), chromosomes.slice(bestSplit)]
-  }, [chromosomes, annotationsByChr, pxPerBp, columnCount, activeCategory])
+  }, [chromosomes, annotationsByChr, pxPerBp, columnCount])
 
   return (
     <div className="genome-ideogram" ref={containerRef}>
@@ -290,7 +301,6 @@ export default function GenomeIdeogram({
                 trackWidth={trackWidth}
                 selectedGene={selectedGene}
                 highlightGenes={highlightGenes}
-                activeCategory={activeCategory}
                 onSelectGene={onSelectGene}
                 onHover={setTooltip}
               />
