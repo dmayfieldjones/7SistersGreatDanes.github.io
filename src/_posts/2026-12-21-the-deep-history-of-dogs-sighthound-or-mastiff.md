@@ -90,6 +90,11 @@ The comparison turns up all over the older books. Harry Huntington's [*My Dog an
 
 You could argue it either way. The FCI files the Dane with the mastiff-type breeds, its German name, *Deutsche Dogge*, means a mastiff-type dog, and a 2017 family tree of 161 breeds puts it in a European mastiff group with the Mastiff, the Cane Corso and the Rhodesian Ridgeback. But the old standard leaned on the Greyhound for the loin, the thigh and the ears, and a boarhound had to run a boar down before it could hold it.
 
+<figure class="df-fig" style="max-width:460px;margin-left:auto;margin-right:auto">
+<a href="https://commons.wikimedia.org/wiki/File:Le_grand_Danois._-_dessin_-_De_Seve._1753._-_btv1b10527954b.jpg" target="_blank" rel="noopener"><img src="/img/dane-f4/le-grand-danois-de-seve-1753.jpg" alt="Gray ink drawing of a lean, long-legged dog with a white blaze and collar markings, standing in profile on a terrace in front of a formal garden pavilion" loading="lazy" style="width:100%;height:auto;border-radius:8px" /></a>
+<figcaption><i>Le grand Danois</i>, drawn by Jacques de Sève in 1753. De Sève drew the animals for Buffon's <i>Histoire naturelle</i>, and its volume on dogs, published in 1755, includes a plate of the grand Danois. Public domain, from the Bibliothèque nationale de France. Click to see it on Wikimedia Commons.</figcaption>
+</figure>
+
 ## The Two Dogs
 
 Neither dog is a known Great Dane ancestor. They lived about 70 km apart, and the paper matched each one to the modern breeds it most resembles.
@@ -131,7 +136,7 @@ Neither dog is a known Great Dane ancestor. They lived about 70 km apart, and th
 
 All three Danes fell between the two groups, at 0.53, 0.55 and 0.70, and pooled they sit at 0.59, close to halfway. They lean further toward the greyhound-like dog than the heavy mastiff and bulldog breeds do (the Mastiff, Bullmastiff, Boxer and their relatives), and not as far as the Whippet, Deerhound and other European sighthounds. Both differences hold up statistically. That sounds like a tidy answer, but on its own it isn't much of one, because most breeds land in the middle of this scale. The middle doesn't mean half mastiff and half greyhound. It means no special pull toward either dog, and a 50/50 cross of the two types would land there too.
 
-Of the 322 breeds in the next figure, about four in five fall between 0.25 and 0.75, and the Danes sit right beside the Kuvasz, the Belgian Malinois and the Swedish Elkhound. Among the big mastiff groups, the one we couldn't tell the Danes apart from was the mountain and livestock mastiffs, the Saint Bernard, Newfoundland, Spanish Mastiff and Pyrenean Mastiff. That fits an older study of 161 breeds by [Parker and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC5492993), which found the Great Dane sharing long stretches of DNA with the Saint Bernard and the Leonberger, a sign of crosses within roughly the last 150 years.
+Of the 322 breeds in the next figure, about four in five fall between 0.25 and 0.75, and the Danes sit right beside the Kuvasz, the Belgian Malinois and the Swedish Elkhound. Among the big mastiff groups, the one we couldn't tell the Danes apart from was the mountain and livestock mastiffs, the Saint Bernard, Newfoundland, Spanish Mastiff and Pyrenean Mastiff. That fits an older study of 161 breeds by [Parker and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC5492993), which found the Great Dane sharing long stretches of DNA with the Saint Bernard and the Leonberger, along with the Irish Wolfhound, the Rottweiler and several others. Stretches that long point to crosses since the mid-1800s, not to ancient shared ancestry.
 
 <details>
 <summary><span class="accent-color">Why most breeds land in the middle</span></summary>
@@ -260,7 +265,7 @@ The 0.59 isn't an ancestry percentage, it can't tell a mastiff-greyhound cross f
 <summary><span class="accent-color">What an older study shows about the Irish Wolfhound</span></summary>
 <div>
 
-Parker and colleagues' study fills in part of that gap. They looked for long stretches of DNA shared between breeds, the mark of crosses made within roughly the last 150 years. The Great Dane's largest share was with the Irish Wolfhound. Its other shares were with mastiff-type and working breeds, such as the Rottweiler, the Rhodesian Ridgeback, the Leonberger and the Saint Bernard, and it showed no clear sharing with the Greyhound, the Whippet, the Deerhound or the Borzoi. A shared stretch can't show which breed went into which, but the Wolfhound's history does. When Captain G. A. Graham set out to revive the Irish Wolfhound in 1862, he crossed in Scottish Deerhounds, Borzoi and Great Danes ([Bernini and colleagues, 2026](https://doi.org/10.1038/s41598-026-56093-5)).
+Parker and colleagues' study fills in part of that gap. They looked for long stretches of DNA shared between breeds, the mark of crosses made since the mid-1800s or so. The Great Dane's largest share was with the Irish Wolfhound. Its other shares were with mastiff-type and working breeds, such as the Rottweiler, the Rhodesian Ridgeback, the Leonberger and the Saint Bernard, and it showed no clear sharing with the Greyhound, the Whippet, the Deerhound or the Borzoi. A shared stretch can't show which breed went into which, but the Wolfhound's history does. When Captain G. A. Graham set out to revive the Irish Wolfhound in 1862, he crossed in Scottish Deerhounds, Borzoi and Great Danes ([Bernini and colleagues, 2026](https://doi.org/10.1038/s41598-026-56093-5)).
 
 </div>
 </details>
@@ -350,6 +355,8 @@ Meadows, J. R. S., et al. (2023). Genome sequencing of 2000 canids by the Dog10K
 Parker, H. G., Dreger, D. L., Rimbault, M., et al. (2017). Genomic analyses reveal the influence of geographic origin, migration, and hybridization on modern dog breed development. *Cell Reports*, 19, 697–708. [DOI: 10.1016/j.celrep.2017.03.079](https://doi.org/10.1016/j.celrep.2017.03.079)
 
 **Breed history:**
+
+Sève, J. de (1753). *Le grand Danois* [drawing]. Bibliothèque nationale de France. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_grand_Danois._-_dessin_-_De_Seve._1753._-_btv1b10527954b.jpg) (public domain).
 
 UC Davis Veterinary Genetics Laboratory. [Great Dane genetic diversity report](https://vgl.ucdavis.edu/sites/g/files/dgvnsk15116/files/media/documents/GD_Preliminary_Report_v2.pdf) (2022).
 
