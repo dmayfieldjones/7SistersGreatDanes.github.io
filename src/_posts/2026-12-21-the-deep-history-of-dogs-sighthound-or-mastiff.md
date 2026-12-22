@@ -146,6 +146,8 @@ The 95% interval runs from 0.37 to 0.82, which is wide, and most of that width c
 
 ## Every Breed on the Same Scale
 
+Here are 322 breeds from Dog10K, a public collection of dog genomes, on the same scale. Click Great Danes to see how many breeds share their spot, or type your own breed into the search box to see where it lands.
+
 <figure class="df-fig">
 <div class="df-panel">
 <div class="df-controls">
@@ -159,8 +161,6 @@ The 95% interval runs from 0.37 to 0.82, which is wide, and most of that width c
 </div>
 <figcaption>Each dot is one Dog10K breed, except in the red Great Danes row, which shows the three Danes we added: the solid dot is all three together, with its 95% interval, and the open circles are each Dane on its own. Breeds are measured against coyotes as a fixed outside reference: <i>f</i><sub>4</sub>(Horst1, Soe1; breed, coyote) × 1,000. Hover for the numbers, click a dot to pin its name, or <a href="/data/dane-f4/breeds_f4_horst1_soe1_coyote.tsv" download>download the table (TSV)</a>.</figcaption>
 </figure>
-
-Here are 322 breeds from Dog10K, a public collection of dog genomes, on the same scale. Click Great Danes to see how many breeds share their spot, or type your own breed into the search box to see where it lands.
 
 ## The Breeds Closest to the Danes
 
@@ -184,6 +184,7 @@ The top of the list is the Dogo Argentino. Antonio Nores Martínez, a surgeon fr
 <img src="/img/dane-f4/dogo-argentino-argentina.jpg" alt="Dustin crouching on a city sidewalk at night to greet a white Dogo Argentino in a harness, in Mendoza, Argentina." style="width:100%;border-radius:12px;display:block" loading="lazy" />
 <figcaption>I finally got to see a Dogo Argentino in Argentina, on my last night there. I was in Mendoza to help with a vineyard trial for FrostDefense, a company founded by Dr. Manfredo Seufferheld that makes a biodegradable coating to protect grapevine buds from frost. I met Manfredo through my job at the University of Illinois Research Park.</figcaption>
 </figure>
+
 Put the two charts together and the result gets more interesting. All twelve of the Danes' closest relatives on this list sit at the mastiff end of the first scale, between −0.28 and 0.13, and the Danes sit at 0.59. Whatever the Dane shares with the mastiff and bulldog breeds, it doesn't share their lean toward Soe1. A dose of greyhound-type ancestry would move a mastiff relative toward the middle, which fits what the old breed histories describe. So would ancestry from almost any other European breed, since most of them sit in the middle too, and this scale can't tell those two apart. We have a first pass of a test that can, and we'll add it here once it's checked.
 
 <details>
