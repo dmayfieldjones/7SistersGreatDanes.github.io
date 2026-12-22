@@ -159,7 +159,7 @@ Here are 322 breeds from Dog10K, a public collection of dog genomes, on the same
 </div>
 <div id="df-strip"></div>
 </div>
-<figcaption>The paper reported only the closest breeds to each old dog, so we placed all 322 Dog10K breeds on this scale ourselves. Each dot is one Dog10K breed, except in the red Great Danes row, which shows the three Danes we added: the solid dot is all three together, with its 95% interval, and the open circles are each Dane on its own. Breeds are measured against coyotes as a fixed outside reference: <i>f</i><sub>4</sub>(Horst1, Soe1; breed, coyote) × 1,000. Hover for the numbers, click a dot to pin its name, or <a href="/data/dane-f4/breeds_f4_horst1_soe1_coyote.tsv" download>download the table (TSV)</a>.</figcaption>
+<figcaption>The paper reported only the closest breeds to each old dog, so we placed all 322 Dog10K breeds on this scale ourselves. Each dot is one Dog10K breed, except in the red Great Danes row, which shows the three Danes we added: the solid dot is all three together, with its 95% interval, and the open circles are each Dane on its own. The axis uses the same scale as the first figure, with the average molosser at 0 and the average European sighthound at 1, and the dashed line marks a breed that shares equally with both old dogs. Hover for the numbers, click a dot to pin its name, or <a href="/data/dane-f4/breeds_f4_horst1_soe1_coyote.tsv" download>download the table (TSV)</a>, which gives the raw values, <i>f</i><sub>4</sub>(Horst1, Soe1; breed, coyote) × 1,000, measured against coyotes as a fixed outside reference.</figcaption>
 </figure>
 
 ## The Breeds Closest to the Danes
@@ -631,11 +631,20 @@ American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/
       var W = cp ? 420 : 760, left = cp ? 14 : 210, right = cp ? 14 : 20, top = 16, rh = cp ? 66 : 58, H = top + rh * rows.length + 58;
       var a0 = -3.2, a1 = 2.2;
       function X(v) { return left + (v - a0) / (a1 - a0) * (W - left - right); }
+      top = 30; H = top + rh * rows.length + 58;
       var s = svg(host, W, H, 'Strip chart of every Dog10K breed on the Horst1 to Soe1 axis');
-      for (var t = -3; t <= 2; t++) {
-        el('line', { x1: X(t), x2: X(t), y1: top, y2: top + rh * rows.length, stroke: t === 0 ? '#bdbdbd' : C.grid }, s);
-        txt(s, X(t), top + rh * rows.length + 18, t === 0 ? '0' : fmt(t, 0), { anchor: 'middle', size: 12, fill: C.ink2 });
-      }
+      // dots are placed by raw f4; the axis is labeled on the same 0-to-1 scale as the first figure
+      function poolMean(pool) { var v = D.breeds.filter(function (b) { return b.pool === pool; }).map(function (b) { return b.f4; }); return v.reduce(function (a, b) { return a + b; }, 0) / v.length; }
+      var MOL = poolMean('molossers'), EU = poolMean('euro');
+      function POS(f) { return (f - MOL) / (EU - MOL); }
+      function F(p) { return MOL + p * (EU - MOL); }
+      [-0.25, 0, 0.25, 0.5, 0.75, 1, 1.25].forEach(function (t) {
+        var key = t === 0 || t === 1;
+        el('line', { x1: X(F(t)), x2: X(F(t)), y1: top, y2: top + rh * rows.length, stroke: key ? '#bdbdbd' : C.grid }, s);
+        txt(s, X(F(t)), top + rh * rows.length + 18, String(t), { anchor: 'middle', size: 12, fill: key ? C.ink : C.ink2, weight: key ? 600 : 'normal' });
+      });
+      el('line', { x1: X(0), x2: X(0), y1: top - 4, y2: top + rh * rows.length, stroke: '#888', 'stroke-dasharray': '4 4' }, s);
+      txt(s, X(0), top - 7, 'equal to both', { anchor: 'middle', size: 11, fill: C.ink2 });
       txt(s, X(a0), top + rh * rows.length + 40, cp ? '← more like Soe1' : '← shares more with Soe1 (mastiff-like)', { size: 12.5, fill: C.mast, weight: 600 });
       txt(s, X(a1), top + rh * rows.length + 40, cp ? 'more like Horst1 →' : 'shares more with Horst1 (greyhound-like) →', { size: 12.5, fill: C.sight, weight: 600, anchor: 'end' });
       var rowY = {};
@@ -660,7 +669,7 @@ American Kennel Club. [Official Standard of the Great Dane](https://www.akc.org/
         var c = el('circle', { class: 'df-dot', cx: X(b.f4), cy: y, r: b.pool === 'dane' ? 9 : fam === 'other' ? 4 : 6, fill: C[fam], stroke: '#fff', 'stroke-width': 1.5 }, g);
         var d = { b: b, g: g, c: c, x: X(b.f4), y: y, fam: fam, r0: +c.getAttribute('r') };
         dots.push(d);
-        hover(g, '<b>' + b.name + '</b><br>' + fmt(b.f4) + (b.pool === 'dane' ? ' (95% interval ' + fmt(b.f4 - 1.96 * b.se) + ' to ' + fmt(b.f4 + 1.96 * b.se) + ')' : '') + '<div class="df-tip-sub">' + b.n + ' dog' + (b.n > 1 ? 's' : '') + ' · Z = ' + b.z.toFixed(1) + '</div><div class="df-tip-act">Click to pin its label</div>');
+        hover(g, '<b>' + b.name + '</b><br>' + POS(b.f4).toFixed(2) + (b.pool === 'dane' ? ' (95% interval ' + POS(b.f4 - 1.96 * b.se).toFixed(2) + ' to ' + POS(b.f4 + 1.96 * b.se).toFixed(2) + ')' : '') + '<div class="df-tip-sub">' + b.n + ' dog' + (b.n > 1 ? 's' : '') + ' · Z = ' + b.z.toFixed(1) + '</div><div class="df-tip-act">Click to pin its label</div>');
         g.addEventListener('click', function () { focus([d]); input.value = b.name; });
         if (b.pool !== 'dane') { var o = document.createElement('option'); o.value = b.name; list.appendChild(o); }
       });
